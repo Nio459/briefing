@@ -1,0 +1,34 @@
+name: Rohdaten sammeln
+
+on:
+  schedule:
+    - cron: "10 4 * * *"     # 05:10 Uhr (Winter) / 06:10 Uhr (Sommer) deutscher Zeit
+  workflow_dispatch:          # manuell starten möglich
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daten
+  cancel-in-progress: false
+
+jobs:
+  sammeln:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sammeln
+        run: python3 sammeln.py
+      - name: Hochladen
+        run: |
+          git config user.name "briefing-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/rohdaten.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Rohdaten $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin main
