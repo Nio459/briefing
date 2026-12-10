@@ -160,6 +160,13 @@ if p is not None:
                     fehler.append(f"prognose {x['id']}: Feld {feld} nachträglich geändert – nicht erlaubt (neue Einschätzung → in 'verlauf' eintragen)")
             if x.get("status") != "offen" and n.get("status") != x.get("status"):
                 fehler.append(f"prognose {x['id']}: Auflösung nachträglich geändert – nicht erlaubt")
+        # Höchstens 3 Prognosen pro Tag (gezählt mit den schon vorhandenen vom selben Tag)
+        alte_ids = {x["id"] for x in alt.get("prognosen", [])}
+        neue = [x for x in liste if x.get("id") not in alte_ids]
+        for tag in {str(x.get("erstellt"))[:10] for x in neue}:
+            gesamt = sum(1 for x in liste if str(x.get("erstellt"))[:10] == tag)
+            if gesamt > 3:
+                fehler.append(f"prognosen: am {tag} wären es {gesamt} Prognosen – höchstens 3 pro Tag")
     except (subprocess.CalledProcessError, FileNotFoundError, json.JSONDecodeError):
         pass   # erste Version oder kein Git
 
