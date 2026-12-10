@@ -1,0 +1,48 @@
+{
+ "prognosen": [
+  {
+   "id": "p-20261210-1",
+   "erstellt": "2026-12-10",
+   "faellig": "2027-01-28",
+   "frage": "Erhöht die Fed bei ihrer Sitzung am 27.01.2027 den Leitzins?",
+   "wahrscheinlichkeit": 0.62,
+   "bereich": "Zinsen",
+   "kriterium": "Offizielle Mitteilung der Federal Reserve vom 27.01.2027: Anhebung des Zielkorridors = eingetreten.",
+   "begruendung": "Die Fed hat weitere Erhöhungen signalisiert und die Inflation liegt bei 3,7 %. Leicht unter dem Markt geschätzt, weil Kursverluste und politischer Druck eine Pause wahrscheinlicher machen könnten.",
+   "markt": {
+    "quelle": "Polymarket",
+    "titel": "Fed Decision in January?",
+    "ja_pct": 70.0,
+    "link": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+   },
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261210-2",
+   "erstellt": "2026-12-10",
+   "faellig": "2027-01-11",
+   "frage": "Wird der Handelswaffenstillstand zwischen den USA und China offiziell über den 10.01.2027 hinaus verlängert?",
+   "wahrscheinlichkeit": 0.8,
+   "bereich": "Geopolitik",
+   "kriterium": "Bis 10.01.2027 bestätigen die US-Regierung oder das chinesische Handelsministerium offiziell eine Verlängerung = eingetreten.",
+   "begruendung": "Trump hat die Verlängerung bereits angekündigt und ein Treffen mit Xi steht bevor. Restrisiko: Die Ankündigung wird nicht formell umgesetzt oder an Bedingungen geknüpft.",
+   "markt": null,
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261210-3",
+   "erstellt": "2026-12-10",
+   "faellig": "2027-01-29",
+   "frage": "Schließt der DAX am 29.01.2027 über 25.000 Punkten?",
+   "wahrscheinlichkeit": 0.6,
+   "bereich": "Aktien",
+   "kriterium": "Xetra-Schlusskurs des DAX am 29.01.2027 über 25.000 Punkten = eingetreten.",
+   "begruendung": "Der DAX steht bei rund 25.600 Punkten, also gut 2 % über der Schwelle. Bei üblicher Schwankung über sieben Wochen ist das knapp wahrscheinlicher als nicht; Zinsangst und schwacher Trend sprechen gegen einen höheren Wert.",
+   "markt": null,
+   "status": "offen",
+   "verlauf": []
+  }
+ ]
+}

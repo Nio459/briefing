@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<title>Briefing</title>
+<style>
+:root{--bg:#f2f2f7;--card:#fff;--text:#000;--sub:#6e6e73;--sep:rgba(60,60,67,.18);--accent:#007aff;--red:#ff3b30;--green:#34c759;--orange:#ff9500;--purple:#af52de;--fill:rgba(118,118,128,.12);--shadow:0 1px 2px rgba(0,0,0,.04),0 6px 18px rgba(0,0,0,.05);--rand:20px;--tab:calc(58px + env(safe-area-inset-bottom))}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--text:#fff;--sub:#98989f;--sep:rgba(84,84,88,.65);--accent:#0a84ff;--red:#ff453a;--green:#30d158;--orange:#ff9f0a;--purple:#bf5af2;--fill:rgba(118,118,128,.24);--shadow:none}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif}
+button{font-family:inherit;font-size:inherit;color:inherit}
+a{color:var(--accent);text-decoration:none}
+[hidden]{display:none!important}
+#app{max-width:680px;margin:0 auto;min-height:100vh;padding:calc(env(safe-area-inset-top) + 12px) max(var(--rand),env(safe-area-inset-right)) calc(var(--tab) + 28px) max(var(--rand),env(safe-area-inset-left))}
+.kopfzeile{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 0 16px}
+.datum{font-size:13px;font-weight:600;color:var(--sub);text-transform:uppercase;letter-spacing:.03em}
+h1{font-size:32px;font-weight:700;margin:2px 0 4px;letter-spacing:-.015em;line-height:1.15}
+.stand{font-size:13px;color:var(--sub)}
+.rund{width:40px;height:40px;border-radius:50%;background:var(--card);box-shadow:var(--shadow);border:0;display:grid;place-items:center;color:var(--accent);cursor:pointer;flex:none;margin-top:4px}
+.rund svg{width:20px;height:20px}
+.rund.dreht svg{animation:dreh 1s linear infinite}
+@keyframes dreh{to{transform:rotate(360deg)}}
+.caption{font-size:13px;color:var(--sub);text-transform:uppercase;letter-spacing:.03em;margin:26px 4px 9px;font-weight:600;display:flex;justify-content:space-between;align-items:baseline}
+.caption span{text-transform:none;letter-spacing:0;font-weight:400}
+.karte{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:16px 18px;margin:0 0 10px}
+.hinweis{font-size:13px;color:var(--sub);line-height:1.45;margin:14px 4px}
+/* Markt-Leiste */
+.leiste{display:flex;gap:8px;overflow-x:auto;margin:0 calc(-1 * var(--rand)) 4px;padding:2px var(--rand) 8px;scrollbar-width:none;scroll-snap-type:x proximity}
+.leiste::-webkit-scrollbar{display:none}
+.chip-kurs{flex:none;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:10px 13px;min-width:112px;border:0;text-align:left;cursor:pointer;scroll-snap-align:start}
+.chip-kurs .n{font-size:12px;color:var(--sub);white-space:nowrap}
+.chip-kurs .k{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:2px;white-space:nowrap}
+.chip-kurs .a{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.plus{color:var(--green)}.minus{color:var(--red)}.neutral{color:var(--sub)}
+/* Kurzfassung */
+.kurz{position:relative;padding-left:22px}
+.kurz::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:2px;background:linear-gradient(var(--accent),var(--purple))}
+.kurz h2{font-size:13px;margin:0 0 8px;color:var(--sub);text-transform:uppercase;letter-spacing:.03em}
+.kurz ul{margin:0;padding:0 0 0 18px}
+.kurz li{margin:0 0 7px;line-height:1.42}
+.kurz li:last-child{margin:0}
+.alt{background:rgba(255,149,0,.12);color:var(--orange);border-radius:12px;padding:10px 14px;font-size:14px;margin:0 0 10px;font-weight:500}
+/* Themen */
+.thema{padding:16px 18px 14px}
+.th-kopf{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.pill{font-size:12px;font-weight:600;padding:3px 9px;border-radius:10px;background:var(--fill);color:var(--sub);white-space:nowrap}
+.trend{font-size:12px;font-weight:600;display:flex;align-items:center;gap:4px;white-space:nowrap}
+.trend.verschaerft{color:var(--red)}.trend.entspannt{color:var(--green)}.trend.stabil{color:var(--sub)}
+.thema h3{font-size:19px;line-height:1.28;margin:0 0 8px;letter-spacing:-.005em}
+.lage{margin:0 0 12px;font-size:16px;line-height:1.45}
+.markt{border-radius:13px;padding:11px 13px;margin:0 0 10px;background:var(--fill)}
+.markt.positiv{background:rgba(52,199,89,.12)}.markt.negativ{background:rgba(255,59,48,.1)}.markt.gemischt{background:rgba(255,149,0,.12)}
+.mk-titel{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;margin-bottom:5px;display:flex;gap:6px;align-items:center}
+.markt.positiv .mk-titel{color:var(--green)}.markt.negativ .mk-titel{color:var(--red)}.markt.gemischt .mk-titel{color:var(--orange)}.markt.unklar .mk-titel{color:var(--sub)}
+.markt p{margin:6px 0 0;font-size:15px;line-height:1.42}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:13px;background:var(--card);border-radius:8px;padding:2px 8px;font-weight:500}
+.einsch{font-size:15px;line-height:1.45;margin:0 0 10px;color:var(--text)}
+.einsch b{font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:var(--purple);margin-right:4px}
+.werte-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.wchip{border:0;background:var(--fill);border-radius:10px;padding:5px 10px;font-size:14px;cursor:pointer;display:flex;gap:6px;align-items:baseline}
+.wchip b{font-weight:600}
+.quellen{font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;border-top:1px solid var(--sep);padding-top:10px}
+.quellen a{font-weight:500}
+/* Schlagzeilen (Fallback) */
+.schlag{display:block;padding:9px 0;border-top:1px solid var(--sep);color:var(--text);font-size:15px;line-height:1.38}
+.schlag:first-of-type{border-top:0}
+.schlag small{display:block;color:var(--sub);font-size:12px;margin-top:2px}
+.bestaetigt{color:var(--green);font-size:12px;font-weight:600}
+/* Listen */
+.group{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);margin:0 0 10px}
+.zeile{display:flex;align-items:center;gap:12px;padding:11px 16px;min-height:56px;width:100%;border:0;background:none;text-align:left;cursor:pointer;position:relative}
+.zeile+.zeile::before{content:"";position:absolute;top:0;left:16px;right:0;height:1px;transform:scaleY(.5);background:var(--sep)}
+.zeile:active{background:var(--fill)}
+.grow{flex:1;min-width:0;display:flex;flex-direction:column}
+.zname{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zsub{font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spark{flex:none;width:66px;height:28px}
+.rechts{text-align:right;flex:none;min-width:86px}
+.rechts .k{font-weight:600;font-variant-numeric:tabular-nums;font-size:16px}
+.aendpill{display:inline-block;margin-top:2px;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;padding:1px 7px;border-radius:7px;color:#fff;min-width:62px;text-align:center}
+.aendpill.plus{background:var(--green)}.aendpill.minus{background:var(--red)}.aendpill.neutral{background:var(--fill);color:var(--sub)}
+.stern{color:var(--orange);font-size:12px;margin-left:4px}
+.seg{display:flex;background:var(--fill);border-radius:10px;padding:2px;margin:0 0 4px}
+.seg button{flex:1;border:0;background:none;padding:7px 4px;border-radius:8px;font-size:14px;font-weight:500;cursor:pointer}
+.seg button.an{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.12);font-weight:600}
+/* Prognosen */
+.bilanz{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 6px}
+.bilanz div{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:13px 12px;text-align:center}
+.bilanz b{display:block;font-size:24px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.bilanz span{font-size:12px;color:var(--sub)}
+.prog{padding:16px 18px}
+.prog-kopf{display:flex;gap:14px;align-items:flex-start}
+.prog h3{font-size:17px;line-height:1.32;margin:4px 0 0;flex:1}
+.ring{flex:none;width:62px;height:62px;position:relative}
+.ring svg{width:62px;height:62px;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:16px;font-variant-numeric:tabular-nums}
+.prog-meta{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px}
+.prog p{margin:0 0 8px;font-size:15px;line-height:1.45}
+.prog .krit{font-size:13px;color:var(--sub)}
+.vergleich{margin:10px 0 2px;font-size:13px}
+.balken{height:8px;border-radius:4px;background:var(--fill);position:relative;margin:5px 0 3px;overflow:hidden}
+.balken i{position:absolute;left:0;top:0;bottom:0;border-radius:4px}
+.vgl-zeile{display:flex;justify-content:space-between;color:var(--sub)}
+.vgl-zeile b{color:var(--text)}
+.abweichung{color:var(--orange);font-weight:600}
+.erg{display:flex;gap:10px;align-items:flex-start;padding:12px 16px}
+.erg .sym{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:13px;font-weight:700;flex:none;margin-top:1px}
+.pm-ev{padding:14px 16px}
+.pm-ev h4{margin:0 0 8px;font-size:15px;line-height:1.3}
+.pm-m{display:grid;grid-template-columns:1fr 54px;gap:2px 10px;align-items:center;font-size:13px;margin-bottom:6px}
+.pm-m .balken{grid-column:1/-1;margin:0;height:6px}
+.pm-m b{text-align:right;font-variant-numeric:tabular-nums}
+/* Mehr */
+.knopf{display:block;width:100%;padding:15px;border-radius:14px;border:0;background:var(--accent);color:#fff;font-weight:600;font-size:17px;cursor:pointer;text-align:center;margin:0 0 10px}
+.knopf.zweit{background:var(--card);color:var(--accent);box-shadow:var(--shadow)}
+.knopf:active{opacity:.85}
+.toggle{width:51px;height:31px;border-radius:16px;background:var(--fill);position:relative;flex:none;transition:background .2s}
+.toggle::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.2);transition:transform .2s}
+.toggle.an{background:var(--green)}.toggle.an::after{transform:translateX(20px)}
+.text p{margin:0 0 10px;font-size:15px;line-height:1.5}.text p:last-child{margin:0}
+.text h4{margin:12px 0 4px;font-size:15px}.text h4:first-child{margin-top:0}
+/* Tabs */
+.tabs{position:fixed;left:0;right:0;bottom:0;height:var(--tab);padding-bottom:env(safe-area-inset-bottom);background:color-mix(in srgb,var(--bg) 82%,transparent);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-top:1px solid var(--sep);display:flex;justify-content:center;z-index:5}
+.tabs>div{display:flex;width:100%;max-width:680px}
+.tabs button{flex:1;border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:500;color:var(--sub);cursor:pointer;padding-top:4px}
+.tabs button svg{width:25px;height:25px}
+.tabs button.an{color:var(--accent)}
+/* Sheet */
+#sheet{position:fixed;inset:0;display:none;z-index:10}
+#sheet.auf{display:block}
+#sheet .hg{position:absolute;inset:0;background:rgba(0,0,0,.4);animation:hg .2s}
+#sheet .panel{position:absolute;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:var(--bg);border-radius:16px 16px 0 0;padding:8px 20px calc(24px + env(safe-area-inset-bottom));animation:hoch .3s cubic-bezier(.2,.8,.3,1);overscroll-behavior:contain}
+#sheet .panel>*{max-width:640px;margin-left:auto;margin-right:auto}
+.griff{width:38px;height:5px;border-radius:3px;background:var(--sep);margin:0 auto 10px!important}
+@media (min-width:720px){#sheet .panel{left:50%;right:auto;width:640px;transform:translateX(-50%);bottom:auto;top:5vh;max-height:90vh;border-radius:16px;animation:hg .2s}}
+@keyframes hoch{from{transform:translateY(100%)}to{transform:none}}
+@keyframes hg{from{opacity:0}to{opacity:1}}
+.det-kopf{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.det-kurs{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em;margin:6px 0 0}
+.det-a{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.chart{width:100%;height:170px;display:block;margin:12px 0 4px}
+.perioden{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 16px}
+.perioden div{background:var(--card);border-radius:12px;padding:9px 6px;text-align:center;box-shadow:var(--shadow)}
+.perioden span{display:block;font-size:11px;color:var(--sub)}
+.perioden b{font-size:15px;font-variant-numeric:tabular-nums}
+.spanne{margin:0 0 14px}
+.spanne .balken{height:6px;overflow:visible}
+.spanne .balken i{width:12px;height:12px;border-radius:50%;top:-3px;background:var(--accent);transform:translateX(-6px);box-shadow:0 0 0 3px var(--card)}
+.sternknopf{border:0;background:var(--fill);border-radius:18px;padding:8px 14px;font-size:15px;font-weight:600;cursor:pointer;color:var(--orange);flex:none}
+.sternknopf.an{background:rgba(255,149,0,.16)}
+#toast{position:fixed;left:50%;bottom:calc(var(--tab) + 18px);transform:translateX(-50%);background:rgba(40,40,40,.92);color:#fff;padding:10px 18px;border-radius:20px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:20;max-width:90vw;text-align:center}
+#toast.zeigen{opacity:1}
+.leer{text-align:center;color:var(--sub);padding:40px 10px}
+.skel{height:120px;border-radius:18px;background:linear-gradient(90deg,var(--fill),var(--card),var(--fill));background-size:200% 100%;animation:skel 1.2s infinite;margin-bottom:10px}
+@keyframes skel{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"><div class="skel" style="height:60px;margin-top:40px"></div><div class="skel"></div><div class="skel"></div></div>
+<nav class="tabs" id="tabs"></nav>
+<div id="sheet"><div class="hg" data-act="zu"></div><div class="panel" id="panel"></div></div>
+<div id="toast"></div>
+<script>
+'use strict';
+/* ================= Zustand ================= */
+const D = { roh: null, analyse: null, prog: null };
+let tab = new URLSearchParams(location.search).get('tab') || localStorage.getItem('briefing.tab') || 'heute';
+if (!['heute', 'maerkte', 'prognosen', 'mehr'].includes(tab)) tab = 'heute';
+let zeitraum = 'tag';
+let watch = JSON.parse(localStorage.getItem('briefing.watch') || '[]');
+// Watchlist per Link setzen: …/#watch=NVDA,MU  (bleibt nur auf diesem Gerät)
+if (location.hash.startsWith('#watch=')) {
+  watch = decodeURIComponent(location.hash.slice(7)).split(',').map(s => s.trim().toUpperCase()).filter(Boolean);
+  localStorage.setItem('briefing.watch', JSON.stringify(watch));
+  history.replaceState(null, '', location.pathname);
+}
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/(\d) (%|bp|Prozent)/g, '$1\u00a0$2').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const nf = (x, d = 2) => x == null || isNaN(x) ? '–' : Number(x).toLocaleString('de-DE', { minimumFractionDigits: d, maximumFractionDigits: d });
+const heuteISO = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const datumDE = (s, lang) => { if (!s) return '–'; const d = new Date(String(s).length <= 10 ? s + 'T12:00:00' : s); return d.toLocaleDateString('de-DE', lang ? { weekday: 'long', day: 'numeric', month: 'long' } : { day: '2-digit', month: '2-digit', year: '2-digit' }); };
+const uhr = s => s ? new Date(s).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) : '–';
+const tageBis = s => Math.round((new Date(s + 'T12:00:00') - new Date(heuteISO() + 'T12:00:00')) / 864e5);
+let toastT;
+function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('zeigen'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('zeigen'), 2200); }
+async function kopieren(t) {
+  try { await navigator.clipboard.writeText(t); toast('Kopiert – jetzt in Claude einfügen'); return; } catch (e) {}
+  const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, t.length);
+  let ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+  ta.remove(); toast(ok ? 'Kopiert – jetzt in Claude einfügen' : 'Kopieren nicht möglich');
+}
+
+const ICON = {
+  heute: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg>',
+  maerkte: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
+  prognosen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg>',
+  mehr: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+  neu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>',
+};
+const TABS = [['heute', 'Heute'], ['maerkte', 'Märkte'], ['prognosen', 'Prognosen'], ['mehr', 'Mehr']];
+
+/* ================= Kurse ================= */
+const kurs = id => (D.roh?.kurse || []).find(k => k.id === id);
+const WAEHR = { USD: '$', EUR: '€' };
+function kursText(k) {
+  if (!k || k.kurs == null) return '–';
+  if (k.gruppe === 'zins') return nf(k.kurs, 2) + ' %';
+  const d = k.id === 'EURUSD' ? 4 : k.kurs >= 10000 ? 0 : 2;
+  return nf(k.kurs, d) + (k.id === 'VIX' ? '' : WAEHR[k.waehrung] ? ' ' + WAEHR[k.waehrung] : k.id === 'GOLD' || k.id === 'BRENT' || k.id === 'BTC' ? ' $' : '');
+}
+function aend(k, z = zeitraum) { if (!k) return null; if (z === 'tag') return k.gruppe === 'zins' ? k.aend_bp : k.aend_pct; return k[z]; }
+function aendText(k, z = zeitraum) {
+  const v = aend(k, z); if (v == null) return '–';
+  const zins = k.gruppe === 'zins';
+  return (v > 0 ? '+' : v < 0 ? '−' : '±') + nf(Math.abs(v), zins ? 0 : (Math.abs(v) >= 100 ? 0 : Math.abs(v) >= 10 ? 1 : 2)) + (zins ? ' bp' : ' %');
+}
+function klasse(k, z = zeitraum) { const v = aend(k, z); if (v == null || Math.abs(v) < 0.005 || k.gruppe === 'zins') return 'neutral'; return (k.id === 'VIX' ? -v : v) > 0 ? 'plus' : 'minus'; }
+function spark(werte, w = 66, h = 28, cls = 'neutral') {
+  if (!werte || werte.length < 2) return `<svg class="spark" viewBox="0 0 ${w} ${h}"></svg>`;
+  const v = werte.slice(-44), mi = Math.min(...v), ma = Math.max(...v), sp = ma - mi || 1;
+  const pts = v.map((x, i) => `${(i / (v.length - 1) * w).toFixed(1)},${(h - 2 - (x - mi) / sp * (h - 4)).toFixed(1)}`).join(' ');
+  const farbe = cls === 'plus' ? 'var(--green)' : cls === 'minus' ? 'var(--red)' : 'var(--sub)';
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${farbe}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>`;
+}
+function chart(werte, cls) {
+  const w = 600, h = 170;
+  if (!werte || werte.length < 2) return '';
+  const mi = Math.min(...werte), ma = Math.max(...werte), sp = ma - mi || 1;
+  const P = werte.map((x, i) => [i / (werte.length - 1) * w, 10 + (1 - (x - mi) / sp) * (h - 30)]);
+  const linie = P.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('');
+  const farbe = cls === 'plus' ? 'var(--green)' : cls === 'minus' ? 'var(--red)' : 'var(--accent)';
+  return `<svg class="chart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
+    <defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${farbe}" stop-opacity=".22"/><stop offset="1" stop-color="${farbe}" stop-opacity="0"/></linearGradient></defs>
+    <path d="${linie}L${w},${h}L0,${h}Z" fill="url(#fl)"/>
+    <path d="${linie}" fill="none" stroke="${farbe}" stroke-width="2.2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+  </svg>`;
+}
+function kursZeile(k) {
+  const c = klasse(k);
+  return `<button class="zeile" data-act="wert" data-id="${k.id}">
+    <span class="grow"><span class="zname">${esc(k.name)}${watch.includes(k.id) ? '<span class="stern">★</span>' : ''}</span><span class="zsub">${esc(k.id)}${k.gruppe !== 'zins' && k.waehrung && k.id !== 'VIX' ? ' · ' + esc(k.waehrung) : ''}</span></span>
+    ${spark(k.verlauf, 66, 28, klasse(k, 'm3'))}
+    <span class="rechts"><div class="k">${kursText(k)}</div><span class="aendpill ${c}">${aendText(k)}</span></span>
+  </button>`;
+}
+
+/* ================= Ansichten ================= */
+const V = {};
+
+function kopf(titel, unter) {
+  return `<div class="kopfzeile"><div><div class="datum">${datumDE(heuteISO(), true)}</div><h1>${titel}</h1><div class="stand">${unter}</div></div>
+    <button class="rund" id="neuladen" data-act="neuladen" aria-label="Aktualisieren">${ICON.neu}</button></div>`;
+}
+function standText() {
+  const r = D.roh, a = D.analyse;
+  if (!r) return 'Noch keine Daten';
+  let t = 'Daten ' + (r.erstellt.slice(0, 10) === new Date().toISOString().slice(0, 10) ? 'von ' + uhr(r.erstellt) : 'vom ' + datumDE(r.erstellt));
+  if (a) t += a.datum === heuteISO() ? ' · Einordnung von heute' : ' · Einordnung vom ' + datumDE(a.datum);
+  return t;
+}
+function quellenHtml(q) {
+  return (q || []).map(x => `<a href="${esc(x.link)}" target="_blank" rel="noopener" title="${esc(x.titel || '')}">${esc(x.name)}</a>`).join('');
+}
+function werteChips(ids) {
+  return (ids || []).map(id => kurs(id)).filter(Boolean).map(k =>
+    `<button class="wchip" data-act="wert" data-id="${k.id}"><b>${esc(k.name)}</b><span class="${klasse(k, 'tag')}">${aendText(k, 'tag')}</span></button>`).join('');
+}
+const TREND = { verschaerft: '▲ verschärft', stabil: '● stabil', entspannt: '▼ entspannt' };
+const RICHTUNG = { positiv: 'eher positiv', negativ: 'eher negativ', gemischt: 'gemischt', unklar: 'unklar' };
+
+V.heute = () => {
+  const r = D.roh, a = D.analyse;
+  if (!r) return kopf('Briefing', 'Daten werden geladen …') + '<div class="leer">Noch keine Daten vorhanden.</div>';
+  const leiste = ['SPX', 'NDX', 'DAX', 'VWCE', 'SX5E', 'EURUSD', 'US10Y', 'BRENT', 'GOLD'].map(kurs).filter(Boolean).map(k =>
+    `<button class="chip-kurs" data-act="wert" data-id="${k.id}"><div class="n">${esc(k.name)}</div><div class="k">${kursText(k)}</div><div class="a ${klasse(k, 'tag')}">${aendText(k, 'tag')}</div></button>`).join('');
+  let h = kopf('Briefing', standText()) + `<div class="leiste">${leiste}</div>`;
+  const wl = watch.map(kurs).filter(Boolean);
+  if (a) {
+    if (a.datum !== heuteISO()) h += `<div class="alt">Die Einordnung ist vom ${datumDE(a.datum)}. Die Kurse sind aktuell.</div>`;
+    h += `<div class="karte kurz"><h2>Das Wichtigste</h2><ul>${a.kurzfassung.map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>`;
+  }
+  if (wl.length) {
+    const notizen = Object.fromEntries((a?.werte || []).map(w => [w.id, w]));
+    h += `<div class="caption">Meine Watchlist <span>heute</span></div><div class="group">${wl.map(kursZeile).join('')}</div>`;
+    const mitNotiz = wl.filter(k => notizen[k.id]);
+    if (mitNotiz.length) h += mitNotiz.map(k => `<div class="karte" style="padding:13px 16px"><div style="display:flex;justify-content:space-between;gap:8px;margin-bottom:4px"><b>${esc(k.name)}</b><span class="${klasse(k, 'tag')}" style="font-weight:600;font-size:14px">${aendText(k, 'tag')}</span></div><div style="font-size:15px;line-height:1.45">${esc(notizen[k.id].notiz)}</div><div class="quellen" style="margin-top:8px">${quellenHtml(notizen[k.id].quellen)}</div></div>`).join('');
+  }
+  if (a) {
+    h += `<div class="caption">Weltlage & Märkte <span>${a.themen.length} Themen</span></div>`;
+    h += a.themen.map(t => `<article class="karte thema">
+      <div class="th-kopf"><span class="pill">${esc(t.region)}</span><span class="trend ${esc(t.trend)}">${TREND[t.trend] || ''}</span></div>
+      <h3>${esc(t.titel)}</h3>
+      <p class="lage">${esc(t.lage)}</p>
+      <div class="markt ${esc(t.markt.richtung)}"><div class="mk-titel">Für die Märkte · ${RICHTUNG[t.markt.richtung] || ''}</div>
+        <div class="tags">${t.markt.betroffen.map(b => `<span class="tag">${esc(b)}</span>`).join('')}</div><p>${esc(t.markt.erklaerung)}</p></div>
+      <p class="einsch"><b>Einschätzung</b>${esc(t.einschaetzung)}</p>
+      ${t.werte?.length ? `<div class="werte-chips">${werteChips(t.werte)}</div>` : ''}
+      <div class="quellen">Quellen: ${quellenHtml(t.quellen)}</div>
+    </article>`).join('');
+    if (a.europa_chancen?.length) {
+      h += `<div class="caption">Chancen Deutschland & EU <span>zum Weiterrecherchieren</span></div>`;
+      h += a.europa_chancen.map(c => `<div class="karte thema"><h3>${esc(c.titel)}</h3><p class="lage">${esc(c.warum)}</p>
+        <div class="markt negativ" style="background:var(--fill)"><div class="mk-titel" style="color:var(--sub)">Risiko</div><p style="margin-top:0">${esc(c.risiko)}</p></div>
+        ${c.werte?.length ? `<div class="werte-chips">${werteChips(c.werte)}</div>` : ''}
+        ${c.quellen?.length ? `<div class="quellen">Quellen: ${quellenHtml(c.quellen)}</div>` : ''}</div>`).join('');
+    }
+  } else {
+    h += `<div class="karte"><b>Noch keine Einordnung für heute</b><p style="margin:6px 0 12px;font-size:15px;color:var(--sub)">Die Schlagzeilen unten sind schon da. Für die Einordnung kannst du die Daten an Claude geben.</p><button class="knopf" data-act="prompt" style="margin:0">Mit Claude einordnen</button></div>`;
+    h += `<div class="caption">Themen <span>aus ${new Set(r.nachrichten.map(n => n.quelle)).size} Quellen</span></div>`;
+    const nach = Object.fromEntries(r.nachrichten.map(n => [n.id, n]));
+    h += r.themen.filter(t => t.anzahl).slice(0, 7).map(t => `<div class="karte"><div class="th-kopf"><h3 style="font-size:17px;margin:0">${esc(t.name)}</h3>${t.bestaetigt ? `<span class="bestaetigt">✓ ${t.quellen.length} Quellen</span>` : '<span class="pill">1 Quelle</span>'}</div>
+      ${t.artikel.slice(0, 4).map(id => nach[id]).filter(Boolean).map(n => `<a class="schlag" href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.titel)}<small>${esc(n.quelle)} · ${uhr(n.zeit)}</small></a>`).join('')}</div>`).join('');
+  }
+  const termine = alleTermine();
+  if (termine.length) h += `<div class="caption">Termine</div><div class="group">${termine.slice(0, 8).map(t => `<div class="zeile" style="cursor:default"><span class="grow"><span class="zname" style="white-space:normal">${esc(t.was)}</span>${t.warum_wichtig ? `<span class="zsub" style="white-space:normal">${esc(t.warum_wichtig)}</span>` : ''}</span><span class="rechts" style="min-width:0"><div style="font-weight:600;font-size:15px">${datumDE(t.datum)}</div><div class="zsub">${tageBis(t.datum) === 0 ? 'heute' : 'in ' + tageBis(t.datum) + ' T.'}</div></span></div>`).join('')}</div>`;
+  if (a) h += `<button class="knopf zweit" data-act="prompt" style="margin-top:22px">Mit Claude weiter nachfragen</button>`;
+  h += `<p class="hinweis">Informationsübersicht, keine Anlageberatung. Zusammenfassungen von Claude können Fehler enthalten – wichtige Punkte über die verlinkten Quellen prüfen.</p>`;
+  return h;
+};
+
+function alleTermine() {
+  const m = new Map();
+  for (const t of [...(D.analyse?.termine || []), ...(D.roh?.termine || [])]) {
+    const k = t.datum + '|' + (t.was || '').slice(0, 20).toLowerCase();
+    if (!m.has(k) && tageBis(t.datum) >= 0) m.set(k, t);
+  }
+  return [...m.values()].sort((a, b) => a.datum.localeCompare(b.datum));
+}
+
+V.maerkte = () => {
+  const r = D.roh;
+  if (!r) return kopf('Märkte', 'Keine Daten') + '';
+  const gr = (g) => r.kurse.filter(k => k.gruppe === g);
+  const seg = [['tag', '1 Tag'], ['w1', '1 Woche'], ['m1', '1 Monat'], ['ytd', 'Seit 1.1.']].map(([z, t]) => `<button class="${zeitraum === z ? 'an' : ''}" data-act="zeitraum" data-z="${z}">${t}</button>`).join('');
+  const sek = (titel, liste, sort) => liste.length ? `<div class="caption">${titel}</div><div class="group">${(sort ? liste.slice().sort((a, b) => (aend(b) ?? -1e9) - (aend(a) ?? -1e9)) : liste).map(kursZeile).join('')}</div>` : '';
+  const wl = watch.map(kurs).filter(Boolean);
+  return kopf('Märkte', standText()) + `<div class="seg">${seg}</div>` +
+    (wl.length ? sek('Meine Watchlist ★', wl) : `<div class="karte" style="margin-top:14px;font-size:15px">Tipp: Unter <b>Mehr → Watchlist</b> markierst du deine Werte. Sie erscheinen dann hier und auf „Heute“.</div>`) +
+    sek('Indizes & ETFs', gr('index')) +
+    sek('Zinsen, Währung & Rohstoffe', [...gr('zins'), ...gr('fx'), ...gr('rohstoff')]) +
+    sek('USA <span>sortiert nach Veränderung</span>', gr('us'), true) +
+    sek('Deutschland & Europa <span>sortiert nach Veränderung</span>', gr('eu'), true) +
+    `<p class="hinweis">Kurse über CNBC, teils verzögert. Stand: ${datumDE(r.erstellt)} ${uhr(r.erstellt)}.</p>`;
+};
+
+function bilanz(liste) {
+  const fertig = liste.filter(p => p.status === 'eingetreten' || p.status === 'nicht_eingetreten');
+  if (!fertig.length) return null;
+  let brier = 0, treffer = 0;
+  for (const p of fertig) { const o = p.status === 'eingetreten' ? 1 : 0; brier += (p.wahrscheinlichkeit - o) ** 2; if ((p.wahrscheinlichkeit >= .5) === (o === 1)) treffer++; }
+  return { n: fertig.length, brier: brier / fertig.length, quote: treffer / fertig.length };
+}
+function ring(p, farbe = 'var(--accent)') {
+  const r = 26, u = 2 * Math.PI * r;
+  return `<div class="ring"><svg viewBox="0 0 62 62"><circle cx="31" cy="31" r="${r}" fill="none" stroke="var(--fill)" stroke-width="6"/><circle cx="31" cy="31" r="${r}" fill="none" stroke="${farbe}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${(p * u).toFixed(1)} ${u.toFixed(1)}"/></svg><b>${Math.round(p * 100)}%</b></div>`;
+}
+V.prognosen = () => {
+  const liste = D.prog?.prognosen || [];
+  const offen = liste.filter(p => p.status === 'offen').sort((a, b) => a.faellig.localeCompare(b.faellig));
+  const fertig = liste.filter(p => p.status !== 'offen').sort((a, b) => (b.aufgeloest_am || '').localeCompare(a.aufgeloest_am || ''));
+  const b = bilanz(liste);
+  let h = kopf('Prognosen', 'Überprüfbar, mit Bilanz');
+  h += `<div class="bilanz">
+    <div><b>${offen.length}</b><span>offen</span></div>
+    <div><b>${b ? Math.round(b.quote * 100) + ' %' : '–'}</b><span>Trefferquote</span></div>
+    <div><b>${b ? nf(b.brier, 2) : '–'}</b><span>Brier-Wert</span></div></div>
+    <p class="hinweis" style="margin-top:6px">${b ? `${b.n} Prognosen ausgewertet. ` : ''}Der Brier-Wert misst, wie gut die Wahrscheinlichkeiten stimmen: 0 = perfekt, 0,25 = so gut wie Münzwurf. ${!b || b.n < 10 ? 'Aussagekräftig wird er ab etwa 10–20 ausgewerteten Prognosen.' : b.brier < .2 ? 'Bisher besser als Zufall.' : 'Bisher nicht besser als Zufall – mit Vorsicht lesen.'}</p>`;
+  h += `<div class="caption">Offene Prognosen</div>`;
+  h += offen.length ? offen.map(p => {
+    const m = p.markt, diff = m && m.ja_pct != null ? Math.round(p.wahrscheinlichkeit * 100 - m.ja_pct) : null;
+    const letzte = p.verlauf?.length ? p.verlauf[p.verlauf.length - 1] : null;
+    const t = tageBis(p.faellig);
+    return `<div class="karte prog"><div class="prog-kopf">${ring(p.wahrscheinlichkeit)}<h3>${esc(p.frage)}</h3></div>
+      <div class="prog-meta"><span class="pill">${esc(p.bereich || 'Prognose')}</span><span class="pill">fällig ${datumDE(p.faellig)} · ${t <= 0 ? 'heute' : 'in ' + t + ' Tagen'}</span></div>
+      <p>${esc(p.begruendung)}</p>
+      <p class="krit">Kriterium: ${esc(p.kriterium)}</p>
+      ${letzte ? `<p class="krit">Zuletzt neu eingeschätzt am ${datumDE(letzte.datum)}: <b>${Math.round(letzte.wahrscheinlichkeit * 100)} %</b> – ${esc(letzte.grund || '')}</p>` : ''}
+      ${m && m.ja_pct != null ? `<div class="vergleich">
+        <div class="vgl-zeile"><span>Claude</span><b>${Math.round(p.wahrscheinlichkeit * 100)} %</b></div><div class="balken"><i style="width:${p.wahrscheinlichkeit * 100}%;background:var(--accent)"></i></div>
+        <div class="vgl-zeile"><span>${esc(m.quelle)} (Wetten mit echtem Geld)</span><b>${nf(m.ja_pct, 0)} %</b></div><div class="balken"><i style="width:${m.ja_pct}%;background:var(--purple)"></i></div>
+        ${Math.abs(diff) > 15 ? `<div class="abweichung">Weicht um ${Math.abs(diff)} Prozentpunkte vom Markt ab</div>` : ''}
+        ${m.link ? `<a href="${esc(m.link)}" target="_blank" rel="noopener" style="font-size:13px">Markt ansehen</a>` : ''}</div>` : ''}
+    </div>`;
+  }).join('') : `<div class="karte" style="font-size:15px;color:var(--sub)">Noch keine Prognosen. Sie entstehen mit der morgendlichen Einordnung durch Claude.</div>`;
+  if (fertig.length) h += `<div class="caption">Ausgewertet</div><div class="group">${fertig.map(p => {
+    const richtig = p.status === 'unklar' ? null : (p.wahrscheinlichkeit >= .5) === (p.status === 'eingetreten');
+    const farbe = richtig == null ? 'var(--sub)' : richtig ? 'var(--green)' : 'var(--red)';
+    return `<div class="erg"><span class="sym" style="background:${farbe}">${richtig == null ? '?' : richtig ? '✓' : '✗'}</span><span class="grow"><span style="font-size:15px;line-height:1.35">${esc(p.frage)}</span>
+      <span class="zsub" style="white-space:normal;margin-top:2px">${Math.round(p.wahrscheinlichkeit * 100)} % geschätzt · ${p.status === 'eingetreten' ? 'eingetreten' : p.status === 'nicht_eingetreten' ? 'nicht eingetreten' : 'unklar'} · ${esc(p.aufloesung || '')}</span></span></div>`;
+  }).join('')}</div>`;
+  const pm = (D.roh?.prognosemaerkte || []).slice(0, 14);
+  if (pm.length) {
+    h += `<div class="caption">Prognosemärkte <span>Polymarket</span></div><p class="hinweis" style="margin-top:-2px">Wahrscheinlichkeiten aus Wetten mit echtem Geld – eine unabhängige zweite Meinung. Auch Märkte können irren.</p>`;
+    h += pm.map(e => `<div class="karte pm-ev"><h4><a href="${esc(e.link)}" target="_blank" rel="noopener" style="color:var(--text)">${esc(e.titel)}</a></h4>
+      ${e.maerkte.slice(0, 4).map(m => `<div class="pm-m"><span>${esc(m.frage)}${m.aend_24h ? ` <span class="${m.aend_24h > 0 ? 'plus' : 'minus'}" style="font-size:12px">${m.aend_24h > 0 ? '+' : '−'}${nf(Math.abs(m.aend_24h), 1)}</span>` : ''}</span><b>${nf(m.ja, m.ja < 10 ? 1 : 0)} %</b><div class="balken"><i style="width:${m.ja}%;background:var(--purple)"></i></div></div>`).join('')}
+      <div class="zsub">Ende ${datumDE(e.ende)} · Umsatz 24 h ${nf(e.volumen_24h, 0)} $</div></div>`).join('');
+  }
+  h += `<p class="hinweis">Prognosen sind Einschätzungen, keine Vorhersagen mit Garantie und keine Anlageberatung.</p>`;
+  return h;
+};
+
+V.mehr = () => {
+  const r = D.roh;
+  const alle = (r?.kurse || []).filter(k => ['index', 'us', 'eu'].includes(k.gruppe));
+  let h = kopf('Mehr', standText());
+  h += `<button class="knopf" data-act="prompt">Mit Claude einordnen</button><p class="hinweis" style="margin-top:0">Kopiert die heutigen Daten mit einer fertigen Anweisung. In der Claude-App einfügen – das funktioniert auch, wenn die automatische Einordnung einmal ausfällt.</p>`;
+  h += `<div class="caption">Watchlist <span>${watch.length} ausgewählt · nur auf diesem Gerät</span></div>`;
+  for (const [g, t] of [['index', 'Indizes & ETFs'], ['us', 'USA'], ['eu', 'Deutschland & Europa']]) {
+    h += `<div class="group">${alle.filter(k => k.gruppe === g).map(k => `<button class="zeile" data-act="stern" data-id="${k.id}" style="min-height:50px"><span class="grow"><span class="zname">${esc(k.name)}</span><span class="zsub">${t} · ${esc(k.id)}</span></span><span class="toggle ${watch.includes(k.id) ? 'an' : ''}"></span></button>`).join('')}</div>`;
+  }
+  h += `<div class="caption">Quellen & Methode</div><div class="karte text">
+    <h4>1 · Amtliche Quellen</h4><p>Federal Reserve und EZB (Pressemitteilungen, Sitzungstermine). Reine Fakten, haben Vorrang.</p>
+    <h4>2 · Nachrichtenagenturen</h4><p>Reuters und AP – von Media Bias/Fact Check als „least biased“ mit hoher Faktentreue eingestuft. Abruf über eine auf diese Seiten beschränkte Google-News-Suche.</p>
+    <h4>3 · Qualitätsmedien</h4><p>Tagesschau (laut Digital News Report 2026 die vertrauenswürdigste Nachrichtenmarke in Deutschland), Deutsche Welle, BBC, Handelsblatt; für US-Märkte ergänzend CNBC und MarketWatch.</p>
+    <h4>Regeln</h4><p>Meinungsbeiträge werden aussortiert. Ein Thema braucht mindestens zwei unabhängige Medien. Fakten („Lage“) und Einschätzungen sind getrennt. Jeder Link wird automatisch gegen die gesammelten Meldungen geprüft – erfundene Quellen werden abgelehnt.</p>
+    <h4>Kurse & Prognosemärkte</h4><p>Kurse über CNBC (teils verzögert), Wahrscheinlichkeiten über Polymarket. Prognosen von Claude dürfen nachträglich nicht verändert werden; die Bilanz zeigt, wie gut sie wirklich sind.</p></div>`;
+  if (r) h += `<div class="caption">Datenstand</div><div class="karte text"><p>Gesammelt: ${datumDE(r.erstellt)} ${uhr(r.erstellt)} · ${r.nachrichten.length} Meldungen aus ${new Set(r.nachrichten.map(n => n.quelle)).size} Quellen · ${r.kurse.length} Kurse</p>
+    <p>Einordnung: ${D.analyse ? datumDE(D.analyse.datum) : 'noch keine'}</p>${r.fehler?.length ? `<p style="color:var(--orange)">Probleme beim Sammeln: ${r.fehler.map(esc).join('; ')}</p>` : ''}</div>`;
+  h += `<p class="hinweis">Informationsübersicht für den privaten Gebrauch, keine Anlageberatung. Investitionsentscheidungen triffst du selbst.</p>`;
+  return h;
+};
+
+/* ================= Detail eines Werts ================= */
+function wertDetail(id) {
+  const k = kurs(id); if (!k) return;
+  const c = klasse(k, 'tag');
+  const news = D.roh.wert_nachrichten?.[id] || [];
+  const notiz = (D.analyse?.werte || []).find(w => w.id === id);
+  const themen = (D.analyse?.themen || []).filter(t => (t.werte || []).includes(id));
+  const spanne = k.hoch52 && k.tief52 && k.hoch52 > k.tief52 ? Math.min(100, Math.max(0, (k.kurs - k.tief52) / (k.hoch52 - k.tief52) * 100)) : null;
+  $('#panel').innerHTML = `<div class="griff"></div>
+    <div class="det-kopf"><div><div class="datum">${esc(k.voller_name || k.name)}</div><div class="det-kurs">${kursText(k)}</div><div class="det-a ${c}">${aendText(k, 'tag')} heute</div></div>
+      ${['index', 'us', 'eu'].includes(k.gruppe) ? `<button class="sternknopf ${watch.includes(id) ? 'an' : ''}" data-act="stern" data-id="${id}">${watch.includes(id) ? '★ In Watchlist' : '☆ Watchlist'}</button>` : ''}</div>
+    ${chart(k.verlauf, klasse(k, 'm3'))}
+    <div class="zsub" style="text-align:right">letzte 3 Monate</div>
+    <div class="perioden">${[['tag', '1 Tag'], ['w1', '1 Woche'], ['m1', '1 Monat'], ['ytd', 'Seit 1.1.']].map(([z, t]) => `<div><span>${t}</span><b class="${klasse(k, z)}">${aendText(k, z)}</b></div>`).join('')}</div>
+    ${spanne != null ? `<div class="spanne"><div class="vgl-zeile" style="font-size:13px"><span>52-Wochen-Tief ${nf(k.tief52)}</span><span>Hoch ${nf(k.hoch52)}</span></div><div class="balken"><i style="left:${spanne}%"></i></div></div>` : ''}
+    ${k.kgv || k.marktkap ? `<div class="vgl-zeile" style="font-size:14px;margin-bottom:16px">${k.kgv ? `<span>KGV <b>${nf(k.kgv, 1)}</b></span>` : '<span></span>'}${k.marktkap ? `<span>Börsenwert <b>${esc(k.marktkap)}</b></span>` : ''}</div>` : ''}
+    ${notiz ? `<div class="karte" style="padding:13px 16px"><div class="mk-titel" style="color:var(--purple)">Einordnung</div><div style="font-size:15px;line-height:1.45">${esc(notiz.notiz)}</div><div class="quellen" style="margin-top:8px">${quellenHtml(notiz.quellen)}</div></div>` : ''}
+    ${themen.length ? `<div class="caption" style="margin-top:16px">Betroffen von</div>${themen.map(t => `<div class="karte" style="padding:12px 16px"><b style="font-size:15px">${esc(t.titel)}</b><div style="font-size:14px;color:var(--sub);margin-top:3px">${esc(t.markt.erklaerung)}</div></div>`).join('')}` : ''}
+    ${news.length ? `<div class="caption" style="margin-top:16px">Nachrichten <span>letzte 3 Tage</span></div><div class="karte" style="padding:6px 16px">${news.map(n => `<a class="schlag" href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.titel)}<small>${esc(n.quelle)} · ${datumDE(n.zeit)}</small></a>`).join('')}</div>` : ''}`;
+  $('#sheet').classList.add('auf');
+  $('#panel').scrollTop = 0;
+}
+
+/* ================= Prompt für Claude ================= */
+function claudePrompt() {
+  const r = D.roh; if (!r) return '';
+  const nach = Object.fromEntries(r.nachrichten.map(n => [n.id, n]));
+  const kz = k => `${k.name} (${k.id}): ${kursText(k)}, Tag ${aendText(k, 'tag')}, Woche ${aendText(k, 'w1')}, seit 1.1. ${aendText(k, 'ytd')}`;
+  const wl = watch.map(kurs).filter(Boolean);
+  const teile = [
+    `Du bist mein neutraler Analyst für Weltlage und Börse. Heute ist ${datumDE(heuteISO(), true)}. Ich bin privat investiert, Schwerpunkt USA, mit Interesse an Chancen in Deutschland und der EU.${wl.length ? ' Meine Watchlist: ' + wl.map(k => k.name).join(', ') + '.' : ''}`,
+    `Bitte ordne ein – nur auf Basis der Meldungen unten, trenne klar Fakten und Einschätzungen, politisch neutral, keine Anlageberatung:
+1. Die 5 wichtigsten Themen der Weltlage: Stand in 2–3 Sätzen, und was es für die Märkte bedeutet (betroffene Branchen, Richtung, Wirkungskette).
+2. Was das konkret für meine Watchlist heißt.
+3. 1–3 mögliche Chancen in Deutschland/EU – jeweils mit Risiko.
+4. 3 überprüfbare Prognosen mit Wahrscheinlichkeit und Stichtag. Vergleiche mit den Prognosemärkten.
+Fasse dich kurz und nenne zu jedem Thema die Quellen.`,
+    'KURSE\n' + [...['SPX', 'NDX', 'DAX', 'VWCE', 'SX5E', 'VIX', 'US10Y', 'DE10Y', 'EURUSD', 'BRENT', 'GOLD'].map(kurs).filter(Boolean), ...wl.filter(k => !['SPX', 'NDX', 'DAX', 'VWCE'].includes(k.id))].map(kz).join('\n'),
+    'MELDUNGEN NACH THEMEN\n' + r.themen.filter(t => t.anzahl).slice(0, 7).map(t => `# ${t.name}\n` + t.artikel.slice(0, 6).map(id => nach[id]).filter(Boolean).map(n => `- ${n.quelle}: ${n.titel}`).join('\n')).join('\n'),
+    wl.length ? 'NACHRICHTEN ZUR WATCHLIST\n' + wl.map(k => (r.wert_nachrichten?.[k.id] || []).slice(0, 3).map(n => `- ${k.name} · ${n.quelle}: ${n.titel}`).join('\n')).filter(Boolean).join('\n') : '',
+    'PROGNOSEMÄRKTE (Polymarket)\n' + r.prognosemaerkte.slice(0, 10).map(e => `- ${e.titel}: ` + e.maerkte.slice(0, 3).map(m => `${m.frage} ${m.ja} %`).join('; ')).join('\n'),
+    alleTermine().length ? 'TERMINE\n' + alleTermine().slice(0, 6).map(t => `- ${t.datum}: ${t.was}`).join('\n') : '',
+  ];
+  return teile.filter(Boolean).join('\n\n');
+}
+
+/* ================= Rendern & Ereignisse ================= */
+function tabsRendern() {
+  $('#tabs').innerHTML = '<div>' + TABS.map(([id, t]) => `<button class="${tab === id ? 'an' : ''}" data-act="tab" data-t="${id}">${ICON[id]}${t}</button>`).join('') + '</div>';
+}
+function render(oben) { $('#app').innerHTML = V[tab](); tabsRendern(); if (oben) window.scrollTo(0, 0); }
+
+async function laden(sichtbar) {
+  const b = $('#neuladen'); if (b) b.classList.add('dreht');
+  const hole = n => fetch('data/' + n + '.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const [r, a, p] = await Promise.all([hole('rohdaten'), hole('analyse'), hole('prognosen')]);
+  if (r) D.roh = r; if (a) D.analyse = a; if (p) D.prog = p;
+  if (!r && sichtbar) toast('Keine Verbindung – zeige gespeicherte Daten');
+  render();
+}
+
+const ACT = {
+  tab: d => { if (tab === d.t) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; } tab = d.t; localStorage.setItem('briefing.tab', tab); render(true); },
+  neuladen: () => laden(true),
+  wert: d => wertDetail(d.id),
+  zu: () => $('#sheet').classList.remove('auf'),
+  zeitraum: d => { zeitraum = d.z; render(); },
+  stern: d => {
+    watch = watch.includes(d.id) ? watch.filter(x => x !== d.id) : [...watch, d.id];
+    localStorage.setItem('briefing.watch', JSON.stringify(watch));
+    if ($('#sheet').classList.contains('auf')) wertDetail(d.id);
+    render();
+  },
+  prompt: () => kopieren(claudePrompt()),
+};
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  const f = ACT[b.dataset.act]; if (f) { e.preventDefault(); f(b.dataset, b); }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') ACT.zu(); });
+['gesturestart', 'gesturechange'].forEach(t => document.addEventListener(t, e => e.preventDefault(), { passive: false }));
+// Beim Zurückkehren in die App neu laden, wenn die Daten älter als 30 Minuten sind
+let zuletzt = Date.now();
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - zuletzt > 30 * 6e4) { zuletzt = Date.now(); laden(); } });
+
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+tabsRendern();
+laden();
+</script>
+</body>
+</html>

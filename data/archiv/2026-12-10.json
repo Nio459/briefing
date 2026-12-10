@@ -1,0 +1,470 @@
+{
+ "datum": "2026-12-10",
+ "kurzfassung": [
+  "Die US-Notenbank hat die Zinsen erneut erhöht und weitere Schritte signalisiert; die Inflation liegt bei 3,7 %. US-Aktien fielen deutlich, der S&P 500 um rund 2 %.",
+  "Nvidia steht wegen Ermittlungen zu Chipverkäufen nach China unter Druck – die Aktie hat in einem Monat fast 29 % verloren. Broadcom und TSMC melden dagegen weiter starke KI-Nachfrage.",
+  "Die USA und China wollen ihren Handelswaffenstillstand verlängern, der am 10. Januar ausgelaufen wäre.",
+  "Putin hält an seinen Kriegszielen in der Ukraine fest; die EU vertagt den Streit um ihren Haushalt auf Januar.",
+  "In Israel stimmt das Parlament über eine neue Regierung ohne Netanjahu ab; Huthi-Rebellen trafen ein Hochhaus in Riad."
+ ],
+ "themen": [
+  {
+   "titel": "Fed erhöht die Zinsen und kündigt weitere Schritte an",
+   "region": "USA",
+   "lage": "Die US-Notenbank hat den Leitzins zum zweiten Mal in diesem Jahr angehoben und weitere Erhöhungen für 2027 signalisiert. Die Inflation lag im November bei 3,7 %. Der Dow Jones verlor rund 1.000 Punkte; Präsident Trump kritisierte den Fed-Chef Kevin Warsh öffentlich.",
+   "trend": "verschaerft",
+   "einschaetzung": "Solange die Inflation deutlich über dem Ziel liegt, dürfte die Fed an ihrem straffen Kurs festhalten. Der politische Druck auf die Notenbank könnte die Unsicherheit zusätzlich erhöhen.",
+   "markt": {
+    "betroffen": [
+     "US-Tech & Wachstumswerte",
+     "US-Staatsanleihen",
+     "Dollar",
+     "Gold"
+    ],
+    "richtung": "negativ",
+    "erklaerung": "Höhere Zinsen machen Kredite teurer und mindern den heutigen Wert künftiger Gewinne – das trifft hoch bewertete Tech-Aktien besonders. Der Dollar steigt, Gold verliert."
+   },
+   "werte": [
+    "SPX",
+    "NDX",
+    "US10Y",
+    "EURUSD"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "US futures fall after hawkish Fed as inflation test looms",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "Inflation remained high last month despite retreating gas prices, challenging consumers and the Fed",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjhmWERzQkI3VXp0NFJCNlZxUHI0bEpEenZqYXFZTFBROUdRTW1TRmUxRnRYajVCTHJYdVVQYnhDUklEZEZnY0VKVmJEOWtnY1kzZ2RCamE3UmtEQVN6U2dqUkh4V0tXcnpRYnNfNU42LTc4bUVuUExrNGhYYjNGTnM5U29lUm1PVVNWM2ZEdWhXbnA0R0d1dXZyMlZnSS1YNWc?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+     "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
+     "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Dollar nears 21-month highs after US inflation data",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Nvidia: Ermittlungen zu Chipverkäufen nach China belasten",
+   "region": "USA",
+   "lage": "Gegen Nvidia laufen Untersuchungen wegen mutmaßlich nach China umgeleiteter KI-Chips. Das Unternehmen warnt vor möglichen hohen Strafen im Zusammenhang mit Lieferungen nach Taiwan und prüft seine Exportkontrollen. CEO Jensen Huang muss erneut vor dem Kongress aussagen; sein Gehalt wurde auf 1 Dollar gesenkt.",
+   "trend": "verschaerft",
+   "einschaetzung": "Die rechtlichen Risiken sind noch nicht bezifferbar; Analysten sind gespalten, ob das Schlimmste eingepreist ist. Neue Details aus den Anhörungen könnten den Kurs weiter stark bewegen.",
+   "markt": {
+    "betroffen": [
+     "Nvidia",
+     "KI-Halbleiter",
+     "Nasdaq"
+    ],
+    "richtung": "negativ",
+    "erklaerung": "Nvidia ist einer der schwersten Werte im Nasdaq 100 und im FTSE All-World – Kursverluste wirken sich deshalb auch auf breite Indizes und ETFs aus."
+   },
+   "werte": [
+    "NVDA",
+    "NDX",
+    "VWCE"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "AP",
+     "titel": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
+     "link": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Nachfrage bleibt stark: Broadcom und TSMC übertreffen Erwartungen",
+   "region": "Global",
+   "lage": "Broadcom hat seine KI-Umsatzprognose für das Geschäftsjahr 2027 angehoben; die Aktie stieg um gut 3 %. TSMC meldete für November ein Umsatzplus von 63,5 % gegenüber dem Vorjahr. Gleichzeitig pausiert das von Nvidia unterstützte Unternehmen Nscale den Bau eines großen Rechenzentrums in West Virginia.",
+   "trend": "stabil",
+   "einschaetzung": "Die Nachfrage nach KI-Chips scheint intakt, die Börse unterscheidet aber stärker zwischen einzelnen Unternehmen. Verzögerte Rechenzentrumsprojekte wären ein frühes Warnsignal.",
+   "markt": {
+    "betroffen": [
+     "Halbleiter",
+     "Netzwerk-Chips",
+     "Speicherchips",
+     "Rechenzentren"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Starke Zahlen der Zulieferer stützen die Branche, während Zinsangst und Einzelrisiken wie bei Nvidia bremsen."
+   },
+   "werte": [
+    "AVGO",
+    "TSM",
+    "MU",
+    "ASML"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+     "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "titel": "USA und China wollen Handelswaffenstillstand verlängern",
+   "region": "Asien",
+   "lage": "Präsident Trump hat angekündigt, den Handelswaffenstillstand mit China zu verlängern, der am 10. Januar ausgelaufen wäre. Ein weiteres Treffen mit Xi Jinping wird vorbereitet; China erklärte, einen ausgeglicheneren Handel anzustreben.",
+   "trend": "entspannt",
+   "einschaetzung": "Eine Verlängerung würde neue Zölle vorerst abwenden. Offene Streitpunkte wie Exportkontrollen für Chips bleiben jedoch bestehen.",
+   "markt": {
+    "betroffen": [
+     "Exporteure",
+     "Halbleiter",
+     "Konsumgüter",
+     "Rohstoffe"
+    ],
+    "richtung": "positiv",
+    "erklaerung": "Weniger Zollrisiko entlastet Unternehmen mit Lieferketten in China und exportstarke europäische Firmen."
+   },
+   "werte": [
+    "AAPL",
+    "TSLA",
+    "MC"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Trump says US will extend trade truce with China",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "China says it will aim for more balanced trade, as another Trump-Xi meet looms",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Russland–Ukraine: Putin hält an Kriegszielen fest",
+   "region": "Osteuropa",
+   "lage": "Putin bezeichnete die Einnahme des Donbass in seiner Jahrespressekonferenz als „unausweichlich“. US-Außenminister Rubio nannte den ukrainischen Präsidenten Selenskyj „undankbar“ und äußerte sich skeptisch zu den Gesprächen. Die Ukraine hat einen Haushalt 2027 mit Rekordausgaben für Verteidigung beschlossen.",
+   "trend": "verschaerft",
+   "einschaetzung": "Eine baldige Waffenruhe wirkt derzeit unwahrscheinlich. Spannungen zwischen Washington und Kiew könnten den Druck auf Europa erhöhen, mehr Unterstützung zu leisten.",
+   "markt": {
+    "betroffen": [
+     "Europäische Rüstung",
+     "Energie",
+     "Euro"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Ein anhaltender Krieg stützt die Nachfrage nach Rüstungsgütern, belastet aber die europäische Konjunktur über Unsicherheit und Energiepreise."
+   },
+   "werte": [
+    "RHM",
+    "AIR"
+   ],
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "titel": "Jahrespressekonferenz: Putin gibt sich siegessicher und schwört Volk ein",
+     "link": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Putin sticks to Ukraine war demands as Russians ask when it will end",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+     "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "AP",
+     "titel": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Ukraine approves 2027 budget as defence spending hits record",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNE1wVHl6SE1LRHVVSTZjNGRPY1c0dHl4S0Y3WlF4TUdyeEl3bEpQSXg5ejBrcEViUTFzMEV1TWJ4UDl3MGh5cUp5Y1g1b3RwT3lIRG9FVlBSbW42OXd0dWh5OENYdjZJME55RlZvYlczQmdERk5KRkVPSkJoTks5LXhhYjA5V0FsWmIwMmxPS3BEclpUUG5nbGtGb1JhUFBCaDdfWk12SnlYbnNF?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "EU vertagt Haushaltsstreit – Einigung beim digitalen Euro",
+   "region": "Europa",
+   "lage": "Die Entscheidung über den nächsten EU-Haushalt von bis zu zwei Billionen Euro wurde auf Januar verschoben, nachdem Spanien eine Zustimmung im Dezember ausgeschlossen hatte. Die EU-Staaten einigten sich auf zentrale Punkte zum digitalen Euro. Vor Gericht verlor Meta einen Datenstreit mit der EU.",
+   "trend": "stabil",
+   "einschaetzung": "Der verschobene Haushalt verzögert Planungssicherheit für EU-Förderprogramme. Das Urteil gegen Meta stärkt die Regulierungsmacht der EU gegenüber US-Techkonzernen.",
+   "markt": {
+    "betroffen": [
+     "EU-Förderempfänger",
+     "US-Tech in Europa",
+     "Zahlungsdienstleister"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Kurzfristig kaum Marktwirkung; mittelfristig betreffen die Entscheidungen Infrastruktur, Rüstung und Digitalwirtschaft."
+   },
+   "werte": [
+    "META"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "EU delays budget showdown to January after Spain says it cannot agree deal this month",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTl3QWtsQU9lS0taU0lJRTZ2VS1MZUpDTEJtWktVSlg4NVBHWVAxRVFSY3owV2ttMFBidkE1YWtzTW5ZQVM2S1BFb0xFc0JsOTlmcnUyY2JFQVBidU5EallVTmFUN2hNWmYxb04tV3d1eFJQU2VxN0U1NEgyckVIU0R2SVFZTWszSnRJbVBsX0plN2REM3BQMVp1d1dpMlR5SExyVzVOZV93OTZkZmJ5ZTloalhlQQ?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Entscheidung über europäischen Haushalt auf Januar verschoben",
+     "link": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html"
+    },
+    {
+     "name": "AP",
+     "titel": "EU delays budget talks until January after Spain says it can’t approve a deal",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVJiLWUxblhJXy1wNHJ4SG9RYkZ4ZjllLW45QS1CQnRjeG1FZHNiRy1YRE0tT0U2b0dWLXVEck1XNkRpMFo4b3hXTkk5djFoX2w4b29FWDNQUDFfb2JnSTZXSWhBMllBbFh4RlhKMExlQkF3dm5WYnA3dHlRTzlfazFoZ09JQXEtQV9NLS1hMmJMc3FaVkhNLQ?oc=5"
+    },
+    {
+     "name": "DW",
+     "titel": "EU reaches key agreement on digital euro",
+     "link": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Meta loses fight in EU data dispute, court confirms EU regulatory power",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Nahost: Regierungswechsel in Israel möglich, Huthi-Angriff auf Riad",
+   "region": "Nahost",
+   "lage": "Das israelische Parlament soll über eine neue Regierung abstimmen, die Netanjahu ablösen würde. Huthi-Rebellen trafen ein Hochhaus in Riad, mindestens 13 Menschen wurden verletzt. Im Iran gibt es nach US-Angriffen auf die Gasinfrastruktur Versorgungsengpässe.",
+   "trend": "verschaerft",
+   "einschaetzung": "Angriffe auf Saudi-Arabien erhöhen das Risiko für die Ölversorgung in der Region. Ein Regierungswechsel in Israel könnte die regionale Politik verändern – die Richtung ist offen.",
+   "markt": {
+    "betroffen": [
+     "Öl",
+     "Energie",
+     "Fluggesellschaften",
+     "Rüstung"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Brent kostet rund 90 Dollar und liegt fast 48 % über dem Jahresbeginn. Weitere Angriffe auf die Golfregion könnten den Ölpreis treiben und die Inflation erhöhen."
+   },
+   "werte": [
+    "BRENT"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "The Latest: Israel’s parliament is set to vote on a new government that would replace Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "The challenges awaiting Israel's Eisenkot if he ousts Netanyahu",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+     "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "AP",
+     "titel": "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0FkRlNUZmFTVkVNeHUtU21xalVLd2dLLXB2TUNFako1QjNoU05YNnV4TFpjb01UeTBabzluOVdPRlpBVDlLUmtoTkx2Q2tSb25ad2d4eHJRRTlWUXRmLTNtQnNQMElXOEJiMEN5SUdyWWhyYVZ0cmJ2NV9faWJsMVFQZVFpRXNFd2RiTzdrQ2NsYWdXSnJ6SFFBbVExN3ZveUk3WmVVMmRRRXlBZHhjTmdYaVVKZUY0OEd3bzZR?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "Iran in public shutdown over flu outbreak and gas shortages",
+     "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "werte": [
+  {
+   "id": "NVDA",
+   "notiz": "−4,4 % heute, −29 % in einem Monat. Belastend sind die Ermittlungen zu Chiplieferungen nach China, mögliche Strafen und eine neue Anhörung im Kongress.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Chinese executive charged in US Nvidia chip case says company operating normally",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "MU",
+   "notiz": "Kaum verändert, seit Jahresbeginn rund +159 %. Micron gilt als Gradmesser für die KI-Nachfrage; nächste Woche stehen Quartalszahlen an, die Meinungen der Analysten gehen auseinander.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzFwZW1lQWgyNXVZcTd1N0hTSnJKdU5zSkU4Y0duQlZ6dGExOFZZd3QyUUVfNnExcVYwOGxkM0J4aXQ0ZzRoOExrUXJHdVlsdVVwbDhBM0U1aWVMZlRxTnptNkJGOHM0dDB2WG54Y2pWaDdSbXVxWV9IVEJCNDk0YkpDLVd1ZzRGQ0hwR2I1SmdwUm02c3dfQ2d3bmRhZw?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW43RDBETHh0X09lTWo5eXNrdXRNd0JKQmZwWXpXM0dPTzFZODRTZTFWcFlyVkpKR3JqSENIRDBfMUt4YUZ1R2RKWERjSmN1LWxjSlZjcVJ4c3RTUXFzSHU3QXQyTHhma2dwNTVkRHF6TG1DU3N2bW9lNVZDWHlnTnY3UW13NndYcUhBS1NUVkhPc2g3LVE0RmRmMUprN0w4d2k1eXZKcmxQMFFXOTMyZVRQd2xlWl9weDllekhWQmdZLU5vUlV6eWZDTGhsQQ?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdllGMU5JZmE0UjdCR3RIazNDU1RjNUlWZjVkVjlTbGJXTW85a3B1dk9qTEZzZ0xXelhWaDBpQjNBamhhbUFFajJJR2QtcHBhcW50ell0ODFTX1dPS20zTUZKOGU3MzVHdTUtNW5WVHpHMXQ5ZzdLUS1yVWtqejhqWnhYdnE4a0hwaml5Mk9qREhkRXZDS2k4dkVmXzRBMktZdXZ1Um5ESjBKTDFQTDdIRE9pcDZQd3VyUm1PalREYWowSXhw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "IONQ",
+   "notiz": "−2,4 % heute, +9 % in der Woche. IonQ soll Dienste für einen geplanten Quantencomputing-Standort in Utah liefern.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "IonQ to Provide Services to Planned Quantum-Computing Site in Utah",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYWxpRUV5aTgxY1J2MHFXQWdyaFZoM25sNHh3ZW9BRW8ybGd2MXltdjlNRW5nLWlTVjZoaFZEdnJnZHB1ZEV2U0dUb0t1djQzWjlyS25YSVdGMHZMTG9OU0JkMXJOeDZFQmxoM2N5TERESjU2ZVV5eDBVZmlyNHE1UnVoclBuckVjbDFJVFQ2My0wQ0g5MUVkNjJfZVB6bTVQTVFQSFdjd0VrRlcyaUVJM2NrSFJ5c213VjFnaEkyUndWa0tKVVE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "DTE",
+   "notiz": "−0,5 % heute, ruhiger als der Gesamtmarkt. Das Handelsblatt berichtet über Chatnachrichten des früheren Chefs der US-Tochter T-Mobile.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Deutsche Telekom: Die geheimen Chats des ehemaligen T-Mobile-Chefs",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcWRKanZ6a3htdVBaMEdxSGRDN2pJbzRtd21LTGtVeENydVdCdmQ1MUdRbGhZSnhfYjdheHBJU20tRmFtYV9UVTRYX2M2Sms5Z09jeGhEZGdpMUZhaUx1TVQwUGRxNEF6ZjVvR2k5NUpfcDZ4QXhMa0dScnBLUFRXVVBnWkVtOFY4LUlBb2hYZHA5dkg2RHhkUWc2ajFDWktObGdKZ0RIVUg2ZURXNUhHMjNPRDRfbkJ6eXhMbElrTFNtbDd2NU5scw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "SAP",
+   "notiz": "−3,4 % heute, −11 % in einem Monat. Laut Handelsblatt häufen sich nach einem IT-Sicherheitsvorfall Probleme bei SAP-Produkten.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Software: Nach IT-Sicherheitsvorfall häufen sich Probleme bei SAP-Produkten",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQampOSkNvclNGMUg5UXlrMnFPN25ibGRrbXpmWGdLTU5aMklGTnJ1NkxxTDJyLWdpTmQyLTFfeWhBdkFCRW1xc3N1aU1ValVrMi1sd1BVNW15Z2ZIWEhmd0txZ0JmLW9qLVItTWZtcG1fNHBvWGlLU0JuWG5ycTJMeF9ySWs4a0NNeGp0ZVRJWG4yRmoxNURJTTU1Tmhpd2t3Z2JsQkt0TzVGMkxrX3RmQkg1VTRyOUxycXFwLWRrOW12WFIxNVJvcW5nM1F3RS1aaElSbU1n?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "RHM",
+   "notiz": "+3,1 % heute, aber −48 % seit Jahresbeginn. Die Börsen-Zeitung beschreibt, dass Rheinmetall um die Glaubwürdigkeit bei Anlegern kämpft.",
+   "quellen": [
+    {
+     "name": "Börsen-Zeitung",
+     "titel": "Rheinmetall kämpft um die Glaubwürdigkeit - Börsen-Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWRVS09GV0o4TlZRTVp5eHVzZE5MNGhCUGEtalZKWl9TejNsMkZLNVExN25VTENHWDBsS0pJVjVrMmw4cHV2NFZQTkZmTUtGNlVWc3pVQktnb001ZTljX2VodDVXYUc0cTUyUk1RQ25QRzZSbnF1bHVBUzdROTdoWjc5cnJiaVVlUVExWHNVdE9OVjg?oc=5"
+    }
+   ]
+  }
+ ],
+ "europa_chancen": [
+  {
+   "titel": "Verteidigung: Kein Ende des Kriegs in Sicht, EU baut Militärlogistik aus",
+   "warum": "Putin bekräftigt seine Kriegsziele, die Ukraine plant Rekordausgaben für Verteidigung, und die EU gibt Militärtransporten im Krisenfall Vorrang. Das spricht für eine anhaltend hohe Nachfrage nach Rüstungsgütern in Europa.",
+   "werte": [
+    "RHM",
+    "AIR"
+   ],
+   "risiko": "Rheinmetall hat seit Jahresbeginn fast die Hälfte verloren und kämpft laut Börsen-Zeitung um Glaubwürdigkeit. Fortschritte bei Friedensgesprächen könnten die Erwartungen schnell dämpfen.",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "titel": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
+     "link": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Ukraine approves 2027 budget as defence spending hits record",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNE1wVHl6SE1LRHVVSTZjNGRPY1c0dHl4S0Y3WlF4TUdyeEl3bEpQSXg5ejBrcEViUTFzMEV1TWJ4UDl3MGh5cUp5Y1g1b3RwT3lIRG9FVlBSbW42OXd0dWh5OENYdjZJME55RlZvYlczQmdERk5KRkVPSkJoTks5LXhhYjA5V0FsWmIwMmxPS3BEclpUUG5nbGtGb1JhUFBCaDdfWk12SnlYbnNF?oc=5"
+    },
+    {
+     "name": "Börsen-Zeitung",
+     "titel": "Rheinmetall kämpft um die Glaubwürdigkeit - Börsen-Zeitung",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWRVS09GV0o4TlZRTVp5eHVzZE5MNGhCUGEtalZKWl9TejNsMkZLNVExN25VTENHWDBsS0pJVjVrMmw4cHV2NFZQTkZmTUtGNlVWc3pVQktnb001ZTljX2VodDVXYUc0cTUyUk1RQ25QRzZSbnF1bHVBUzdROTdoWjc5cnJiaVVlUVExWHNVdE9OVjg?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Infrastruktur: europäische Zulieferer für Chips und Stromnetze",
+   "warum": "Die starken Zahlen von TSMC und Broadcom zeigen, dass weiter massiv in KI-Rechenzentren investiert wird. Davon profitieren können auch europäische Ausrüster wie ASML (Chipmaschinen), Infineon (Leistungshalbleiter), Schneider Electric und Siemens Energy (Stromversorgung).",
+   "werte": [
+    "ASML",
+    "IFX",
+    "SU",
+    "ENR"
+   ],
+   "risiko": "Einzelne Rechenzentrumsprojekte werden bereits verschoben; steigende Zinsen und hohe Bewertungen machen die Branche anfällig für Rückschläge.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+     "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+    }
+   ]
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-01-10",
+   "was": "Handelswaffenstillstand USA–China läuft aus (Verlängerung angekündigt)",
+   "warum_wichtig": "Ohne Verlängerung drohen neue Zölle."
+  },
+  {
+   "datum": "2027-01-27",
+   "was": "Zinsentscheid der US-Notenbank (FOMC)",
+   "warum_wichtig": "Polymarket sieht eine weitere Erhöhung um 0,25 Prozentpunkte als wahrscheinlich."
+  }
+ ]
+}
