@@ -23,12 +23,12 @@ html,body{margin:0;background:var(--bg);color:var(--text);font:17px/1.4 -apple-s
 button{font-family:inherit;font-size:inherit;color:inherit}
 a{color:var(--accent);text-decoration:none}
 [hidden]{display:none!important}
-#app{max-width:680px;margin:0 auto;min-height:100vh;padding:calc(env(safe-area-inset-top) + 12px) max(var(--rand),env(safe-area-inset-right)) calc(var(--tab) + 28px) max(var(--rand),env(safe-area-inset-left))}
+#app{max-width:680px;margin:0 auto;min-height:100vh;padding:calc(env(safe-area-inset-top) + 18px) max(var(--rand),env(safe-area-inset-right)) calc(var(--tab) + 28px) max(var(--rand),env(safe-area-inset-left))}
 .kopfzeile{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 0 16px}
 .datum{font-size:13px;font-weight:600;color:var(--sub);text-transform:uppercase;letter-spacing:.03em}
 h1{font-size:32px;font-weight:700;margin:2px 0 4px;letter-spacing:-.015em;line-height:1.15}
 .stand{font-size:13px;color:var(--sub)}
-.rund{width:40px;height:40px;border-radius:50%;background:var(--card);box-shadow:var(--shadow);border:0;display:grid;place-items:center;color:var(--accent);cursor:pointer;flex:none;margin-top:4px}
+.rund{width:40px;height:40px;border-radius:50%;background:var(--card);box-shadow:var(--shadow);border:0;display:grid;place-items:center;color:var(--accent);cursor:pointer;flex:none;margin-top:4px;margin-right:2px}
 .rund svg{width:20px;height:20px}
 .rund.dreht svg{animation:dreh 1s linear infinite}
 @keyframes dreh{to{transform:rotate(360deg)}}
@@ -37,7 +37,8 @@ h1{font-size:32px;font-weight:700;margin:2px 0 4px;letter-spacing:-.015em;line-h
 .karte{background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:16px 18px;margin:0 0 10px}
 .hinweis{font-size:13px;color:var(--sub);line-height:1.45;margin:14px 4px}
 /* Markt-Leiste */
-.leiste{display:flex;gap:8px;overflow-x:auto;margin:0 calc(-1 * var(--rand)) 4px;padding:2px var(--rand) 8px;scrollbar-width:none;scroll-snap-type:x proximity}
+.leiste{display:flex;gap:8px;overflow-x:auto;margin:0 calc(-1 * var(--rand)) 4px;padding:2px var(--rand) 8px;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding-inline:var(--rand)}
+.leiste::after{content:"";flex:0 0 calc(var(--rand) - 8px)}
 .leiste::-webkit-scrollbar{display:none}
 .chip-kurs{flex:none;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:10px 13px;min-width:112px;border:0;text-align:left;cursor:pointer;scroll-snap-align:start}
 .chip-kurs .n{font-size:12px;color:var(--sub);white-space:nowrap}
