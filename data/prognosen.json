@@ -43,6 +43,54 @@
    "markt": null,
    "status": "offen",
    "verlauf": []
+  },
+  {
+   "id": "p-20261210-4",
+   "erstellt": "2026-12-10",
+   "faellig": "2026-12-17",
+   "frage": "Erhöht die Bank of England bei ihrer Sitzung am 17.12.2026 den Leitzins?",
+   "wahrscheinlichkeit": 0.8,
+   "bereich": "Zinsen",
+   "kriterium": "Offizielle Mitteilung der Bank of England vom 17.12.2026: Anhebung des Leitzinses = eingetreten.",
+   "begruendung": "Weltweit straffen Zentralbanken (Fed, Bank of Canada, HKMA haben erhöht). Leicht unter dem Prognosemarkt, da das Ergebnis nicht aus den Rohdaten belegt ist.",
+   "markt": {
+    "quelle": "Polymarket",
+    "titel": "Bank of England decision in December?",
+    "ja_pct": 85.5,
+    "link": "https://polymarket.com/event/bank-of-england-decision-in-december-2026"
+   },
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261210-5",
+   "erstellt": "2026-12-10",
+   "faellig": "2026-12-17",
+   "frage": "Ist bis zum 17.12.2026 eine neue israelische Regierung ohne Netanyahu als Premier im Amt?",
+   "wahrscheinlichkeit": 0.9,
+   "bereich": "Geopolitik",
+   "kriterium": "Berichte von Reuters/AP bis 17.12.2026: Knesset hat die Regierung unter Eisenkot bestätigt und Netanyahu ist nicht mehr Premier = eingetreten.",
+   "begruendung": "Das Parlament stimmt laut AP/Reuters über die neue Regierung ab; der Prognosemarkt sieht den Wechsel als nahezu sicher. Abschlag für Verzögerungen oder Formfehler.",
+   "markt": {
+    "quelle": "Polymarket",
+    "titel": "Netanyahu out by...? (Dec 20, 2026)",
+    "ja_pct": 98.5,
+    "link": "https://polymarket.com/event/netanyahu-out-before-2027"
+   },
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261210-6",
+   "erstellt": "2026-12-10",
+   "faellig": "2027-01-29",
+   "frage": "Schließt Brent-Rohöl am 29.01.2027 über 80 US-Dollar?",
+   "wahrscheinlichkeit": 0.78,
+   "bereich": "Rohstoffe",
+   "kriterium": "Schlusskurs Brent am 29.01.2027 laut Kursdaten (Abschnitt KURSE) über 80,00 USD = eingetreten.",
+   "begruendung": "Brent steht bei 90,35 USD (Monat -1,2 %, Woche -5,2 %); ein Absinken um über 11 % in sieben Wochen ist möglich, aber nicht der Normalfall. Nahost-Spannungen (Huthi-Angriff auf Riad) stützen den Preis.",
+   "status": "offen",
+   "verlauf": []
   }
  ]
 }
