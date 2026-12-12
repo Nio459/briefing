@@ -1,0 +1,540 @@
+{
+ "datum": "2026-12-12",
+ "kurzfassung": [
+  "Israel hat mit Gadi Eisenkot einen neuen Premierminister; Anleger setzen laut MarketWatch auf ein Ende des Iran-Kriegs, Brent fiel am Freitag um 6,25 % auf 84,54 USD.",
+  "Putin hat laut Trump und Reuters einer Feiertags-Feuerpause in der Ukraine zugestimmt; zugleich meldet Reuters nach einer Autobombe in Kiew und Angriffen auf Busse 25 Tote.",
+  "An den Börsen belasten Zinssorgen und Zweifel an der Finanzierung von KI-Rechenzentren: Nvidia verlor in der Woche 14,9 %, der DAX schloss 1,1 % im Minus, der VIX liegt bei 23,4.",
+  "US-Inflation bei 3,7 %, Fed-Vertreter sprechen über weitere Zinserhöhungen; die Bank of England dürfte laut Reuters-Umfrage am 17.12. erhöhen.",
+  "In der EU gibt es eine Einigung zum digitalen Euro, die Haushaltsentscheidung ist erneut vertagt."
+ ],
+ "themen": [
+  {
+   "titel": "Israel: Eisenkot löst Netanyahu ab, Ölpreis fällt",
+   "region": "Nahost",
+   "lage": "Gadi Eisenkot hat die Abstimmung gewonnen und ist neuer Premierminister Israels (AP, Tagesschau). Er kündigt laut Reuters an, das Militär zu stärken, und traf am ersten Tag Netanyahu; Trump lud ihn laut AP ins Weiße Haus ein, Netanyahu will laut BBC weiterkämpfen. Brent und WTI standen laut MarketWatch vor ihren größten Tagesverlusten seit Anfang November; die Huthi drohen laut Reuters Riads Türmen und dem Hafen Dschidda.",
+   "trend": "entspannt",
+   "einschaetzung": "Der Tagesschau zufolge bringt der Wechsel einen anderen Ton, aber keinen kompletten Kurswechsel; die Ölpreis-Reaktion beruht auf Hoffnungen und könnte sich bei neuen Angriffen (Risiko: Huthi-Drohungen) schnell umkehren.",
+   "markt": {
+    "betroffen": [
+     "Öl",
+     "Fluggesellschaften",
+     "Energiewerte",
+     "Inflationserwartungen"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Sinkende Friedenserwartungs-Risikoprämien drücken den Ölpreis, was Inflationsdruck mindern kann, aber Energiewerte belastet."
+   },
+   "werte": [
+    "BRENT"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDR3am5CWldSMzF3ZnQ0Y1ZLNHNlNHZrYllFa29aRVlVeFU5ZXF4VldyWVA5UGJZMFBXSGN4Q1NEMXZsSElVNnRLeWtMY0VKU2lRSENNVzA2REViNkFLUUlIVVBaWHNzQUc5dExfRThZRVptRnc1SXZLOVRMdXEyc3lXa0hSN2Zzb1FIdGg5dlFrRnZxMV9ONEtkTFFOVnVxVWZv?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVU9taWplSHBxMXZoMDlxeVNoX1dBNk1PNFBFNl9Fd2RYendlem9uczBERzl0UUlPdE1lSTYyMjdmeWhGeXA3V09zNEdSZ01IRlN5dTRQU2M4VG53NG0zenlqUy1GZWl1OXY0UHZENUIzNkpSNGhWWVJPWFJ5d1dXaWJUaThuZUVESHJZRXlXVF84QnRuVzhvdXc4MG1QQU5Ba2R2Ums1QW56ZFR6WnVR?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
+     "link": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
+     "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories"
+    },
+    {
+     "name": "AP",
+     "titel": "Trump invites Israel’s Eisenkot to the White House as both sides seek to mend ties",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRExDNlMzTzlSdDQ5S1JMVzRtMzZkZE1yTy13VjNuSWRuMkl5M2xGeUNMMWNYZ2JYOWZ0RzF3TTY5WWswU3I0TVh3ZkdwWWVFdENrSG5LdmljMkpGVVNPOTRmTG1yOTZBSUJlNmdyNUN2WlR1ZzFNN2tESFl4d3JOQ1VBdXFRdXRwOU5Cd0NsRzQ4TlJTdDBpUks1NHZPZUhQMEJGOHN6c1BvYXBfR0E?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Börsenangst: Finanzierung von Rechenzentren und Nvidia unter Druck",
+   "region": "Global",
+   "lage": "Der Stopp bzw. das Platzen der Finanzierung eines US-Rechenzentrumsprojekts verunsichert laut Handelsblatt und Tagesschau Anleger weltweit; Asiens Leitindizes verloren teils mehr als 5 %. Nvidia steht zusätzlich im Kongress unter Druck (BBC, Reuters), sein Chef Huang bekam laut BBC nur noch 1 USD Gehalt. Gleichzeitig meldeten Broadcom (KI-Umsatzprognose angehoben, Reuters) und TSMC (Novemberumsatz +63,5 %, Reuters) starke KI-Nachfrage. Am Freitag stiegen Broadcom +7,9 %, Micron +6,8 %, Meta +5,3 %.",
+   "trend": "verschaerft",
+   "einschaetzung": "Die Nachfrage nach KI-Chips scheint intakt, die Zweifel betreffen Finanzierung und Bewertung; das Risiko liegt in kreditfinanzierten Anbietern, während Marktführer stärker belegt sind.",
+   "markt": {
+    "betroffen": [
+     "Halbleiter",
+     "KI-Infrastruktur",
+     "Technologieaktien"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Finanzierungsprobleme einzelner Rechenzentrums-Projekte belasten die Erwartungen für Chip-Absatz; starke Zahlen von Broadcom/TSMC wirken gegenläufig."
+   },
+   "werte": [
+    "NVDA",
+    "AVGO",
+    "MU",
+    "TSM"
+   ],
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Geldanlage: Neue Angst um den KI‑Boom – „Investoren verkaufen nahezu alles“",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
+     "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Märkte: Starke Verluste an Asiens Börsen – Zinssorgen und Nvidia belasten Aktienmärkte",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/maerkte-zinssorgen-und-nvidia-belasten-boersen-in-asien/100276933.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "titel": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Zinsen: Inflation 3,7 %, weitere Anhebungen im Gespräch",
+   "region": "USA",
+   "lage": "Die US-Verbraucherpreise sanken im November laut CNBC/BBC zum Vormonat, die Jahresrate blieb bei 3,7 %. MarketWatch beschreibt, dass Fed-Vertreter nach über einem Jahr hoher Inflation deutlich schärfer über Zinserhöhungen sprechen; JPMorgans Camporeale erwartet laut CNBC im Januar eine weitere Erhöhung. Fed-Gouverneurin Cook will laut AP nicht zur Anhörung im Weißen Haus erscheinen und nennt sie einen „Hinterhalt“. Die 10-jährige US-Rendite liegt bei 4,89 %.",
+   "trend": "verschaerft",
+   "einschaetzung": "Höhere Zinsen könnten Bewertungen von Wachstumsaktien belasten; der Prognosemarkt Polymarket sieht für Januar zu 73,5 % eine Erhöhung um 25 Basispunkte. Risiko: Streit zwischen Regierung und Fed um Unabhängigkeit.",
+   "markt": {
+    "betroffen": [
+     "US-Staatsanleihen",
+     "Technologieaktien",
+     "US-Dollar",
+     "Banken"
+    ],
+    "richtung": "negativ",
+    "erklaerung": "Steigende Leitzinserwartungen erhöhen Renditen und Diskontsätze, was langlaufende Wachstumswerte belastet."
+   },
+   "werte": [
+    "US10Y",
+    "US2Y",
+    "SPX",
+    "JPM"
+   ],
+   "quellen": [
+    {
+     "name": "CNBC",
+     "titel": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+     "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "US inflation steady at 3.7% - here's what is happening with prices",
+     "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+     "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+    },
+    {
+     "name": "AP",
+     "titel": "Federal Reserve’s Cook says White House hearing is and ‘ambush’ that she won’t attend",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFY0RHBXc1c4T19ldHZZeUdITHMyMVdFcnNtSW1iSjRBUzhrY2xkeU5nZ2RRNGdNUFlOOThDOXhRUzVPcGxfYWZLdm1na1Q2aXdYc3RaZTZoa1hrOW8wdlIwRUZUUkZ4S1Bwa3M3a2RwdUM1Q0RMbDR3dTJ5YTJ6dC11UDRFb01raG5CSVU1aw?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "titel": "The Fed will hike rates once more in January, says JPMorgan's Phil Camporeale",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcTNTVlRRVHloMmhveHdkdk5kdVJyV3VKODNIeEt0UUo3ejBtOGZqdVZ1RnVnQXZ4UG9oUnU5cjY1Snl6M2dEZl91LXA3U0ZEWkZRTlRSVHM5UDIyTWtwaTBkUkxTdWtuamZ2Wmg4aFZ1OV9kWG5pSWtuY1ZCVU1qOEh1UjFhb0FucFZ3Z0tEdGFFbHFzV1BDdEplWnFVb3JmZHdvLXl4ZkZxTzVGb2VibjExOHJQeUVuSmc?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Bank of England: Mehrheit erwartet Zinserhöhung am 17. Dezember",
+   "region": "Europa",
+   "lage": "Laut Reuters-Umfrage kippt die Mehrheitsmeinung auf eine Erhöhung auf 4,25 %; Standard Chartered erwartet ebenfalls eine Anhebung (Reuters). Die britische Wirtschaft stagnierte im Oktober laut BBC, die französische Inflation sank im November auf 3,1 % (Reuters).",
+   "trend": "verschaerft",
+   "einschaetzung": "Eine Anhebung bei stagnierender Wirtschaft könnte das Wachstum weiter bremsen; der Prognosemarkt sieht eine Erhöhung zu 83,5 %.",
+   "markt": {
+    "betroffen": [
+     "Pfund",
+     "britische Staatsanleihen",
+     "Banken"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Höhere Zinsen stützen die Währung und Bankmargen, belasten aber Konjunktur und Immobilien."
+   },
+   "werte": [
+    "DAX"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "BoE to hike rates to 4.25% on December 17, majority view flips from hold",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Standard Chartered says Bank of England to raise interest rates next week",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcngwQlFwTDB3aER4anZrMzd4cXlOYVRBSXZwdGhmT1daVEwtRFdQTVE5ZVNNR3gxWU1fNF9zOE44cl92aTlJSktyR0hDWkVPaGlpZWxTeUl1ckxBdlF3OUtjbGRLRGFwTXRoYjZRdzdNLXFtR2RjdmVqT0xhVVdTc0VmYTdmZUxqZ1JmelhBcHh5WFRUSno3NVZlUnJMcThia3ZGTkZlZGhiM1F3QTdobVp5UGdFUmRUaHc?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "UK economy stalls in October but overall growth robust",
+     "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "French inflation slows to 3.1% in November",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmRnV1VoVWdtZVUtaGhoQi01dHlWYWZqZXBLMkJDNGJlMkwxV1U5c1l3VGhfNmdCNjlRMW5pdW9laF9Ub0JXSDJfcy04bGREZW9Ka2VBeVZfQjRtM2RGb01lLThjSHpub0ljS0tsNkR0ZW1BMnRvRXNndjhtTml1bVo2cFI1ZkJiNFlKampB?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Ukraine: Feiertags-Feuerpause vereinbart, Angriffe gehen weiter",
+   "region": "Osteuropa",
+   "lage": "Putin hat laut Trump zwei zeitlich begrenzten Feuerpausen zugestimmt (Tagesschau, Reuters). Zugleich tötete eine Autobombe in Kiew laut Reuters/AP einen General; bei Angriffen auf Busse starben laut Reuters insgesamt 25 Menschen, Selenskyj nennt sie „wahnsinnig“ (BBC). Die EU-Botschafter einigten sich laut Reuters auf neue Russland-Sanktionen.",
+   "trend": "stabil",
+   "einschaetzung": "Die Feuerpause könnte kurzfristig entlasten, die Angriffe zeigen aber, dass sie noch nicht belastbar ist; Details und Dauer sind in den Meldungen nicht belegt.",
+   "markt": {
+    "betroffen": [
+     "Rüstung",
+     "Energie",
+     "Europäische Aktien"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Ein dauerhaftes Ende der Kämpfe könnte Rüstungswerte belasten und Europas Energiepreise entlasten; bislang überwiegt die Unsicherheit."
+   },
+   "werte": [
+    "RHM"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Putin stimmt laut Trump zwei Feuerpausen zu",
+     "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+     "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkJyNnRVb005U0VaZVc2ZUJvWWtoNGlBSlhRbkVIZnpqYXdzcndqa0Rvd2hQYlB6enJjbXRuQ0F1aERqRmRhb2MzaWdnS2VfNXVJUXhHeHpicFNRaXViVEpHWndfVldqSkhvcnVxcU9nbnZOV3NDd18tMldqdGhISXktdTZsMHlzUi1TRjBueWx0OC1uRm1qSG55T2c5N18xczhnQ0t1S3I2WTZINmtmSEZBLW4?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "EU: Einigung zum digitalen Euro, Haushaltsstreit vertagt",
+   "region": "Europa",
+   "lage": "EU-Staaten und Parlament einigten sich laut Handelsblatt und DW auf ein Gesetz zum digitalen Euro; Händler könnten mit geringen Gebühren rechnen, die Banken sind laut Handelsblatt skeptisch. Die Verhandlungen über den EU-Haushalt sind laut DW erneut verschoben, was die Ukraine-Unterstützung in der Schwebe lässt. Unicredit hält laut Handelsblatt erstmals eine Mehrheit an der Commerzbank.",
+   "trend": "stabil",
+   "einschaetzung": "Der digitale Euro könnte Gebühreneinnahmen europäischer Banken belasten; der verschobene Haushalt erhöht die Planungsunsicherheit für Verteidigung und Ukraine-Hilfe.",
+   "markt": {
+    "betroffen": [
+     "Banken",
+     "Zahlungsdienstleister",
+     "Staatsanleihen Europas"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Geringere Händlergebühren treffen Kartenanbieter und Banken, Visa/Mastercard-Abhängigkeit sinkt."
+   },
+   "werte": [
+    "DAX",
+    "SX5E",
+    "DE10Y"
+   ],
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Zahlungsverkehr: So sieht die EU-Einigung zum digitalen Euro aus",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/zahlungsverkehr-so-sieht-die-eu-einigung-zum-digitalen-euro-aus/100276627.html"
+    },
+    {
+     "name": "DW",
+     "titel": "EU reaches key agreement on digital euro",
+     "link": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "DW",
+     "titel": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+     "link": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "CoBa-Übernahme: Unicredit hält erstmals Mehrheit an Commerzbank",
+     "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/coba-uebernahme-unicredit-haelt-erstmals-mehrheit-an-commerzbank/100277048.html"
+    }
+   ]
+  },
+  {
+   "titel": "USA: Shutdown-Risiko und wachsendes Defizit",
+   "region": "USA",
+   "lage": "Der Kongress dürfte laut MarketWatch einen Shutdown abwenden, rechnet aber mit weiteren Haushaltskämpfen im nächsten Jahr. Das US-Defizit lag in den ersten zwei Monaten des Haushaltsjahres 2027 bei 587 Mrd. USD (Reuters); im November stieg es laut CNBC um 28 % zum Vorjahr.",
+   "trend": "stabil",
+   "einschaetzung": "Hohe Defizite könnten Renditen stützen; ein Shutdown-Risiko bleibt Börsenthema (Handelsblatt nannte es als Belastung).",
+   "markt": {
+    "betroffen": [
+     "US-Staatsanleihen",
+     "US-Dollar"
+    ],
+    "richtung": "negativ",
+    "erklaerung": "Mehr Anleiheemissionen und Haushaltsstreit können Renditen und Volatilität erhöhen."
+   },
+   "werte": [
+    "US10Y",
+    "VIX"
+   ],
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+     "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
+    },
+    {
+     "name": "Reuters",
+     "titel": "US racks up $587 billion deficit for first two months of fiscal 2027",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "titel": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+     "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Börse am 11. Dezember: Dax vorbörslich unter Druck – Sechs Punkte, die für Anleger heute wichtig sind",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html"
+    }
+   ]
+  }
+ ],
+ "werte": [
+  {
+   "id": "NVDA",
+   "notiz": "Nvidia verlor in der Woche 14,9 % und im Monat 24,2 %; Huang steht im Kongress unter Druck (BBC, Reuters), am Freitag +2,0 %.",
+   "quellen": [
+    {
+     "name": "BBC",
+     "titel": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "AVGO",
+   "notiz": "Broadcom stieg am Freitag um 7,9 %, nachdem das Unternehmen laut Reuters die KI-Umsatzprognose für das Geschäftsjahr 2027 angehoben hat.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Broadcom’s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUS1XVU5Pc2RvU3VHMlFtdXB6VzRtbUxORzZPbm1yYXU2d2JTczNiQjhCRHFCMjBxYXVvUGRsZDV5ZFhrVklibm1NQTd1MlhkR3lZWFpuNmtYc2t5UnU0dzJiUlNocE1CbFpvTGpxNTJYNUtfZW9BNVN5Y2pTQm1IajB4U2J4UWhTS0RodDVJRXltOW9FczA2a19KUzhqN0lEZWlrd0xjN3d4SjFD?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "MU",
+   "notiz": "Micron erholte sich laut MarketWatch nach einem Ausverkauf (Tag +6,8 %); seit Jahresbeginn +165 %.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "Micron’s stock leads S&P 500 gainers as it rebounds from a bruising selloff",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzFwZW1lQWgyNXVZcTd1N0hTSnJKdU5zSkU4Y0duQlZ6dGExOFZZd3QyUUVfNnExcVYwOGxkM0J4aXQ0ZzRoOExrUXJHdVlsdVVwbDhBM0U1aWVMZlRxTnptNkJGOHM0dDB2WG54Y2pWaDdSbXVxWV9IVEJCNDk0YkpDLVd1ZzRGQ0hwR2I1SmdwUm02c3dfQ2d3bmRhZw?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYW43RDBETHh0X09lTWo5eXNrdXRNd0JKQmZwWXpXM0dPTzFZODRTZTFWcFlyVkpKR3JqSENIRDBfMUt4YUZ1R2RKWERjSmN1LWxjSlZjcVJ4c3RTUXFzSHU3QXQyTHhma2dwNTVkRHF6TG1DU3N2bW9lNVZDWHlnTnY3UW13NndYcUhBS1NUVkhPc2g3LVE0RmRmMUprN0w4d2k1eXZKcmxQMFFXOTMyZVRQd2xlWl9weDllekhWQmdZLU5vUlV6eWZDTGhsQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "META",
+   "notiz": "Meta stieg am Freitag um 5,3 %; gleichzeitig verlor der Konzern laut Reuters und DW Gerichtsstreit gegen das EU-Verbot personalisierter Werbung.",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "titel": "Meta soars in a tough week for the market. What's going right there",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXlncXFTQ2RtdEZiX3BsR2g1c2xpNXRtQ0s3ZUp0ZGd3UHRvVlpiNmZpcUt5OGRxYnhQZXNyZ2lDckdzYm5Xc1NiZ01Sd0VwaTZvN0ozc0VLZGxxclBPeVFkUWtvTEUxMl9FLVZPdGpsOVd1Mm1JUEl4bWNDcEJSR29CRS1zWDlzVUk5TEVBVnV2dWRmZ3FaNVhpTUJBRUctLWRXcXllalJoUkoxNkJaREFVbEE0Wkk?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Meta loses fight in EU data dispute, court confirms EU regulatory power",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5"
+    },
+    {
+     "name": "DW",
+     "titel": "Meta loses appeal against EU's ban on targeted advertising",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWG9YQjNoenhaajMyNDlEQURaeE8ycWpWZ2RhbUtsS1lJVlNMckFjZUVyS05yRURfVWQxLWxNY3BvNUc5LXBxVWNRa0hYREhtZTZtNE03dDgxVGRualZVMmFKM3hkdnRldnJXeGRRZ2tTV0Fmb0JsMTB3Y1dyRnhNa3p5TnJOUkpCWjVFdFRKYXkxemhj0gGUAUFVX3lxTE4waDlLZHo4X1NnbnFGeFFGS0d0eWFIdUN4Y1h2aE9qVzY1RDMweklqaFJLZENFN3FCSm16anJ6ZmU4VHBXSnVLOC1SbHhoemMyNlJlcnByZzdJV2dXVjZ4bjREUktodVpUSllJMTd2eTROa2E2azVaQ0RJRGVUc0JHMGEycERURVZrcjVsVFB3Rzlxa08?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "TSM",
+   "notiz": "TSMCs Novemberumsatz stieg laut Reuters und CNBC um 63,5 % zum Vorjahr, getrieben von KI-Nachfrage.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "TSMC's November revenue jumps 63.5% y/y on AI demand",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "titel": "TSMC’s November sales jump as AI chip demand stays strong",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUTdQb044OFFuZ25FZHVUYWhUUUR6a0Z2NUhnV2Q1ZWpxQmM0cHJQbEVya1BiN1VFQTZwVGEycGJWN3RsQWtJNEdEekpzdEMyUE8yT1MxUk9WY29EeVZwR3JsRzZzd3lIdGVMbDYwenXSAXZBVV95cUxNSUhydXlMTFlreXNKM3JaaXlTZ1V4dE91dGJkQXMydXFkVUVic19TYVpzbXd4VDRRRGZqWFZNR19oX0kxYnVsYk44LU9lbDNPNkZFTms3QUcwdWp5MDQyZUxwY3BlSzJ0R0NlVXlnY1R5MU5uWGVn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ASML",
+   "notiz": "ASML warnt laut Reuters vor einem US-Gesetz, das den China-Absatz begrenzen könnte; Tag +2,5 %, Monat -13,5 %.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "ASML warns on US bill that could curb its China sales",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c?oc=5"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "ASML: USA bremsen Europas wertvollsten Konzern aus",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXgzekQwOFFLVjZ3alBXXzE0OE9heFo4YmRyVzlLSlhGeHRxRmNaVmtLTFdIQmFCSlU5SGdZRVV6cXJlYlpMRlVvV25QRDF3WXFwOTRLbzZ3WkFfVEhEZjNiUUx0UUdPdTZLZ3g5bjluSXpsTHRDekRIZWxvZmFkZlVicW9qVENWWVRjR1ZIV2pxcDNpMFpGM1lpREZqZzJlQUdpcGppbzJyZm9yVUJjNzdJVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "VOW3",
+   "notiz": "Volkswagen will laut Reuters und Tagesschau in Dresden eigene Chips entwickeln; Aktie am Freitag +1,8 %.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Statt Automontage: VW will Chips in Dresden entwickeln",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3pfTkdKcF8xdW5fX3V2Z211RXpZX2tqYlVYak14MEd4OUlCZWY5eGM4U19VMXJoOE00OHpzdmVoNkFRS1BxQ1V2SlctTzI3YW51TGVHMHdGYnRya2IxRUc4NF9FWWVXNXRVT1lLU3g4OWJ0Y1ozODNEMXg0dlZKZjRGN2ZUQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "RHM",
+   "notiz": "Rheinmetall liegt seit Jahresbeginn 48,1 % im Minus bei steigenden Gewinnen (Handelsblatt); Woche +6,0 %.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Aktien: Wie Rheinmetall 2026 zum Schlusslicht im Dax wurde",
+     "link": "https://www.handelsblatt.com/finanzen/rheinmetall-was-die-schlechte-entwicklung-der-dax-aktie-fuer-anleger-bedeutet/100276112.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Rheinmetall: Was die schlechte Entwicklung der Dax-Aktie für Anleger bedeutet",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX1FUaFVTRXlvcEhHb3FXUnlJVVpqZmFpc2xKTHFmbndTYzg0WWRLNV9vX0NYY0xubUE2dkJ1eHVkcWx5LXYySlhFN05GQV9oblIxZW9aMjU0LWlaM0xWTVVFTWRRaHI3SkQ4bHgtZlBEa3lSdHFkRmx2XzNpcHRsakd3T0gwQ093bHZ0N0lXZkVvUEVUQVdnczRYdUxJTTVlUmVQMUJoS05OR1M2dzFYcWJVaHptTDZ6MWdsbVlrUXNZTWltRk1BcXZn?oc=5"
+    }
+   ]
+  }
+ ],
+ "europa_chancen": [
+  {
+   "titel": "Eigene Chipentwicklung in Sachsen",
+   "warum": "VW will laut Reuters/Tagesschau in Dresden Chips entwickeln; das könnte den Standort Silicon Saxony und Zulieferer wie Infineon stärken.",
+   "werte": [
+    "VOW3",
+    "IFX"
+   ],
+   "risiko": "Start erst in den 2030er Jahren; Autohersteller stehen unter Kostendruck, Abfindungsprogramme laufen.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Volkswagen to develop own automotive chips at 'Silicon Saxony' hub",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORENrNXRnSFIxMjIwaWk3S3lGWUlRdUJtZEVVLTljTDZzMFhjb3FudS1Yb2NsZlJYRTdDbm12SktnNEpMQWN2VjdLTDFQTUkxTUNJM0gzdnZGT3lZbHF1YWprR1F1QUo5QnNxVUt3ZC15elpDNGtGNTd2WVdRRWt4NTJaZ3d0amRwRW85aW9UQlV2bGtQM0xCRDFrN1JPZUtfNzBUUWpnX09XeENkb3ktUHl2SQ?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Statt Automontage: VW will Chips in Dresden entwickeln",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3pfTkdKcF8xdW5fX3V2Z211RXpZX2tqYlVYak14MEd4OUlCZWY5eGM4U19VMXJoOE00OHpzdmVoNkFRS1BxQ1V2SlctTzI3YW51TGVHMHdGYnRya2IxRUc4NF9FWWVXNXRVT1lLU3g4OWJ0Y1ozODNEMXg0dlZKZjRGN2ZUQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Digitaler Euro und europäische Zahlungsunabhängigkeit",
+   "warum": "Die Einigung soll laut DW die Abhängigkeit von US-Zahlungsanbietern verringern.",
+   "werte": [
+    "DTE",
+    "SAP"
+   ],
+   "risiko": "Banken sind laut Handelsblatt skeptisch; Umsetzung und Akzeptanz offen.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Zahlungsverkehr: So sieht die EU-Einigung zum digitalen Euro aus",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/zahlungsverkehr-so-sieht-die-eu-einigung-zum-digitalen-euro-aus/100276627.html"
+    },
+    {
+     "name": "DW",
+     "titel": "EU reaches key agreement on digital euro",
+     "link": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-xml-mrss"
+    }
+   ]
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2026-12-17",
+   "was": "Zinsentscheid der Bank of England",
+   "warum_wichtig": "Laut Reuters erwartet die Mehrheit eine Erhöhung auf 4,25 %."
+  },
+  {
+   "datum": "2027-01-27",
+   "was": "Zinsentscheid der US-Notenbank (FOMC)",
+   "warum_wichtig": "Polymarket sieht eine Erhöhung um 25 Basispunkte bei 73,5 %."
+  },
+  {
+   "datum": "2027-03-17",
+   "was": "Zinsentscheid der US-Notenbank (FOMC) mit Projektionen",
+   "warum_wichtig": "Neue Zins- und Inflationsprojektionen der Fed."
+  }
+ ]
+}

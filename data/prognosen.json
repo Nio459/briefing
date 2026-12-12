@@ -60,7 +60,13 @@
     "link": "https://polymarket.com/event/bank-of-england-decision-in-december-2026"
    },
    "status": "offen",
-   "verlauf": []
+   "verlauf": [
+    {
+     "datum": "2026-12-12",
+     "wahrscheinlichkeit": 0.85,
+     "grund": "Reuters meldet, dass die Mehrheit der Befragten nun eine Erhöhung auf 4,25 % erwartet; Standard Chartered stimmt zu; Polymarket 83,5 %."
+    }
+   ]
   },
   {
    "id": "p-20261210-5",
@@ -78,7 +84,13 @@
     "link": "https://polymarket.com/event/netanyahu-out-before-2027"
    },
    "status": "offen",
-   "verlauf": []
+   "verlauf": [
+    {
+     "datum": "2026-12-12",
+     "wahrscheinlichkeit": 0.97,
+     "grund": "AP, Tagesschau und BBC melden, dass Eisenkot die Abstimmung gewonnen hat und Netanyahu abgelöst ist; offen bleibt nur die formale Bestätigung bis zum Stichtag."
+    }
+   ]
   },
   {
    "id": "p-20261210-6",
@@ -89,6 +101,48 @@
    "bereich": "Rohstoffe",
    "kriterium": "Schlusskurs Brent am 29.01.2027 laut Kursdaten (Abschnitt KURSE) über 80,00 USD = eingetreten.",
    "begruendung": "Brent steht bei 90,35 USD (Monat -1,2 %, Woche -5,2 %); ein Absinken um über 11 % in sieben Wochen ist möglich, aber nicht der Normalfall. Nahost-Spannungen (Huthi-Angriff auf Riad) stützen den Preis.",
+   "status": "offen",
+   "verlauf": [
+    {
+     "datum": "2026-12-12",
+     "wahrscheinlichkeit": 0.7,
+     "grund": "Brent fiel am Freitag um 6,25 % auf 84,54 USD (Kursdaten), der Abstand zur Schwelle von 80 USD schrumpft; Friedenshoffnungen drücken den Preis."
+    }
+   ]
+  },
+  {
+   "id": "p-20261212-1",
+   "erstellt": "2026-12-12",
+   "faellig": "2026-12-31",
+   "frage": "Wird bis zum 31.12.2026 eine zeitlich begrenzte Feuerpause im Ukraine-Krieg von Reuters oder AP als in Kraft getreten gemeldet?",
+   "wahrscheinlichkeit": 0.7,
+   "bereich": "Geopolitik",
+   "kriterium": "Reuters- oder AP-Bericht bis 31.12.2026, dass eine vereinbarte Feuerpause (z. B. Weihnachten) begonnen hat = eingetreten.",
+   "begruendung": "Putin hat laut Trump (Tagesschau) und Reuters zwei begrenzten Feuerpausen zugestimmt; Angriffe auf Kiew gehen laut Reuters/BBC weiter, daher Abschlag.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261212-2",
+   "erstellt": "2026-12-12",
+   "faellig": "2027-01-15",
+   "frage": "Schließt EUR/USD am 15.01.2027 über 1,0700?",
+   "wahrscheinlichkeit": 0.62,
+   "bereich": "Währungen",
+   "kriterium": "Schlusskurs EUR/USD am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 1,0700 = eingetreten.",
+   "begruendung": "EUR/USD steht bei 1,0784 (Woche +0,21 %, Monat -0,39 %); die Schwelle liegt etwa 0,8 % darunter, bei einer Zinswende-Debatte in USA und Großbritannien ist die Richtung offen.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261212-3",
+   "erstellt": "2026-12-12",
+   "faellig": "2027-01-08",
+   "frage": "Schließt der VIX am 08.01.2027 unter 25 Punkten?",
+   "wahrscheinlichkeit": 0.65,
+   "bereich": "Aktien",
+   "kriterium": "Schlusskurs VIX am 08.01.2027 laut Kursdaten (Abschnitt KURSE) unter 25,00 = eingetreten.",
+   "begruendung": "Der VIX liegt bei 23,41 (Monat +33,9 %) und fiel am Freitag um 10,75 %; Zins- und KI-Sorgen können ihn aber wieder über 25 treiben.",
    "status": "offen",
    "verlauf": []
   }
