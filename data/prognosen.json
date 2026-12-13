@@ -145,6 +145,42 @@
    "begruendung": "Der VIX liegt bei 23,41 (Monat +33,9 %) und fiel am Freitag um 10,75 %; Zins- und KI-Sorgen können ihn aber wieder über 25 treiben.",
    "status": "offen",
    "verlauf": []
+  },
+  {
+   "id": "p-20261213-1",
+   "erstellt": "2026-12-13",
+   "faellig": "2027-01-15",
+   "frage": "Schließt der S&P 500 am 15.01.2027 über 7.000 Punkten?",
+   "wahrscheinlichkeit": 0.55,
+   "bereich": "Aktien",
+   "kriterium": "Schlusskurs S&P 500 am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 7.000 = eingetreten.",
+   "begruendung": "Der S&P 500 steht bei 7.066 (Woche -3,2 %, Monat -7,3 %); die Schwelle liegt rund 1 % darunter, bei hohem VIX (23,3) und Zinssorgen ist die Richtung offen.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261213-2",
+   "erstellt": "2026-12-13",
+   "faellig": "2027-01-15",
+   "frage": "Schließt Gold am 15.01.2027 über 3.700 US-Dollar?",
+   "wahrscheinlichkeit": 0.6,
+   "bereich": "Rohstoffe",
+   "kriterium": "Schlusskurs Gold am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 3.700 USD = eingetreten.",
+   "begruendung": "Gold steht bei 3.753 USD (Woche -0,8 %, Monat -6,2 %); die Schwelle liegt etwa 1,4 % darunter, bei gleichzeitig steigenden Zinserwartungen.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261213-3",
+   "erstellt": "2026-12-13",
+   "faellig": "2027-01-15",
+   "frage": "Schließt die Rendite der 10-jährigen Bundesanleihe am 15.01.2027 über 3,00 %?",
+   "wahrscheinlichkeit": 0.68,
+   "bereich": "Zinsen",
+   "kriterium": "Schlusswert Rendite Bundesanleihe 10 J. am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 3,00 % = eingetreten.",
+   "begruendung": "Die Rendite liegt bei 3,12 % (Woche -11,4 Basispunkte, Monat -25,6); die Schwelle liegt 12 Basispunkte darunter, der Abwärtstrend der letzten Wochen birgt aber Risiko.",
+   "status": "offen",
+   "verlauf": []
   }
  ]
 }
