@@ -1,0 +1,643 @@
+{
+ "datum": "2026-12-15",
+ "kurzfassung": [
+  "Beim G20-Gipfel in Florida bleibt der Zollstreit zwischen USA und China ungelöst; Russland kündigt Feuerpausen in der Ukraine an, die EU einigt sich auf ein 22. Sanktionspaket.",
+  "In der Straße von Hormus brennen laut iranischen Angaben fünf Tanker; Brent liegt bei 84,87 USD (Woche -7,4 %).",
+  "Israels neue Regierung hat eine staatliche Untersuchung zum 7. Oktober eingesetzt.",
+  "An den Börsen dominieren Zinssorgen (Fed-Erhöhung im Januar laut Polymarket 79,5 %) und die Nvidia-Krise: S&P 500 -0,8 % (Woche -3,9 %), Nvidia -2,0 % (Woche -10,0 %), VIX 24,2.",
+  "Der DAX schloss mit +0,2 % bei 25.358 Punkten; Gold -1,5 %, Bitcoin -2,9 %."
+ ],
+ "themen": [
+  {
+   "titel": "Zinsen: Fed-Vertreter sehen weiter Erhöhungsbedarf, Renditen sinken",
+   "region": "USA",
+   "lage": "Laut Reuters sagt Fed-Vertreter Musalem bei CNBC, die Zinsen müssten steigen. Handelsblatt schreibt, die Fed habe die Zinsen erhöht und die EZB werde diese Woche folgen; die Renditen sind dennoch gesunken (US-10J 4,849 %, Woche -17,3 Basispunkte; Bundesanleihe 10J 3,09 %, Woche -12,3). Goldman Sachs erwartet laut Reuters diese Woche eine Zinserhöhung der Bank of England, Japans Unternehmensstimmung stärkt laut Reuters die Argumente für höhere BoJ-Zinsen. Polymarket sieht für Januar eine Fed-Erhöhung um 25 Basispunkte bei 79,5 %.",
+   "trend": "verschaerft",
+   "einschaetzung": "Das Umfeld strafferer Geldpolitik in mehreren Ländern könnte Bewertungen von Wachstumsaktien belasten; sinkende Renditen trotz Erhöhungen könnten aber auch Wachstumssorgen widerspiegeln. Risiko: Die Deutung der Rendite-Bewegung ist unter Analysten offen.",
+   "markt": {
+    "betroffen": [
+     "US-Staatsanleihen",
+     "Bundesanleihen",
+     "Wachstumsaktien",
+     "Banken"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Höhere Leitzinsen verteuern Finanzierung und drücken Bewertungen zukünftiger Gewinne; fallende Langfristrenditen dämpfen diesen Effekt, bei gleichzeitig schwächerer Konjunkturerwartung."
+   },
+   "werte": [
+    "SPX",
+    "NDX",
+    "US10Y",
+    "DE10Y",
+    "US2Y"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Fed's Musalem tells CNBC that interest rates need to rise",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmxKZTlFX0w5cHpFejMtRnZjSGlDazF6X1E3Rkl2bF9WQ0hpYmk3Z0c3X1NYaUJMU0h4Z3F3U0lFQmthNm5rNXh3b0dTblU3S1FnekpsU0NSeUhPM1VwYUVMQzd0ZDQtSGNmWmhiTG9BdXNoUV9YenJZZ28zU3BzQ1ZSRHA3TzB5WndaV0lDdzZ4NUd3UUZXa1FmWVE0M1dHaXc?oc=5"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Märkte Insight: Warum die Anleihemärkte die höheren Leitzinsen honorieren",
+     "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-warum-die-anleihemaerkte-die-hoeheren-leitzinsen-honorieren/100275104.html"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Goldman Sachs expects BoE to hike rates this week; hold likely in 2027",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2NkdW14cFNFMjQxVXN0bWo0LXdQOFNNMjA5T25pWnNlY1V0SjFIUVZrZzNfNmcwWHBhN0NrNDdreEd4OUpSZlExOTJ3d2E4cldEZklqZE1acTZlU01fQnRtcVRSREJNNWt6VTBWcm5HUXdFQ1lja28zT01SXzNnWENPTkpmcFQ2MkNqdnRMNjRyZ3Awc1pxRUgxT2c4Tjh2NjV4ZkpTeUxONTFvbEkwMXZaT2U?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Japan business mood hits 35-year high, cementing case for higher BOJ rates",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "Bank of Japan finds in ‘tankan’ report that businesses are optimistic about the economy",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLVNESXVlWkw1S2tpZmRxTmhHSmJWSWxteVVDV3JmN01qMEdjZ1lnZ3V4Z0o2amVBcFBmclVzUl93VUpjUVRpV0h3ZW9LR2M1TUlLeWQ2M1hULTNFLTNEUVMzVHVTNXRyV055T2cwbEhqZWtBNXZvcVJSYzdObi0xRF8wR29rNzBMUGhmd3I5VWdRWUFVdVZsdldWRE5qZ3BhUFM0?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Börse: Nvidia-Kursverfall, Exportstreit und Blasen-Warnungen",
+   "region": "USA",
+   "lage": "Nvidia hat laut Handelsblatt seit dem Aktienhoch fast 50 Prozent Börsenwert verloren (Tag -2,0 %, Woche -10,0 %, Monat -28,1 %). Laut MarketWatch fordern US-Senatoren einen sofortigen Stopp von Nvidia-Chipverkäufen nach China und Südostasien; Reuters beschreibt Unsicherheit über den KI-Ausbau. MarketWatch zitiert die Bank of America mit Risiken wie 2008, und der M&A-Chef von JPMorgan sieht laut CNBC eine mögliche Obergrenze der KI-Infrastrukturausgaben im nächsten Jahr. Auf Polymarket liegt die Frage 'AI bubble burst by' (31.12.2026) bei 59,2 %.",
+   "trend": "verschaerft",
+   "einschaetzung": "Die Nervosität dürfte anhalten, solange Exportregeln und die Nachhaltigkeit der KI-Investitionen ungeklärt sind; Handelsblatt weist zugleich auf niedrige Bewertungen von Halbleiteraktien nach dem Kursverfall hin. Risiko: Beide Lesarten (Überreaktion vs. Blasenplatzen) lassen sich derzeit nicht belegen.",
+   "markt": {
+    "betroffen": [
+     "Halbleiter",
+     "KI-Infrastruktur",
+     "Technologie-Indizes"
+    ],
+    "richtung": "negativ",
+    "erklaerung": "Exportbeschränkungen und Zweifel an KI-Investitionen drücken Umsatz- und Gewinnerwartungen der Chipkette (Nvidia, TSMC, ASML) und ziehen Tech-Indizes mit."
+   },
+   "werte": [
+    "NVDA",
+    "AMD",
+    "TSM",
+    "ASML",
+    "MU",
+    "AVGO"
+   ],
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+     "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
+     "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Märkte Insight: Halbleiter-Aktien sind nach dem Kursverfall extrem niedrig bewertet",
+     "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/anlage-halbleiter-aktien-sind-nach-dem-kursverfall-extrem-niedrig-bewertet/100277497.html"
+    },
+    {
+     "name": "AP",
+     "titel": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "titel": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUThDamlweWNHNG5TNFkzb2RLNHBPT0dzU1BoMXhEbzEyWGEybkNDYW1CZU5MNVQ5cXNYMFI5MC0zeFpXNG9RRjRxU1VWcWs5SkcxRDVCeHk2dklrSmFTRnJxV1U5MXM4aE9uUVlINTNUcFVkcWptOHc0NHhrbFVIVXMyZzUwV03SAYwBQVVfeXFMUEI2TmpDTnk2RjRVbjhXTl93MWoxQ080Zy00bVBDaTJqUHF4YUdWOE5CUzluTEwxekFSTm82aEZCWWNxdTJaMlU4VEVPdkRTU2dIcUkzQTJLU05jQWNsWnR2cUQta2tEVXc2MUdjc21xMldhM0RHRVBILTlmbV84aHdMb3FCN1hMTlBvRHE?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "G20 in Florida: Zollstreit USA–China, kein Abkommen mit Mexiko",
+   "region": "Global",
+   "lage": "Laut AP fordert Xi beim G20-Gipfel unter Trump 'ungehinderten Handel'; Reuters meldet, Xi und Trump seien bei Zöllen uneins, bevor Handelsgespräche stattfinden. AP berichtet, dass Mexiko und die USA zum Gipfelbeginn kein Handelsabkommen erzielt haben; Reuters meldet unter Berufung auf ANI, Indien und die USA würden voraussichtlich am Montag ein Handelsabkommen unterzeichnen. Laut Tagesschau steht China im Mittelpunkt, der Ukraine-Krieg sei nur am Rande Thema.",
+   "trend": "stabil",
+   "einschaetzung": "Ohne Einigung im Zollstreit könnten Lieferketten- und Preisrisiken bestehen bleiben; ein Abkommen mit Indien könnte Handelsumlenkungen anstoßen. Risiko: Gipfelergebnisse sind bislang nicht bekannt.",
+   "markt": {
+    "betroffen": [
+     "Exportorientierte Industrie",
+     "Halbleiter",
+     "Emerging Markets"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Zölle verteuern Importe und Vorprodukte; Fortschritte könnten Unsicherheit senken, Rückschläge das Gegenteil."
+   },
+   "werte": [
+    "SPX",
+    "DAX",
+    "EURUSD"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "China’s Xi calls for ‘unfettered trade’ as G20 summit opens under Trump in Florida",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Xi, Trump split on tariffs ahead of trade talks at G20 summit",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlh5XzNsRlJYTGktWDJLOEFDemlSZnNQZFhpaFBVMDl1bnZxbGUwbTVrMG0xZFlvMWZWSkF4akpTbnJWQzlxMFJKTVIxWXphclE1UWt6ZnVEVXVXOHBER1A1VmlQY0l2dTB6WDI5YXdhZWxOWEdLMjZPU3QxSFQyYlhPVEFQbldfR3U0dEZR?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "India, US likely to sign trade deal on Monday afternoon, ANI reports",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
+     "link": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html"
+    }
+   ]
+  },
+  {
+   "titel": "Nahost: Tanker brennen in der Straße von Hormus, Ölproduktion Saudi-Arabiens sinkt",
+   "region": "Nahost",
+   "lage": "Iran meldet laut Reuters fünf brennende Tanker in der Straße von Hormus und macht Minen verantwortlich. AP berichtet, Iran beanspruche einen Drohnenangriff auf einen von US-Truppen genutzten Luftwaffenstützpunkt in Kuwait. Saudi-Arabien hat laut Reuters die Ölproduktion im November stark gekürzt; AP schreibt, Huthi-Angriffe belasteten die saudische Wirtschaft, der Kronprinz fehle beim G20. Brent steht bei 84,87 USD (Tag +0,1 %, Woche -7,4 %, Monat -11,4 %). Polymarket sieht den Fortbestand der US-Iran-Waffenruhe bis 15.12. bei 75,0 % (-15,0 Pp).",
+   "trend": "verschaerft",
+   "einschaetzung": "Schiffsangriffe an Hormus könnten das Angebot und die Versicherungskosten für Ölhandel erhöhen; der Preis fiel zuletzt dennoch. Risiko: Die Ursache der Tanker-Brände ist nur durch iranische Angaben belegt.",
+   "markt": {
+    "betroffen": [
+     "Öl",
+     "Tanker/Schifffahrt",
+     "Fluggesellschaften"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Angebotsrisiken in Hormus und Förderkürzungen stützen den Ölpreis, schwächere Nachfrage und Entspannungserwartungen drücken ihn."
+   },
+   "werte": [
+    "BRENT",
+    "GOLD"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "Iran claims drone attack on air base in Kuwait used by US forces, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Saudi Arabia cuts oil production sharply in November",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3hFaUNtaGV6OExnZVh2bWZVMzItMDYtSU5OWHdrRW4tSFd4V3BsMFh4UDd5SVRkcVFBRnJwWGs0MThSaXVoWDZIWEZKYzR1Rlg5RzN2ODMtNnZjYzlZVVd1c2pLRFNVMEpjclhIS3NNa0hWU0I0TE1uQll0c3lMUnV6VURZN0JTcHlSSTB1cklBSHNzbHZJMG9jUm5FOWtHZ0E?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Ukraine: Russland kündigt Feuerpausen an, EU einigt sich auf 22. Sanktionspaket",
+   "region": "Osteuropa",
+   "lage": "Russland hat laut AP, BBC, Reuters und Tagesschau drei Feuerpausen angekündigt (24.–25.12. sowie zum Jahreswechsel) und warnt, auf Kiews Kampfhandlungen zu reagieren. Putin erklärte laut BBC beim G20 per Video, der Krieg sei keine Invasion. Laut Reuters haben sich EU-Staaten politisch auf das 22. Russland-Sanktionspaket geeinigt. Großbritannien macht Russland laut Tagesschau und Reuters für einen Cyberangriff auf den Energiesektor verantwortlich; Moskau weist das zurück. Polymarket sieht einen Waffenstillstand bis 31.12.2026 bei 2,2 %.",
+   "trend": "stabil",
+   "einschaetzung": "Befristete Feuerpausen könnten ohne weitere Verhandlungen folgenlos bleiben; weitere Sanktionen könnten europäische Energie- und Rüstungsmärkte beeinflussen. Risiko: Ob die Feuerpausen eingehalten werden, ist offen.",
+   "markt": {
+    "betroffen": [
+     "Rüstung",
+     "Energie",
+     "Europäische Industrie"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Verhandlungsfortschritte würden Rüstungswerte tendenziell belasten, Eskalation sie stützen; Sanktionen wirken auf Energie- und Rohstoffpreise."
+   },
+   "werte": [
+    "RHM",
+    "AIR",
+    "BRENT"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+     "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Putin kündigt mehrere Feuerpausen im Krieg gegen die Ukraine an",
+     "link": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlpSdHgtekZRTmhYS2Z3eWhpZnFCQXByTDZKcFlDckZzYzRTbnZNaG1CY1NKc3lKaHFkOXVOV3VTQ2FyRjdQbFphV1QyZzFWQXZFczMxcjJEbkpoRHl1RlRvME9QNGRkdGVQZmJDMWRWeDBpNVFlTFdzSEFkaWdzcGhKd2pldmhUUERscmZZOWxybXU0c1oxZ3pWQVhxRGlJRTJQNGYzOUsxSXVTdWFZR3lvYTNINVE?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Europa: Ifo senkt Prognose, Gaspreis fällt, Puma bricht ein",
+   "region": "Europa",
+   "lage": "Das ifo Institut senkt laut Reuters und Tagesschau seine Wachstumsprognose für Deutschland; Gründe seien laut Tagesschau hohe Energiepreise und schwacher Konsum. Der europäische Gaspreis fiel laut Handelsblatt erstmals seit September unter 70 Euro. Laut Tagesschau verlor die Puma-Aktie nach einer Abschreibung über 13 Prozent; der DAX schloss laut Handelsblatt fast unverändert (25.358 Punkte, +0,2 %). Reuters meldet, Macrons Regierung habe vier weitere Misstrauensvoten überstanden; Tagesschau nennt 2026 ein Rekordjahr für Übernahmen mit deutschen Zielen.",
+   "trend": "stabil",
+   "einschaetzung": "Niedrigere Gaspreise könnten die Konjunktur entlasten, die gesenkte Prognose spricht für eine schwache Erholung. Risiko: Zinssorgen und KI-Nervosität könnten europäische Aktien weiter belasten.",
+   "markt": {
+    "betroffen": [
+     "DAX",
+     "Energieversorger",
+     "Konsumgüter"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Sinkende Energiekosten entlasten Industrie und Haushalte; schwache Wachstumsaussichten dämpfen Gewinnerwartungen."
+   },
+   "werte": [
+    "DAX",
+    "SX5E",
+    "DE10Y"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Ifo institute cuts growth forecasts for German economy as inflation takes toll",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaHA3Ml80MUUybTZZVGZVS3pPNHE0bmRRLTRBcnNRRG9PT3o3czRFenlnM1lLbEZzOU00WmJvQnRDS2RiVkFFdHV3TFZvVzVVd2hCLVFHUFRITWloVEw0a1AzaERJUDN1SnhieW1MMlhPWWV6c1lfUG5qeXBCVHFpWWliT2gzVFVDWU00NWZYb0QzOTNhNkdudVpVbHl2ZjJvZ2dDNXlmaXNpZldhU1J2N21oVU9oRG1lNzlmN3lrWQ?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Ifo Institut senkt Wachstumsprognose für Deutschland",
+     "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Energie: Preis für europäisches Erdgas fällt erstmals seit September unter 70 Euro",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/energie-preis-fuer-europaeisches-erdgas-faellt-erstmals-seit-september-unter-70-euro/100277726.html"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Marktbericht: Puma-Aktie bricht ein",
+     "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-puma-einbruch-100.html"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Macron's government survives 4 more no-confidence votes over budget",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkVDeDJuaVlnUVdVRHRiWHJFWXVlX0pnNmlKQUVtSGRab3dvOGpfX3V0ODNMdWtFZ3FzUWFyV0FrMzVCa0NqTlpKU3VMM0RCcmJFSzNwb0psRG9ZNGpPekpWMEFsSnI1YWFhalpZVEhVS0JaUnlKaHJ3amo5MXFKWlBPb2ZDZURQeEJiMXVVcmpnMHJ3c1RxNGxB?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "2026 ist ein Rekordjahr für Fusionen und Übernahmen",
+     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html"
+    }
+   ]
+  },
+  {
+   "titel": "Israel: Neue Regierung unter Eisenkot setzt Untersuchung zum 7. Oktober ein",
+   "region": "Nahost",
+   "lage": "Israels neue Regierung hat laut AP, BBC, Reuters und Tagesschau eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 eingesetzt. Laut BBC und AP empfängt Trump den neuen Premier Eisenkot kommende Woche in Florida. AP berichtet, Trump dränge Saudi-Arabien erneut zur Normalisierung der Beziehungen mit Israel; die EU-Außenbeauftragte Kallas reist laut Reuters nach Israel.",
+   "trend": "stabil",
+   "einschaetzung": "Der Regierungswechsel könnte diplomatische Initiativen neu beleben; konkrete Marktwirkungen sind indirekt. Risiko: Innenpolitische Spaltung kann Entscheidungen verzögern.",
+   "markt": {
+    "betroffen": [
+     "Nahost-Risikoprämie",
+     "Öl"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Politische Stabilität und Normalisierungsgespräche könnten Risikoprämien senken, bleiben aber ungewiss."
+   },
+   "werte": [],
+   "quellen": [
+    {
+     "name": "BBC",
+     "titel": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "AP",
+     "titel": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTNYTWNwWlVPX25ydkxWcmw5d3NzUmY0anpmS2Y5Y18wajN4T2poUXN1QnpWTG9qa2ZpQ0NmN1N0aTBBb3I1X0RXOXhUa09ZTDZhMEs4ZDBaZHJkb19mT3ZTalhXNW11WHNKemlSRFhVeHFnNkFDR2NwNjlLM2JZTm9Nd0h6cEdxOHFHOTJMVUxsYUgwT2Y0eDBReVVnclpZdzhnc1c1cw?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Israel's new government launches inquiry into October 7 security lapses",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRWM5UHlXZFNWcnJkS0Z0Sm9ZV09yRl9ZeHgyb1ktWTJTVDZ1QnRMSUxQLU4tbTVQZktRdzdVUjBneVdkZlRJTE5RcE5YeTE3MWZWSk9fTkRGcVJVZkZSS1Z4NE1PN3VUWUZSVDNaN1NoVTM5a2YzU3NPNjI4RmwycjNpeFFJVTF0ZzF2NGtpVlB2TmJSTDIzazAyekxFc3ZwS0xfY0lqbXpQTGNNVWs0VVRGX1dYamM?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Israels Regierung setzt Untersuchungskommission zu Hamas-Überfall ein",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-untersuchungskommission-ueberfall-hamas-gaza-krieg-100.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "Trump to host new Israeli PM in Florida next week",
+     "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "EU's Kallas to visit Israel, outlines priorities for engagement",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNDgxVm5SbVZWWWYtV1lIYkVDbVI2bk9TMUE3WWZMUW41d0JKNzI4TlBpd2FQbXJfbWtCNTdXWFZ3ZGlMWlJGaHU4eFFWTXRoRjNaZEQ0OGZVVTRXLWh5WVBybE5IOWgzT3NRN2RoQjYwaEdXYTFXaE8wUFRuV0E4RjM5VnZkeEltSnpIS0p5UG1FWjlsdmJDUDNjYkxqYWdUZk4tRG00OHpkcFJ4?oc=5"
+    }
+   ]
+  }
+ ],
+ "werte": [
+  {
+   "id": "NVDA",
+   "notiz": "Nvidia: Tag -2,0 %, Woche -10,0 %, Monat -28,1 %. Senatoren fordern laut MarketWatch einen Stopp der Chipverkäufe nach China; Reuters schreibt von Unsicherheit über den KI-Ausbau.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+     "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
+    },
+    {
+     "name": "Reuters",
+     "titel": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "AMD",
+   "notiz": "AMD fiel im Monat um 25,2 % (Woche -8,3 %); in den Rohdaten gibt es keine eigene AMD-Meldung, die Bewegung fällt in die Schwäche der Chipwerte.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Märkte Insight: Halbleiter-Aktien sind nach dem Kursverfall extrem niedrig bewertet",
+     "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/anlage-halbleiter-aktien-sind-nach-dem-kursverfall-extrem-niedrig-bewertet/100277497.html"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+     "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "id": "TSM",
+   "notiz": "TSMC verlor in der Woche 8,9 % und im Monat 21,0 %; die Bewegung fällt in den Kursverfall der Chipwerte (Handelsblatt: Halbleiter nach Kursverfall niedrig bewertet).",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Märkte Insight: Halbleiter-Aktien sind nach dem Kursverfall extrem niedrig bewertet",
+     "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/anlage-halbleiter-aktien-sind-nach-dem-kursverfall-extrem-niedrig-bewertet/100277497.html"
+    },
+    {
+     "name": "AP",
+     "titel": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "MU",
+   "notiz": "Micron +1,4 % am Tag, +168,9 % seit Jahresbeginn. MarketWatch sieht Micron als möglichen größten Gewinnwachstumsträger im S&P 500; Quartalszahlen stehen laut MarketWatch diese Woche an.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZGJMVEtWWXVfQmhSSWV0LWlkTllBT0N2U25jNU00Z296elhwclltWnVtVUZCdnQ2Z1E4MndBak8xMEZKTWR1M2JoSmlZeDdjclk1U2NiMjIwRW9ZYkdwSDlfd2hKM25FYUJSYWNUSWwwd1VuM0FMaE4wY0w5VHdOTzB6YzFHcC0zS01TRkd3SjNCTzg3aVRidFJVOG80blFBM1MyUWpjQVo1dWhSenRyWG5FblczQlh4anRKdmdLQUlfakxmYVViZ18wZVhycGFEY1oyeE9ZMHBKQQ?oc=5"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Märkte Insight: Halbleiter-Aktien sind nach dem Kursverfall extrem niedrig bewertet",
+     "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/anlage-halbleiter-aktien-sind-nach-dem-kursverfall-extrem-niedrig-bewertet/100277497.html"
+    }
+   ]
+  },
+  {
+   "id": "AVGO",
+   "notiz": "Broadcom stieg in der Woche um 10,8 %, gegen den Trend der Chipwerte; in den Rohdaten liegt keine eigene Meldung vor.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Märkte Insight: Halbleiter-Aktien sind nach dem Kursverfall extrem niedrig bewertet",
+     "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/anlage-halbleiter-aktien-sind-nach-dem-kursverfall-extrem-niedrig-bewertet/100277497.html"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
+     "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "id": "MSFT",
+   "notiz": "Microsoft -2,5 % am Tag, -17,7 % im Monat. Ein Microsoft-Ausfall legte laut Reuters und BBC Flüge der indischen Airline IndiGo lahm (über 200 Streichungen).",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Microsoft outage hits India's IndiGo, disrupting hundreds of flights",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wemdBeGx0NDYtN3FOZWUzUThpRGFQc2F4UWxJZ2NyWjVOZWJfTnpLZktXb29wZ0VqdlViaEp5ZHlpLTNyVVFRYUJad1JGX3Vwa2NfMng4dmEycU0?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "META",
+   "notiz": "Meta -3,7 % am Tag, +5,7 % in der Woche. Reuters meldet eine Anordnung der britischen Wettbewerbsbehörde, rivalisierende KI-Agenten auf WhatsApp zuzulassen; BBC berichtet über einen Ausfall von Instagram, Facebook und WhatsApp.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "UK's competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONEQ2X2VGQzl5S1NJajNsaElNUU1mRTVsWTc5NWQyY25hUVM1ZVBlQkxnRUF6cGhaZnB6QnNVUEtNQ1o0UVZ1RWI5UFlqUFJjaElmS015NFBQX3BDREUtbjFWRkVrWTIyTVBPb1g5UW41UXh0OEl6eXFKSHZ5TFdpUjI1ZEpVQ3ZhVF9zVy0taGR6dzh6TmFPeUZXTW5ob2hZNnBUb3NwTGttU1BIblc5TS1lMDg3YTdJWndRYk9SMA?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GRnMyWXpTZmtnTGxsN0lmRGFQcndxYjVLYTZoNzVqUDB6TklsT2c1Z2ticldPeXU3RWlPekRRSlBOWDlZaUhGeHB4b3lJYjVRRmtJdi1CcDFERFE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "TSLA",
+   "notiz": "Tesla +4,4 % am Tag nach -11,2 % in der Woche; in den Rohdaten liegt keine eigene Tesla-Meldung vor.",
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Wall Street wobbles as bank stocks fall and tech stocks swing",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
+     "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories"
+    }
+   ]
+  },
+  {
+   "id": "JPM",
+   "notiz": "JPMorgan -2,7 % am Tag, -7,2 % in der Woche. Laut AP fielen Bankaktien; CNBC zitiert den M&A-Chef der Bank zu einer möglichen Obergrenze der KI-Ausgaben.",
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Wall Street wobbles as bank stocks fall and tech stocks swing",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "titel": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUThDamlweWNHNG5TNFkzb2RLNHBPT0dzU1BoMXhEbzEyWGEybkNDYW1CZU5MNVQ5cXNYMFI5MC0zeFpXNG9RRjRxU1VWcWs5SkcxRDVCeHk2dklrSmFTRnJxV1U5MXM4aE9uUVlINTNUcFVkcWptOHc0NHhrbFVIVXMyZzUwV03SAYwBQVVfeXFMUEI2TmpDTnk2RjRVbjhXTl93MWoxQ080Zy00bVBDaTJqUHF4YUdWOE5CUzluTEwxekFSTm82aEZCWWNxdTJaMlU4VEVPdkRTU2dIcUkzQTJLU05jQWNsWnR2cUQta2tEVXc2MUdjc21xMldhM0RHRVBILTlmbV84aHdMb3FCN1hMTlBvRHE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "SAP",
+   "notiz": "SAP -13,4 % im Monat. Laut FAZ streicht SAP erneut 10.000 Stellen; Handelsblatt berichtet über Update-Druck bei Kunden.",
+   "quellen": [
+    {
+     "name": "FAZ",
+     "titel": "Christian Klein streicht erneut 10.000 Stellen: Macht KI SAP überflüssig?",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcmZBYUMyMUhwVUJSZ1dSUlVDcHhOOFpONk9UanJnNXFJUDd3aG0xZjYxc2NoUmQxcjFQdml3aFA2enZyQjN6SUhyVXlMTTMyRi05cF9jeUVadVhwMHJoUGhpSFVrRktCSl9Qc2ljc2RCOVJidzlBUm1JN2pRcVg2SHktY3RLdDlsa25NNWFKcUpsdVM1RkRZejRRUUk3RGhrX0h0UE9jc3hOenp2cGxSQkZFWHJwbGlVakxkc3RJVVhpOHUwczFIUUhZY0dwU2d1SzNHMnJrZlluUUxZ?oc=5"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "SAP: Rekordzahl von Updates setzt Kunden unter Druck",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON0NVTGNUN1VPZE5NQ2tYeEhnWGhFWExiaGY3YWZfcHZsVlFSYnAxbWlLcWl2WGs5NTVhZUxkRzNHaGx2RHZHcWFsM3RJdE8xRWFJZDV5aHJxNlRONnB5Q3AtME9jZU96Z0lxdVVvcExmUWdKckdUS2ZRbnpOOUZOR1pQVi0zbU5rbnFXalJ0WkhYS3JFS0FXRWdscFRUdXdvOFVQRlQ5X1BHX0xSaEtKLXRRWHlTZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "RHM",
+   "notiz": "Rheinmetall -1,2 % am Tag, seit Jahresbeginn -48,7 %. Handelsblatt analysiert die schlechte Kursentwicklung; FAZ berichtet nach dem Unglück in Serbien über Sicherheitsstandards bei Rheinmetall und Bundeswehr.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Aktie: Das bedeutet die schlechte Entwicklung der Rheinmetall-Aktie",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdmlwZmhSRUgwb3dCSm1jbDA1TjZ5QUJoUWFRUFB0aFFVU21lZDVPQ0xnNkM3Z0thS29lOWVTTzdaSGZnMVJnOVBPaDhRYkIxZnJFaVdWSzV6TmdaRUZDVEFEamN0WVhWcU5qQlNwbWZKamNwV0xuM1dQNkRUYXdrX1dpQ0hHV2RnNmV6eFMwOGI0ckJyejFTdktuS19UYkZKb3FNcTAwNzN2aEhRelVDdWlKR19vbkM2VHg0?oc=5"
+    },
+    {
+     "name": "FAZ",
+     "titel": "Nach Unglück in Serbien: Rheinmetall und Bundeswehr betonen strenge Sicherheitsstandards",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMXdzdi1paU5GQTRTN2pVSmtqbDdCcVBaWXZWT0g5Sm9lNFljdjIxLS1jZXVWX1NnT1R6aGxRNUhseHM3UGpocnZxN3BoMmRwcElCbkdWMzItaldpSmZYZEU1LUpKUEhnc2diendiTGNGY1dmdjRtc2xuenREd29rVnNtMHdDZ2NsT2I5WGJWOFg3NlcteTNUVGtHdUNYTzlLOGZZejhLU3gxa05MQU9DYW1uQjBNMzBqOWJfeFZhTmNncDdscDlsazBBLTVsSFE4ZkZWUUtrblBVZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "VOW3",
+   "notiz": "Volkswagen +3,1 % am Tag. Ein indisches Gericht wies laut Reuters und Handelsblatt eine VW-Klage im Streit um 1,2 Mrd. USD Importsteuern ab.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Volkswagen loses Indian court challenge over $1.2 billion tax bill in a major setback",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMl9HNlJ1ZFF5MWk2SnNXSWFNbS1RNGRacmY3TmMyV0dmTkR1WHBBWjlYZ3dzbUF4bHFlVG5XclBVUWp6a3JDN1NmOXd3YTVLLTFURElLV3dFNkhNQ2E5SWhoVTdvNUhkc3ZXLWhwRUNjeDRwTDRuT09xc3FaU3pBS3RWNVFTaUtybFlrZnBCUWo3cWlZaXBRY0ZlR0MyekNEQUkyRVhSdGFzLXNGUHN0eFpjN3Z1UmI2?oc=5"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Volkswagen: Indisches Gericht weist VW-Klage im Milliarden-Zollstreit ab",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVTNpQ2NUSmg5U2NJMjBPeEhjSWI4eUhiWmEzVTl3ZkFuZkNNdDVKVmRyZTJMalZFNmVEUVJTamhPaE82Z1BnWjRNa3lBU1VNemgzamVEZ2RnY1ZCLW9FX3ItSUdROVdLb29JZHUxbW5YR3FrVHUtbk9SS2l2WUVTRUsyRGJhX3JHcXdzUGQ0SV9ULURaOGQ2bjJvVDBEZzRoZXJwcVczVDh6aFZGNUdpaEQxSk0wWnBfaGFmSTRRUEZDZWY0dW9RVkJDQlJOU1R0bjBV?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "BTC",
+   "notiz": "Bitcoin -2,9 % am Tag, -23,2 % im Monat. Reuters schreibt 'Bitcoin on the verge of bigger losses'.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Mapping the Market: Bitcoin on the verge of bigger losses",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanpxRUFLUHBMZjhTWWZjYmtfbUloRUhqQWIwWXhqYXVPTTJTeG5UeDUxNUhVdEt3YVY5WkVfSy02Wks1Ni1OZUp2bzA4SVVFQlRGQW5oUEo1TmZuMmtSZXNNekxRRWlWV21VWUUyWXRsU3dxWjREaXdzbEJXTDZxemZaaw?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
+     "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories"
+    }
+   ]
+  }
+ ],
+ "europa_chancen": [
+  {
+   "titel": "Niedrigere Gaspreise und Übernahmeinteresse in Deutschland",
+   "warum": "Der Gaspreis fiel unter 70 Euro (Handelsblatt); Tagesschau nennt 2026 ein Rekordjahr für Übernahmen, bevorzugt deutscher Unternehmen. Das könnte Industrie und Übernahmeziele begünstigen.",
+   "werte": [
+    "SIE",
+    "DAX"
+   ],
+   "risiko": "Das ifo Institut senkt die Wachstumsprognose; Entwarnung am Gasmarkt gibt es laut Handelsblatt nicht.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Energie: Preis für europäisches Erdgas fällt erstmals seit September unter 70 Euro",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/energie-preis-fuer-europaeisches-erdgas-faellt-erstmals-seit-september-unter-70-euro/100277726.html"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Ifo Institut senkt Wachstumsprognose für Deutschland",
+     "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "2026 ist ein Rekordjahr für Fusionen und Übernahmen",
+     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html"
+    }
+   ]
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2026-12-17",
+   "was": "Micron-Quartalszahlen (laut MarketWatch diese Woche, Donnerstag)",
+   "warum_wichtig": "Test für die Stimmung bei Speicherchips und KI-Werten."
+  },
+  {
+   "datum": "2026-12-17",
+   "was": "Zinsentscheidung der Bank of England (Goldman erwartet Erhöhung laut Reuters; Datum laut Prognoseliste)",
+   "warum_wichtig": "Polymarket sieht eine Erhöhung bei 80,0 %."
+  },
+  {
+   "datum": "2026-12-17",
+   "was": "EZB-Zinsentscheidung (laut Handelsblatt diese Woche; Polymarket-Frage endet 17.12.)",
+   "warum_wichtig": "Handelsblatt erwartet eine Erhöhung nach der Fed."
+  },
+  {
+   "datum": "2026-12-24",
+   "was": "Von Russland angekündigte Feuerpause (24.–25.12.)",
+   "warum_wichtig": "Zeigt, ob die Feuerpausen eingehalten werden."
+  },
+  {
+   "datum": "2027-01-27",
+   "was": "Zinsentscheid der US-Notenbank (FOMC)",
+   "warum_wichtig": "Polymarket sieht eine 25-Basispunkte-Erhöhung bei 79,5 %."
+  },
+  {
+   "datum": "2027-03-17",
+   "was": "Zinsentscheid der US-Notenbank (FOMC) mit Projektionen",
+   "warum_wichtig": "Neue Zins- und Wirtschaftsprojektionen der Fed."
+  }
+ ]
+}

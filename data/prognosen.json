@@ -1,225 +1,274 @@
 {
-  "prognosen": [
+ "prognosen": [
+  {
+   "id": "p-20261210-1",
+   "erstellt": "2026-12-10",
+   "faellig": "2027-01-28",
+   "frage": "Erhöht die Fed bei ihrer Sitzung am 27.01.2027 den Leitzins?",
+   "wahrscheinlichkeit": 0.62,
+   "bereich": "Zinsen",
+   "kriterium": "Offizielle Mitteilung der Federal Reserve vom 27.01.2027: Anhebung des Zielkorridors = eingetreten.",
+   "begruendung": "Die Fed hat weitere Erhöhungen signalisiert und die Inflation liegt bei 3,7 %. Leicht unter dem Markt geschätzt, weil Kursverluste und politischer Druck eine Pause wahrscheinlicher machen könnten.",
+   "markt": {
+    "quelle": "Polymarket",
+    "titel": "Fed Decision in January?",
+    "ja_pct": 70.0,
+    "link": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
+   },
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261210-2",
+   "erstellt": "2026-12-10",
+   "faellig": "2027-01-11",
+   "frage": "Wird der Handelswaffenstillstand zwischen den USA und China offiziell über den 10.01.2027 hinaus verlängert?",
+   "wahrscheinlichkeit": 0.8,
+   "bereich": "Geopolitik",
+   "kriterium": "Bis 10.01.2027 bestätigen die US-Regierung oder das chinesische Handelsministerium offiziell eine Verlängerung = eingetreten.",
+   "begruendung": "Trump hat die Verlängerung bereits angekündigt und ein Treffen mit Xi steht bevor. Restrisiko: Die Ankündigung wird nicht formell umgesetzt oder an Bedingungen geknüpft.",
+   "markt": null,
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261210-3",
+   "erstellt": "2026-12-10",
+   "faellig": "2027-01-29",
+   "frage": "Schließt der DAX am 29.01.2027 über 25.000 Punkten?",
+   "wahrscheinlichkeit": 0.6,
+   "bereich": "Aktien",
+   "kriterium": "Xetra-Schlusskurs des DAX am 29.01.2027 über 25.000 Punkten = eingetreten.",
+   "begruendung": "Der DAX steht bei rund 25.600 Punkten, also gut 2 % über der Schwelle. Bei üblicher Schwankung über sieben Wochen ist das knapp wahrscheinlicher als nicht; Zinsangst und schwacher Trend sprechen gegen einen höheren Wert.",
+   "markt": null,
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261210-4",
+   "erstellt": "2026-12-10",
+   "faellig": "2026-12-17",
+   "frage": "Erhöht die Bank of England bei ihrer Sitzung am 17.12.2026 den Leitzins?",
+   "wahrscheinlichkeit": 0.8,
+   "bereich": "Zinsen",
+   "kriterium": "Offizielle Mitteilung der Bank of England vom 17.12.2026: Anhebung des Leitzinses = eingetreten.",
+   "begruendung": "Weltweit straffen Zentralbanken (Fed, Bank of Canada, HKMA haben erhöht). Leicht unter dem Prognosemarkt, da das Ergebnis nicht aus den Rohdaten belegt ist.",
+   "markt": {
+    "quelle": "Polymarket",
+    "titel": "Bank of England decision in December?",
+    "ja_pct": 85.5,
+    "link": "https://polymarket.com/event/bank-of-england-decision-in-december-2026"
+   },
+   "status": "offen",
+   "verlauf": [
     {
-      "id": "p-20261210-1",
-      "erstellt": "2026-12-10",
-      "faellig": "2027-01-28",
-      "frage": "Erhöht die Fed bei ihrer Sitzung am 27.01.2027 den Leitzins?",
-      "wahrscheinlichkeit": 0.62,
-      "bereich": "Zinsen",
-      "kriterium": "Offizielle Mitteilung der Federal Reserve vom 27.01.2027: Anhebung des Zielkorridors = eingetreten.",
-      "begruendung": "Die Fed hat weitere Erhöhungen signalisiert und die Inflation liegt bei 3,7 %. Leicht unter dem Markt geschätzt, weil Kursverluste und politischer Druck eine Pause wahrscheinlicher machen könnten.",
-      "markt": {
-        "quelle": "Polymarket",
-        "titel": "Fed Decision in January?",
-        "ja_pct": 70.0,
-        "link": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
-      },
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261210-2",
-      "erstellt": "2026-12-10",
-      "faellig": "2027-01-11",
-      "frage": "Wird der Handelswaffenstillstand zwischen den USA und China offiziell über den 10.01.2027 hinaus verlängert?",
-      "wahrscheinlichkeit": 0.8,
-      "bereich": "Geopolitik",
-      "kriterium": "Bis 10.01.2027 bestätigen die US-Regierung oder das chinesische Handelsministerium offiziell eine Verlängerung = eingetreten.",
-      "begruendung": "Trump hat die Verlängerung bereits angekündigt und ein Treffen mit Xi steht bevor. Restrisiko: Die Ankündigung wird nicht formell umgesetzt oder an Bedingungen geknüpft.",
-      "markt": null,
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261210-3",
-      "erstellt": "2026-12-10",
-      "faellig": "2027-01-29",
-      "frage": "Schließt der DAX am 29.01.2027 über 25.000 Punkten?",
-      "wahrscheinlichkeit": 0.6,
-      "bereich": "Aktien",
-      "kriterium": "Xetra-Schlusskurs des DAX am 29.01.2027 über 25.000 Punkten = eingetreten.",
-      "begruendung": "Der DAX steht bei rund 25.600 Punkten, also gut 2 % über der Schwelle. Bei üblicher Schwankung über sieben Wochen ist das knapp wahrscheinlicher als nicht; Zinsangst und schwacher Trend sprechen gegen einen höheren Wert.",
-      "markt": null,
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261210-4",
-      "erstellt": "2026-12-10",
-      "faellig": "2026-12-17",
-      "frage": "Erhöht die Bank of England bei ihrer Sitzung am 17.12.2026 den Leitzins?",
-      "wahrscheinlichkeit": 0.8,
-      "bereich": "Zinsen",
-      "kriterium": "Offizielle Mitteilung der Bank of England vom 17.12.2026: Anhebung des Leitzinses = eingetreten.",
-      "begruendung": "Weltweit straffen Zentralbanken (Fed, Bank of Canada, HKMA haben erhöht). Leicht unter dem Prognosemarkt, da das Ergebnis nicht aus den Rohdaten belegt ist.",
-      "markt": {
-        "quelle": "Polymarket",
-        "titel": "Bank of England decision in December?",
-        "ja_pct": 85.5,
-        "link": "https://polymarket.com/event/bank-of-england-decision-in-december-2026"
-      },
-      "status": "offen",
-      "verlauf": [
-        {
-          "datum": "2026-12-12",
-          "wahrscheinlichkeit": 0.85,
-          "grund": "Reuters meldet, dass die Mehrheit der Befragten nun eine Erhöhung auf 4,25 % erwartet; Standard Chartered stimmt zu; Polymarket 83,5 %."
-        }
-      ]
-    },
-    {
-      "id": "p-20261210-5",
-      "erstellt": "2026-12-10",
-      "faellig": "2026-12-17",
-      "frage": "Ist bis zum 17.12.2026 eine neue israelische Regierung ohne Netanyahu als Premier im Amt?",
-      "wahrscheinlichkeit": 0.9,
-      "bereich": "Geopolitik",
-      "kriterium": "Berichte von Reuters/AP bis 17.12.2026: Knesset hat die Regierung unter Eisenkot bestätigt und Netanyahu ist nicht mehr Premier = eingetreten.",
-      "begruendung": "Das Parlament stimmt laut AP/Reuters über die neue Regierung ab; der Prognosemarkt sieht den Wechsel als nahezu sicher. Abschlag für Verzögerungen oder Formfehler.",
-      "markt": {
-        "quelle": "Polymarket",
-        "titel": "Netanyahu out by...? (Dec 20, 2026)",
-        "ja_pct": 98.5,
-        "link": "https://polymarket.com/event/netanyahu-out-before-2027"
-      },
-      "status": "offen",
-      "verlauf": [
-        {
-          "datum": "2026-12-12",
-          "wahrscheinlichkeit": 0.97,
-          "grund": "AP, Tagesschau und BBC melden, dass Eisenkot die Abstimmung gewonnen hat und Netanyahu abgelöst ist; offen bleibt nur die formale Bestätigung bis zum Stichtag."
-        }
-      ]
-    },
-    {
-      "id": "p-20261210-6",
-      "erstellt": "2026-12-10",
-      "faellig": "2027-01-29",
-      "frage": "Schließt Brent-Rohöl am 29.01.2027 über 80 US-Dollar?",
-      "wahrscheinlichkeit": 0.78,
-      "bereich": "Rohstoffe",
-      "kriterium": "Schlusskurs Brent am 29.01.2027 laut Kursdaten (Abschnitt KURSE) über 80,00 USD = eingetreten.",
-      "begruendung": "Brent steht bei 90,35 USD (Monat -1,2 %, Woche -5,2 %); ein Absinken um über 11 % in sieben Wochen ist möglich, aber nicht der Normalfall. Nahost-Spannungen (Huthi-Angriff auf Riad) stützen den Preis.",
-      "status": "offen",
-      "verlauf": [
-        {
-          "datum": "2026-12-12",
-          "wahrscheinlichkeit": 0.7,
-          "grund": "Brent fiel am Freitag um 6,25 % auf 84,54 USD (Kursdaten), der Abstand zur Schwelle von 80 USD schrumpft; Friedenshoffnungen drücken den Preis."
-        }
-      ]
-    },
-    {
-      "id": "p-20261212-1",
-      "erstellt": "2026-12-12",
-      "faellig": "2026-12-31",
-      "frage": "Wird bis zum 31.12.2026 eine zeitlich begrenzte Feuerpause im Ukraine-Krieg von Reuters oder AP als in Kraft getreten gemeldet?",
-      "wahrscheinlichkeit": 0.7,
-      "bereich": "Geopolitik",
-      "kriterium": "Reuters- oder AP-Bericht bis 31.12.2026, dass eine vereinbarte Feuerpause (z. B. Weihnachten) begonnen hat = eingetreten.",
-      "begruendung": "Putin hat laut Trump (Tagesschau) und Reuters zwei begrenzten Feuerpausen zugestimmt; Angriffe auf Kiew gehen laut Reuters/BBC weiter, daher Abschlag.",
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261212-2",
-      "erstellt": "2026-12-12",
-      "faellig": "2027-01-15",
-      "frage": "Schließt EUR/USD am 15.01.2027 über 1,0700?",
-      "wahrscheinlichkeit": 0.62,
-      "bereich": "Währungen",
-      "kriterium": "Schlusskurs EUR/USD am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 1,0700 = eingetreten.",
-      "begruendung": "EUR/USD steht bei 1,0784 (Woche +0,21 %, Monat -0,39 %); die Schwelle liegt etwa 0,8 % darunter, bei einer Zinswende-Debatte in USA und Großbritannien ist die Richtung offen.",
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261212-3",
-      "erstellt": "2026-12-12",
-      "faellig": "2027-01-08",
-      "frage": "Schließt der VIX am 08.01.2027 unter 25 Punkten?",
-      "wahrscheinlichkeit": 0.65,
-      "bereich": "Aktien",
-      "kriterium": "Schlusskurs VIX am 08.01.2027 laut Kursdaten (Abschnitt KURSE) unter 25,00 = eingetreten.",
-      "begruendung": "Der VIX liegt bei 23,41 (Monat +33,9 %) und fiel am Freitag um 10,75 %; Zins- und KI-Sorgen können ihn aber wieder über 25 treiben.",
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261213-1",
-      "erstellt": "2026-12-13",
-      "faellig": "2027-01-15",
-      "frage": "Schließt der S&P 500 am 15.01.2027 über 7.000 Punkten?",
-      "wahrscheinlichkeit": 0.55,
-      "bereich": "Aktien",
-      "kriterium": "Schlusskurs S&P 500 am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 7.000 = eingetreten.",
-      "begruendung": "Der S&P 500 steht bei 7.066 (Woche -3,2 %, Monat -7,3 %); die Schwelle liegt rund 1 % darunter, bei hohem VIX (23,3) und Zinssorgen ist die Richtung offen.",
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261213-2",
-      "erstellt": "2026-12-13",
-      "faellig": "2027-01-15",
-      "frage": "Schließt Gold am 15.01.2027 über 3.700 US-Dollar?",
-      "wahrscheinlichkeit": 0.6,
-      "bereich": "Rohstoffe",
-      "kriterium": "Schlusskurs Gold am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 3.700 USD = eingetreten.",
-      "begruendung": "Gold steht bei 3.753 USD (Woche -0,8 %, Monat -6,2 %); die Schwelle liegt etwa 1,4 % darunter, bei gleichzeitig steigenden Zinserwartungen.",
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261213-3",
-      "erstellt": "2026-12-13",
-      "faellig": "2027-01-15",
-      "frage": "Schließt die Rendite der 10-jährigen Bundesanleihe am 15.01.2027 über 3,00 %?",
-      "wahrscheinlichkeit": 0.68,
-      "bereich": "Zinsen",
-      "kriterium": "Schlusswert Rendite Bundesanleihe 10 J. am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 3,00 % = eingetreten.",
-      "begruendung": "Die Rendite liegt bei 3,12 % (Woche -11,4 Basispunkte, Monat -25,6); die Schwelle liegt 12 Basispunkte darunter, der Abwärtstrend der letzten Wochen birgt aber Risiko.",
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261214-1",
-      "erstellt": "2026-12-14",
-      "faellig": "2027-01-15",
-      "frage": "Schließt der Euro Stoxx 50 am 15.01.2027 über 6.000 Punkten?",
-      "wahrscheinlichkeit": 0.62,
-      "bereich": "Aktien",
-      "kriterium": "Schlusskurs Euro Stoxx 50 (SX5E) am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 6.000 = eingetreten.",
-      "begruendung": "Der Euro Stoxx 50 steht bei 6.075 (Woche -2,0 %, Monat -5,1 %); die Schwelle liegt rund 1,2 % darunter. Zinssorgen und der Abwärtstrend sprechen gegen, der Abstand und die Jahresbilanz (+4,9 %) dafür.",
-      "markt": null,
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261214-2",
-      "erstellt": "2026-12-14",
-      "faellig": "2027-01-15",
-      "frage": "Schließt Bitcoin am 15.01.2027 über 40.000 US-Dollar?",
-      "wahrscheinlichkeit": 0.75,
-      "bereich": "Währungen",
-      "kriterium": "Schlusskurs Bitcoin (BTC) am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 40.000 USD = eingetreten.",
-      "begruendung": "Bitcoin steht bei 47.952 USD (Monat -20,5 %); die Schwelle liegt rund 17 % darunter. Wegen der hohen Schwankung und des Abwärtstrends nur moderate Wahrscheinlichkeit.",
-      "markt": null,
-      "status": "offen",
-      "verlauf": []
-    },
-    {
-      "id": "p-20261214-3",
-      "erstellt": "2026-12-14",
-      "faellig": "2027-01-15",
-      "frage": "Schließt Nvidia am 15.01.2027 über 120 US-Dollar?",
-      "wahrscheinlichkeit": 0.55,
-      "bereich": "Aktien",
-      "kriterium": "Schlusskurs Nvidia (NVDA) am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 120 USD = eingetreten.",
-      "begruendung": "Nvidia steht bei 127,53 USD (Woche -8,1 %, Monat -26,6 %); die Schwelle liegt rund 6 % darunter. Die Krisenmeldungen (AP, CNBC) und die hohe Volatilität sprechen für ein knappes Ergebnis.",
-      "markt": null,
-      "status": "offen",
-      "verlauf": []
+     "datum": "2026-12-12",
+     "wahrscheinlichkeit": 0.85,
+     "grund": "Reuters meldet, dass die Mehrheit der Befragten nun eine Erhöhung auf 4,25 % erwartet; Standard Chartered stimmt zu; Polymarket 83,5 %."
     }
-  ]
+   ]
+  },
+  {
+   "id": "p-20261210-5",
+   "erstellt": "2026-12-10",
+   "faellig": "2026-12-17",
+   "frage": "Ist bis zum 17.12.2026 eine neue israelische Regierung ohne Netanyahu als Premier im Amt?",
+   "wahrscheinlichkeit": 0.9,
+   "bereich": "Geopolitik",
+   "kriterium": "Berichte von Reuters/AP bis 17.12.2026: Knesset hat die Regierung unter Eisenkot bestätigt und Netanyahu ist nicht mehr Premier = eingetreten.",
+   "begruendung": "Das Parlament stimmt laut AP/Reuters über die neue Regierung ab; der Prognosemarkt sieht den Wechsel als nahezu sicher. Abschlag für Verzögerungen oder Formfehler.",
+   "markt": {
+    "quelle": "Polymarket",
+    "titel": "Netanyahu out by...? (Dec 20, 2026)",
+    "ja_pct": 98.5,
+    "link": "https://polymarket.com/event/netanyahu-out-before-2027"
+   },
+   "status": "offen",
+   "verlauf": [
+    {
+     "datum": "2026-12-12",
+     "wahrscheinlichkeit": 0.97,
+     "grund": "AP, Tagesschau und BBC melden, dass Eisenkot die Abstimmung gewonnen hat und Netanyahu abgelöst ist; offen bleibt nur die formale Bestätigung bis zum Stichtag."
+    },
+    {
+     "datum": "2026-12-15",
+     "wahrscheinlichkeit": 0.98,
+     "grund": "AP, BBC, Reuters und Tagesschau berichten, dass die neue Regierung unter Eisenkot bereits Beschlüsse fasst (Untersuchungskommission zum 7. Oktober) und Trump ihn kommende Woche empfängt."
+    }
+   ]
+  },
+  {
+   "id": "p-20261210-6",
+   "erstellt": "2026-12-10",
+   "faellig": "2027-01-29",
+   "frage": "Schließt Brent-Rohöl am 29.01.2027 über 80 US-Dollar?",
+   "wahrscheinlichkeit": 0.78,
+   "bereich": "Rohstoffe",
+   "kriterium": "Schlusskurs Brent am 29.01.2027 laut Kursdaten (Abschnitt KURSE) über 80,00 USD = eingetreten.",
+   "begruendung": "Brent steht bei 90,35 USD (Monat -1,2 %, Woche -5,2 %); ein Absinken um über 11 % in sieben Wochen ist möglich, aber nicht der Normalfall. Nahost-Spannungen (Huthi-Angriff auf Riad) stützen den Preis.",
+   "status": "offen",
+   "verlauf": [
+    {
+     "datum": "2026-12-12",
+     "wahrscheinlichkeit": 0.7,
+     "grund": "Brent fiel am Freitag um 6,25 % auf 84,54 USD (Kursdaten), der Abstand zur Schwelle von 80 USD schrumpft; Friedenshoffnungen drücken den Preis."
+    }
+   ]
+  },
+  {
+   "id": "p-20261212-1",
+   "erstellt": "2026-12-12",
+   "faellig": "2026-12-31",
+   "frage": "Wird bis zum 31.12.2026 eine zeitlich begrenzte Feuerpause im Ukraine-Krieg von Reuters oder AP als in Kraft getreten gemeldet?",
+   "wahrscheinlichkeit": 0.7,
+   "bereich": "Geopolitik",
+   "kriterium": "Reuters- oder AP-Bericht bis 31.12.2026, dass eine vereinbarte Feuerpause (z. B. Weihnachten) begonnen hat = eingetreten.",
+   "begruendung": "Putin hat laut Trump (Tagesschau) und Reuters zwei begrenzten Feuerpausen zugestimmt; Angriffe auf Kiew gehen laut Reuters/BBC weiter, daher Abschlag.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261212-2",
+   "erstellt": "2026-12-12",
+   "faellig": "2027-01-15",
+   "frage": "Schließt EUR/USD am 15.01.2027 über 1,0700?",
+   "wahrscheinlichkeit": 0.62,
+   "bereich": "Währungen",
+   "kriterium": "Schlusskurs EUR/USD am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 1,0700 = eingetreten.",
+   "begruendung": "EUR/USD steht bei 1,0784 (Woche +0,21 %, Monat -0,39 %); die Schwelle liegt etwa 0,8 % darunter, bei einer Zinswende-Debatte in USA und Großbritannien ist die Richtung offen.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261212-3",
+   "erstellt": "2026-12-12",
+   "faellig": "2027-01-08",
+   "frage": "Schließt der VIX am 08.01.2027 unter 25 Punkten?",
+   "wahrscheinlichkeit": 0.65,
+   "bereich": "Aktien",
+   "kriterium": "Schlusskurs VIX am 08.01.2027 laut Kursdaten (Abschnitt KURSE) unter 25,00 = eingetreten.",
+   "begruendung": "Der VIX liegt bei 23,41 (Monat +33,9 %) und fiel am Freitag um 10,75 %; Zins- und KI-Sorgen können ihn aber wieder über 25 treiben.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261213-1",
+   "erstellt": "2026-12-13",
+   "faellig": "2027-01-15",
+   "frage": "Schließt der S&P 500 am 15.01.2027 über 7.000 Punkten?",
+   "wahrscheinlichkeit": 0.55,
+   "bereich": "Aktien",
+   "kriterium": "Schlusskurs S&P 500 am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 7.000 = eingetreten.",
+   "begruendung": "Der S&P 500 steht bei 7.066 (Woche -3,2 %, Monat -7,3 %); die Schwelle liegt rund 1 % darunter, bei hohem VIX (23,3) und Zinssorgen ist die Richtung offen.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261213-2",
+   "erstellt": "2026-12-13",
+   "faellig": "2027-01-15",
+   "frage": "Schließt Gold am 15.01.2027 über 3.700 US-Dollar?",
+   "wahrscheinlichkeit": 0.6,
+   "bereich": "Rohstoffe",
+   "kriterium": "Schlusskurs Gold am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 3.700 USD = eingetreten.",
+   "begruendung": "Gold steht bei 3.753 USD (Woche -0,8 %, Monat -6,2 %); die Schwelle liegt etwa 1,4 % darunter, bei gleichzeitig steigenden Zinserwartungen.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261213-3",
+   "erstellt": "2026-12-13",
+   "faellig": "2027-01-15",
+   "frage": "Schließt die Rendite der 10-jährigen Bundesanleihe am 15.01.2027 über 3,00 %?",
+   "wahrscheinlichkeit": 0.68,
+   "bereich": "Zinsen",
+   "kriterium": "Schlusswert Rendite Bundesanleihe 10 J. am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 3,00 % = eingetreten.",
+   "begruendung": "Die Rendite liegt bei 3,12 % (Woche -11,4 Basispunkte, Monat -25,6); die Schwelle liegt 12 Basispunkte darunter, der Abwärtstrend der letzten Wochen birgt aber Risiko.",
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261214-1",
+   "erstellt": "2026-12-14",
+   "faellig": "2027-01-15",
+   "frage": "Schließt der Euro Stoxx 50 am 15.01.2027 über 6.000 Punkten?",
+   "wahrscheinlichkeit": 0.62,
+   "bereich": "Aktien",
+   "kriterium": "Schlusskurs Euro Stoxx 50 (SX5E) am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 6.000 = eingetreten.",
+   "begruendung": "Der Euro Stoxx 50 steht bei 6.075 (Woche -2,0 %, Monat -5,1 %); die Schwelle liegt rund 1,2 % darunter. Zinssorgen und der Abwärtstrend sprechen gegen, der Abstand und die Jahresbilanz (+4,9 %) dafür.",
+   "markt": null,
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261214-2",
+   "erstellt": "2026-12-14",
+   "faellig": "2027-01-15",
+   "frage": "Schließt Bitcoin am 15.01.2027 über 40.000 US-Dollar?",
+   "wahrscheinlichkeit": 0.75,
+   "bereich": "Währungen",
+   "kriterium": "Schlusskurs Bitcoin (BTC) am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 40.000 USD = eingetreten.",
+   "begruendung": "Bitcoin steht bei 47.952 USD (Monat -20,5 %); die Schwelle liegt rund 17 % darunter. Wegen der hohen Schwankung und des Abwärtstrends nur moderate Wahrscheinlichkeit.",
+   "markt": null,
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261214-3",
+   "erstellt": "2026-12-14",
+   "faellig": "2027-01-15",
+   "frage": "Schließt Nvidia am 15.01.2027 über 120 US-Dollar?",
+   "wahrscheinlichkeit": 0.55,
+   "bereich": "Aktien",
+   "kriterium": "Schlusskurs Nvidia (NVDA) am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 120 USD = eingetreten.",
+   "begruendung": "Nvidia steht bei 127,53 USD (Woche -8,1 %, Monat -26,6 %); die Schwelle liegt rund 6 % darunter. Die Krisenmeldungen (AP, CNBC) und die hohe Volatilität sprechen für ein knappes Ergebnis.",
+   "markt": null,
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261215-1",
+   "erstellt": "2026-12-15",
+   "faellig": "2027-01-15",
+   "frage": "Schließt die Rendite der 10-jährigen US-Staatsanleihe am 15.01.2027 über 4,80 %?",
+   "wahrscheinlichkeit": 0.5,
+   "bereich": "Zinsen",
+   "kriterium": "Rendite US10Y am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 4,80 % = eingetreten.",
+   "begruendung": "Die Rendite liegt bei 4,849 % (Woche -17,3 Basispunkte, Monat -25,4); die Schwelle liegt nur rund 5 Basispunkte darunter. Fed-Vertreter sprechen laut Reuters über Erhöhungen, die Rendite fiel zuletzt aber.",
+   "markt": null,
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261215-2",
+   "erstellt": "2026-12-15",
+   "faellig": "2027-01-15",
+   "frage": "Schließt Rheinmetall am 15.01.2027 über 800 Euro?",
+   "wahrscheinlichkeit": 0.5,
+   "bereich": "Aktien",
+   "kriterium": "Schlusskurs Rheinmetall (RHM) am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 800 EUR = eingetreten.",
+   "begruendung": "Rheinmetall steht bei 801,4 EUR (Woche +0,2 %, Monat +3,7 %), die Schwelle liegt praktisch auf dem Kurs. Russland kündigt Feuerpausen an, die EU beschließt zugleich ein 22. Sanktionspaket; die Richtung ist offen.",
+   "markt": null,
+   "status": "offen",
+   "verlauf": []
+  },
+  {
+   "id": "p-20261215-3",
+   "erstellt": "2026-12-15",
+   "faellig": "2026-12-31",
+   "frage": "Melden Reuters oder AP bis 31.12.2026 einen Gefangenenaustausch zwischen Russland und der Ukraine?",
+   "wahrscheinlichkeit": 0.9,
+   "bereich": "Geopolitik",
+   "kriterium": "Meldung von Reuters oder AP zwischen 15.12. und 31.12.2026 über einen durchgeführten Gefangenenaustausch = eingetreten.",
+   "begruendung": "Der Prognosemarkt sieht einen Austausch bis 31.12. bei 98,4 %; Abschlag, weil die Auflösungsdetails des Marktes unbekannt sind und Austausche ausbleiben können.",
+   "markt": {
+    "quelle": "Polymarket",
+    "titel": "Russia x Ukraine prisoner exchange by...? (December 31)",
+    "ja_pct": 98.4,
+    "link": "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-byptptpt"
+   },
+   "status": "offen",
+   "verlauf": []
+  }
+ ]
 }
