@@ -95,7 +95,7 @@
         "ja_pct": 98.5,
         "link": "https://polymarket.com/event/netanyahu-out-before-2027"
       },
-      "status": "offen",
+      "status": "eingetreten",
       "verlauf": [
         {
           "datum": "2026-12-12",
@@ -107,7 +107,9 @@
           "wahrscheinlichkeit": 0.98,
           "grund": "AP, BBC, Reuters und Tagesschau berichten, dass die neue Regierung unter Eisenkot bereits Beschlüsse fasst (Untersuchungskommission zum 7. Oktober) und Trump ihn kommende Woche empfängt."
         }
-      ]
+      ],
+      "aufgeloest_am": "2026-12-17",
+      "aufloesung": "Reuters (16.12.) bezeichnet Eisenkot als „Israeli PM“, DW spricht von „Israel's new PM Eisenkot“ und AP von der „Eisenkot government“; Netanyahu ist nicht mehr Premier."
     },
     {
       "id": "p-20261210-6",
@@ -315,6 +317,19 @@
       "bereich": "Konjunktur",
       "kriterium": "Bericht von Reuters, Handelsblatt oder Tagesschau bis 15.01.2027, dass an deutschen VW-Standorten Warnstreiks oder Streiks begonnen haben = eingetreten. Kundgebungen ohne Arbeitsniederlegung zählen nicht.",
       "begruendung": "Reuters meldet gescheiterte Gespräche, bei denen Streiks näher rücken; Handelsblatt berichtet über ergebnislose Verhandlungen. Unsicher, da weitere Runden und Verhandlungsfortschritte möglich sind.",
+      "markt": null,
+      "status": "offen",
+      "verlauf": []
+    },
+    {
+      "id": "p-20261217-1",
+      "erstellt": "2026-12-17",
+      "faellig": "2027-01-15",
+      "frage": "Schließt ASML am 15.01.2027 über 1.200 Euro?",
+      "wahrscheinlichkeit": 0.62,
+      "bereich": "Aktien",
+      "kriterium": "Schlusskurs ASML (ASML) am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 1.200 EUR = eingetreten.",
+      "begruendung": "ASML steht bei 1.243,8 EUR (Tag +3,88 %, Woche +1,70 %, Monat -4,81 %); die Schwelle liegt rund 3,5 % darunter. CNBC berichtet über einen Streit um Exportkontrollen, Zinssorgen belasten Technologiewerte; der Abstand spricht leicht für ein Ergebnis über der Schwelle.",
       "markt": null,
       "status": "offen",
       "verlauf": []
