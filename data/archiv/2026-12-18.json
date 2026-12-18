@@ -1,0 +1,565 @@
+{
+  "datum": "2026-12-18",
+  "kurzfassung": [
+    "Weltlage: Russland und die Ukraine tauschten laut AP und BBC so viele Gefangene aus wie noch nie im Krieg; zugleich gibt es Streit um Trumps G20-Aussagen zur Ukraine.",
+    "In Israel trifft Premier Eisenkot am 22. Dezember Trump; die Gewalt in Syrien und im Westjordanland geht laut Reuters und BBC weiter.",
+    "Märkte: Die Wall Street erlebte den besten Tag seit Wochen (S&P 500 +1,17 %), getragen von KI-Chipwerten, der Dezember bleibt aber schwach.",
+    "EZB und Bank of England standen laut CNBC vor Zinserhöhungen (Ergebnis nicht in den Daten); Hernández de Cos wird EZB-Präsident.",
+    "Micron und Apple vereinbaren einen 8,5-Mrd.-Dollar-Deal; EU und Indien unterzeichnen ein Handelsabkommen."
+  ],
+  "themen": [
+    {
+      "titel": "Wall Street erholt sich kräftig, der Dezember bleibt aber schwach",
+      "region": "USA",
+      "lage": "Laut AP erlebte die Wall Street ihren besten Tag seit Wochen, angeführt von KI-Chipwerten. MarketWatch zufolge steuert der S&P 500 darauf zu, erstmals seit 1941 in jedem der letzten vier Monate eines Jahres Verluste zu verbuchen (im Dezember rund -5 %). Laut KURSE lag der S&P 500 bei 6.974 Punkten (Tag +1,17 %, Woche -3,91 %), der Nasdaq 100 bei +2,04 % am Tag, der VIX bei 21,95. Handelsblatt wertet die Verluste bei US-Bankaktien als Warnsignal; JPMorgan-Strategen sehen laut MarketWatch im Markt fast doppelt so viel Rezessionsrisiko eingepreist wie Ökonomen an der Wall Street.",
+      "trend": "stabil",
+      "einschaetzung": "Ein einzelner starker Tag macht noch keine Trendwende: Die Wochenbilanz bleibt negativ, und schwache Banken könnten auf Konjunktursorgen hindeuten. Chance: Ist das Rezessionsrisiko bereits stark eingepreist, könnten bessere Daten die Kurse stützen.",
+      "markt": {
+        "betroffen": [
+          "US-Aktien",
+          "Banken",
+          "Technologie"
+        ],
+        "richtung": "gemischt",
+        "erklaerung": "Der Rebound bei KI-Chipwerten hebt die Indizes, während Sorgen um Kreditvergabe und Zinsen die Bankwerte belasten; die Richtung hängt davon ab, welche Seite überwiegt."
+      },
+      "werte": [
+        "SPX",
+        "NDX",
+        "DJI",
+        "VIX",
+        "JPM"
+      ],
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5"
+        },
+        {
+          "name": "MarketWatch",
+          "titel": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+          "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Aktien: „Wenn Banken fallen, kann es keinen starken Markt geben“: Die Verluste bei US-Bankaktien sind ein Warnsignal",
+          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/aktien-was-bedeutet-der-baerenmarkt-im-us-bankensektor-fuer-die-wirtschaft/100278012.html"
+        },
+        {
+          "name": "MarketWatch",
+          "titel": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+          "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "titel": "EZB und Bank of England vor Zinserhöhungen; Hernández de Cos wird EZB-Chef",
+      "region": "Europa",
+      "lage": "CNBC meldet, Märkte erwarteten von Bank of England und EZB am Donnerstag Viertelpunkt-Erhöhungen auf 4,25 % bzw. 2,75 %; laut BBC steht die BoE-Abstimmung auf der Kippe. Reuters berichtet, der Dollar notiere nahe einem 21-Monats-Hoch. Der EU-Gipfel ernannte Pablo Hernández de Cos zum nächsten EZB-Präsidenten; er soll laut Handelsblatt im Februar von Christine Lagarde übernehmen und gilt als Vertreter einer eher lockereren Geldpolitik. Die Ergebnisse der Sitzungen liegen in den Rohdaten nicht vor. Polymarket sieht für die Fed im Januar eine 25-bp-Erhöhung mit 78,5 %; die 10-jährige US-Rendite lag bei 4,943 %, die Bundesanleihe bei 3,1445 %.",
+      "trend": "verschaerft",
+      "einschaetzung": "Weitere Zinserhöhungen könnten Anleihenrenditen hoch halten und wachstumsstarke Aktien belasten. Der Personalwechsel an der EZB-Spitze dürfte die Erwartungen für 2027 beeinflussen; Risiko: Die Richtung der EZB-Politik bleibt bis zu den Daten unklar.",
+      "markt": {
+        "betroffen": [
+          "Staatsanleihen",
+          "Banken",
+          "Euro/Dollar"
+        ],
+        "richtung": "negativ",
+        "erklaerung": "Höhere Leitzinsen erhöhen die Renditen und die Finanzierungskosten; Banken könnten über Margen profitieren, Wachstumsaktien und Immobilien eher belastet werden."
+      },
+      "werte": [
+        "US10Y",
+        "DE10Y",
+        "US2Y",
+        "EURUSD"
+      ],
+      "quellen": [
+        {
+          "name": "CNBC",
+          "titel": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+          "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+        },
+        {
+          "name": "BBC",
+          "titel": "Interest rate vote on knife-edge ahead of decision",
+          "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+          "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "EU leaders appoint De Cos as next ECB head",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSTREUndMcXhyd1gycTA3VFdGNkZxV3pwU2l2NVFJM3dpUlQ4X3BtSjlMbVVFQmNNNGlPaEY2aldlY2JhN2RZRDA2U2pFZjlWdjhiZXk5TUdoU3haYnE3OGhOMXlCUjhGT0FOUm5MbWYwanFvcldJLVpfZDFIZy1KLVoybGNnT09v?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "KI-Chips: Micron-Apple-Deal, Nvidia unter Druck, Klagen gegen KI-Firmen",
+      "region": "USA",
+      "lage": "Reuters und CNBC melden einen 8,5-Mrd.-Dollar-Vertrag zwischen Apple und Micron über in den USA gefertigte Speicherchips; MarketWatch zufolge sprang die Micron-Aktie an (KURSE: Tag +7,87 %). Handelsblatt berichtet, Tech-Aktien führten die Gewinne an. Bei Nvidia muss sich Handelsminister Lutnick laut AP vor einem kritischen Senat zu Chipexporten äußern; Reuters meldet in Kalifornien sichergestellte gestohlene Nvidia-Chips im Wert von über 200 Mio. Dollar. TSMC bestätigt laut Reuters ein 22,6-Mrd.-Dollar-Werk in Texas. Laut BBC verklagen vier US-Bundesstaaten OpenAI, Anthropic und Google, um Sicherheitsauflagen für KI-Modelle durchzusetzen.",
+      "trend": "stabil",
+      "einschaetzung": "Große Abnahmeverträge könnten die Nachfrage nach Speicherchips stützen. Risiko: Regulierungsdruck und politische Untersuchungen könnten einzelne KI-Werte belasten; MarketWatch berichtet, die Wall Street sei vor den Micron-Zahlen nervös.",
+      "markt": {
+        "betroffen": [
+          "Halbleiter",
+          "KI-Infrastruktur",
+          "Speicherchips"
+        ],
+        "richtung": "gemischt",
+        "erklaerung": "Neue Aufträge und Fabrikinvestitionen stützen Chiphersteller; Klagen und Anhörungen erhöhen das regulatorische Risiko für KI-Konzerne."
+      },
+      "werte": [
+        "MU",
+        "AAPL",
+        "NVDA",
+        "TSM",
+        "AMD"
+      ],
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "California police nab more than $200 million in stolen Nvidia chips",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "titel": "Apple announces $8.5 billion deal with Micron for memory",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XbjFZUDFaMC10VUx1YjY2YkFCUnk5WTM4OU1SSktrMGZRSl9rWGdUWmFOdXU0bXdfRkFuRENsTm1sc3poTWdXMzl0VlFNMVZmVkx3SE92OE1VeHh6d0VuTkd1OTZBYzFMQjNyYlVB0gFzQVVfeXFMUGJQYWdSM3V2VzZDQXRDMlhkMUo4dWNJQ2FfTkpZMkwxMUlzZHgyTkpzRVB1eUZyTmU4VUlDai1zZGlTMDNsVjBpb1pjbXNmT1phYVR5RF9FQzhYX1pQNndGYmRVMHpOcElYWDFmOHNwN0xjZw?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "titel": "USA–China: Chip-Kooperation und Handelsstreit",
+      "region": "Asien",
+      "lage": "Laut AP sagte Xi Jinping, Donald Trump habe ihm gesagt, die USA könnten mehr Computerchips nach China exportieren. Handelsblatt meldet unter Berufung auf Xinhua eine Chip-Kooperation beider Länder. Reuters zufolge zeigt sich Trump offen für KI-Sicherheitsregeln, falls China zustimmt; der Handelswaffenstillstand sei ungewiss. Der US-Senat hat laut Reuters ein Verbot chinesischer Autos bis mindestens 2042 verabschiedet.",
+      "trend": "stabil",
+      "einschaetzung": "Lockerungen bei Chipexporten könnten Halbleiterfirmen helfen; die Aussagen stammen aber teils von einer Seite (Xi, Xinhua) und sind nicht von US-Seite bestätigt. Risiko: Der Waffenstillstand bleibt unsicher.",
+      "markt": {
+        "betroffen": [
+          "Halbleiter",
+          "Autoindustrie",
+          "Handel"
+        ],
+        "richtung": "unklar",
+        "erklaerung": "Mehr Exporterlaubnis erweitert den Absatzmarkt für Chipfirmen, das Autoverbot schützt US-Hersteller und verringert Marktchancen chinesischer Anbieter."
+      },
+      "werte": [
+        "NVDA",
+        "TSM",
+        "ASML"
+      ],
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaE15M1FhcVpCeHdhMEM2TEZSTU85NVk1R0kwZWFCU1lFQ2Nsd0pMLWJ0bVNHa0dsWkIzdGtvTzNvc0U3MHdHY0dkX081WWNPeXZvTEhTNFdGVkNzVHdKNzlzbk4wazhZa01oYmlxc3ZHODB1NWpMZUpMeXhMb0wyeUlCbU1VTVdXQUFZSlpGa2NSZ2RmcFdR?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "US-Börsen: US-Börsen schließen im Plus – Apple-Deal lässt Micron-Aktien steigen",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-plus-apple-deal-laesst-micron-aktien-steigen/100278287.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "US Senate passes Chinese car ban through at least 2042",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Ukraine: größter Gefangenenaustausch, Streit um Trumps Aussagen",
+      "region": "Osteuropa",
+      "lage": "Laut AP und BBC fand der bislang größte Gefangenenaustausch des Krieges statt (BBC: über 2.000 Kriegsgefangene, Kushner und Witkoff waren dabei). Reuters meldet Angriffe auf Saporischschja und Charkiw mit acht Toten. Selenskyj nannte Trumps G20-Aussage, die Ukraine wolle keinen Friedensdeal, laut BBC „nonsense“. Die EU-Staats- und Regierungschefs stellten sich hinter Selenskyj (Reuters) und beschlossen, die Beitrittsverhandlungen voranzubringen (Tagesschau); ein Beitritt vor Kriegsende gilt als kaum vorstellbar.",
+      "trend": "stabil",
+      "einschaetzung": "Der Austausch könnte als Vertrauenssignal gelten, ein Friedensabkommen ist daraus aber nicht abzuleiten. Risiko: Uneinigkeit zwischen den USA und Europa könnte die Verhandlungen erschweren.",
+      "markt": {
+        "betroffen": [
+          "Rüstung",
+          "Energie",
+          "Osteuropa-Anleihen"
+        ],
+        "richtung": "unklar",
+        "erklaerung": "Fortschritte bei Gesprächen könnten Rüstungswerte belasten, Rückschläge sie stützen; die Datenlage ist gemischt."
+      },
+      "werte": [
+        "RHM"
+      ],
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "titel": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "titel": "EU leaders show support for Zelenskiy after Trump's G20 criticism",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeE41c3FSNVptcC0xU1dnSFQydEZieWM1VTFiMEJCc2lwZW5CRlBRN2VRMmcxT1BxMFJWdVNHcFByQWY0MjhSY2twZXFLNHNqWmlUdndHN242bG5Vck5Nckdpc1k4Y2VmQUpNRFlHNU9lUEtfeWRzMElvWEFnWG5MS1JRSDRoN2twOUE0SFU4RjUxWW1yMGZCcV9lLWtLdGp3YVIyNQ?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+          "link": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Nahost: Eisenkot trifft Trump, Gewalt in Syrien und im Westjordanland",
+      "region": "Nahost",
+      "lage": "Laut Reuters trifft Israels Premier Eisenkot am 22. Dezember Trump. AP berichtet, die neue Regierung kehre einige Politiken Netanjahus um, um die Isolation zu verringern. Zugleich meldet Reuters die Freigabe neuer Siedlungspläne im Westjordanland, und BBC berichtet über vier getötete UN-Soldaten durch israelischen Artilleriebeschuss in Südsyrien. Brent lag laut KURSE bei 87,54 US-Dollar (Tag +1,58 %, Monat -6,01 %); Handelsblatt schreibt, die Ölpreise stabilisierten sich auf vergleichsweise niedrigem Niveau. Polymarket sieht die US-Iran-Waffenruhe bis 25.12. mit 74 % fortbestehen.",
+      "trend": "stabil",
+      "einschaetzung": "Das Treffen könnte die Richtung der US-Israel-Politik zeigen. Risiko: Die Gewalt gegen UN-Truppen und Siedlungspläne könnten die Lage und damit den Ölpreis wieder belasten.",
+      "markt": {
+        "betroffen": [
+          "Öl",
+          "Rüstung",
+          "Gold"
+        ],
+        "richtung": "unklar",
+        "erklaerung": "Spannungen im Nahen Osten können Ölpreise und Gold stützen, Entspannung sie dämpfen."
+      },
+      "werte": [
+        "BRENT",
+        "GOLD"
+      ],
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn?oc=5"
+        },
+        {
+          "name": "AP",
+          "titel": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Israel approves the advancement of new settlement plans in occupied West Bank",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmVKQWcxSE15aGFuLTFpTkpwRUtBMjdCeTBUY3A2YUdzRVdUNkpVNjVjaEtNRXcxdWtBUTRZcHlsekxlMHNmeVJBQUl0SlRXME1UVzZ0OGV1V1daOW0teGlYNEE2ZEEtaUNnX3ktOUVMS1BoOWl2bXFadmtEUWNsLTFzSkNreUZKRHRpMTc1UTdiYnlIWE1Kakg3VWhjSFdndG9sSC1hNzhWOFY1Uml5T3kxRW9SYWtVYmthWVpn?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Handel: EU und Indien schließen Abkommen, USA verhandeln mit Kanada",
+      "region": "Global",
+      "lage": "BBC meldet, EU und Indien hätten ein Handelsabkommen unterzeichnet, das Märkte öffnet, während Trump die Handelsordnung umgestalte; CNBC schreibt, Indien wolle sich stärker auf Exporte ausrichten. Beim EU-Gipfel ging es laut Tagesschau neben der Ukraine um das Abkommen mit Indien. Reuters berichtet, Kanadas Premier Carney erwarte in den kommenden Tagen Gespräche mit den USA über ein Handelsabkommen; DW fragt, was ein US-Abkommen für Indien bedeutet.",
+      "trend": "entspannt",
+      "einschaetzung": "Das Abkommen könnte europäischen Exporteuren neue Märkte öffnen, die Umsetzung und Details sind aus den Meldungen aber nicht ersichtlich. Risiko: Zölle der USA könnten weiter Unsicherheit schaffen.",
+      "markt": {
+        "betroffen": [
+          "Exportwirtschaft",
+          "Maschinenbau",
+          "Autoindustrie"
+        ],
+        "richtung": "positiv",
+        "erklaerung": "Niedrigere Handelshürden zwischen EU und Indien erweitern die Absatzmärkte exportorientierter Unternehmen."
+      },
+      "werte": [
+        "SIE",
+        "VOW3",
+        "MBG"
+      ],
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC",
+          "titel": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+          "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+          "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Carney says Canada, US will have talks on a trade deal in coming days",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeDZ3Z21sTW9QdlZiVXNaRGdSSFBlQjE0bmtMWXFJcWJMZm83Q1VZdmc0bTlaNDZVY1pzN05mSmwxbjBOYW5JS2lLM3lXNlk2bkVqckZlWXBOc2hSRDBEM1RzN1E2WmhuaWRwY2JUd1Jydm1MYlV0ZDJiNzI5bTlfdjFKWlpCU2o3VEpCbEJKamtpbVI3bE1iUk9ueEVGR2FiQVdBb1JkYUNwYlE?oc=5"
+        }
+      ]
+    }
+  ],
+  "werte": [
+    {
+      "id": "MU",
+      "notiz": "Der Kurs stieg laut KURSE um 7,87 % am Tag, nachdem Apple und Micron laut Reuters und CNBC einen 8,5-Mrd.-Dollar-Deal für US-Speicherchips verkündet haben; MarketWatch erwartet jetzt die Quartalszahlen.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5"
+        },
+        {
+          "name": "MarketWatch",
+          "titel": "Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnhZb1VYeXFQeUFRdjdnN3h5SEFSa3NuNU1hZGI3STZtY3hyc1ZvLVFmVm14SG53MmpyN2JEMDVuSzZLNFNkNVp0ZDA1WGJrLUpncVBfREh6dDd0V1ItSUNSQjVRSjFzcWM5QnBTUXhSOTJaM1lPUlBNUENWcE9lZnA4blAwWWNQS29YNU5DTXdxSWhkQy0tWXJtbVBsUDdZdlQyNHU2Smg3R2N0bXZ4cFJWNTB5MG41c1VNVDhHcFJ6Y2VCUmFV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "AAPL",
+      "notiz": "Apple schließt laut Reuters und CNBC einen 8,5-Mrd.-Dollar-Vertrag mit Micron über US-gefertigte Speicherchips; die Aktie lag am Tag bei -0,34 %.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "titel": "Apple announces $8.5 billion deal with Micron for memory",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XbjFZUDFaMC10VUx1YjY2YkFCUnk5WTM4OU1SSktrMGZRSl9rWGdUWmFOdXU0bXdfRkFuRENsTm1sc3poTWdXMzl0VlFNMVZmVkx3SE92OE1VeHh6d0VuTkd1OTZBYzFMQjNyYlVB0gFzQVVfeXFMUGJQYWdSM3V2VzZDQXRDMlhkMUo4dWNJQ2FfTkpZMkwxMUlzZHgyTkpzRVB1eUZyTmU4VUlDai1zZGlTMDNsVjBpb1pjbXNmT1phYVR5RF9FQzhYX1pQNndGYmRVMHpOcElYWDFmOHNwN0xjZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "NVDA",
+      "notiz": "Der Kurs stieg am Tag um 3,41 %, liegt aber im Monat bei -24,30 %. AP meldet eine Senatsanhörung von Lutnick zu Nvidia, Reuters gestohlene Chips im Wert von über 200 Mio. Dollar in Kalifornien.",
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "California police nab more than $200 million in stolen Nvidia chips",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "TSM",
+      "notiz": "TSMC (+5,04 % am Tag) bestätigt laut Reuters ein 22,6-Mrd.-Dollar-Werk in Texas; CNBC berichtet über den Ausbauplan des Gouverneurs Abbott.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "TSMC confirms new $22.6 billion factory in Texas",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "titel": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXRySmtmYXpUcUozZjJLSkh2RVBDQ0hJX1Eza0xRUTlYSzRac3FvV0UwclUybF9ZYWowZmRiWGc4ZU1VNnZOZGhDa0otLWsyeXV2UjhEWWlIcXJjbkdvcWdCVTVkZU9OZWJxNndWeEdGWkNmUzJnU004dHNBWVJXaWxEdmJQUXQyTVNQZHJtZkxRWWtWVDBDU2tqNFJNZ1FzV1NJ0gGoAUFVX3lxTFBtWHY1eDl2andkZ0YzclQ1bHZzMGM3VV9lQnZDVi04S0tuNjJGVTc1Skk0MGlLLTNRZ2YwUFFvcFJXUVpZTVVoY0Y0MnBMSC1TLXdYTEZyOXhEWUZERkFhMHZnS2FPTU81cUtVYnAzQnd6VXE4SEZUdnRza0JlUmdHZTVFTXhjN2hSdjJwR3NlMmtqOWN0YnAybjBKelk2Q0Q5NFV1bC1zRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "AVGO",
+      "notiz": "Broadcom stieg in der Woche um 14,01 %; Reuters berichtet, SpaceX entwickle gemeinsam mit Broadcom einen eigenen KI-Chip, MarketWatch nennt Broadcom die Top-Wahl eines Analysten.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5"
+        },
+        {
+          "name": "MarketWatch",
+          "titel": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX3Flb2J2RzRkVTJwbjlrSWhEbEhsc28tbHN4WVViT0hIajU0cEp1ejdfN1pHbms2S1NMM2JUVXNuQTEyNGtMMmRMS3BlVUdoejZNRHVGMkkxWEszZV94N2lSeS13WUUwbFBYcVVRaEJyaWVkbUpsRE15SXp4aExCVXN2VlM5UTM3Q2FqUVFkM2xyYnlEZ2VFYzNuSEtGdnRTTURiQjlHYTJMTWFsRmFrV1FQVjVVN0I2bVoxZ2E4M3dhRG91RE5uU1Y0UnlhWmFEQXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "AMD",
+      "notiz": "AMD stieg am Tag um 9,30 % und seit Jahresbeginn um 112,20 % (KURSE); in den Rohdaten gibt es dazu nur eine Einschätzung von CNBC-Kommentator Cramer, keine harte Unternehmensmeldung.",
+      "quellen": [
+        {
+          "name": "CNBC",
+          "titel": "Jim Cramer talks the bull case for AMD",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXpqbEtSbFhPQU92TDZVeUhLRkhhQ25EODAzUnlKQ24xRHp3YVkwRnRCVGM2Mzhxck83NlpHbHVFVXBDS3RzVnBjRkEwMERJRWU3V3k0R3BxSDhvdW5vNmhxWG1DTG9Uc21veTJ0S3ZVejBJQjBCbkRwR1BnYzhBazNaRnUzWkkwc2h6b1NLQTdfV1ZxR1pFblRJSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "TSLA",
+      "notiz": "Tesla erhielt laut BBC und DW EU-weite Freigabe für sein Fahrassistenzsystem; der Kurs lag am Tag bei -0,72 %.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Tesla's self-driving system approved for whole of EU",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LeTBpaWlVRkxCSFduTTFVVWEtVG1MUjFweEpMRHpMZGRaUW5aY3dBU2htbWFXeV9NZjlFQ2pOTkk2bUM2X2lHTTBLUmVZVlZrQXFzVXdsVDJfQXc?oc=5"
+        },
+        {
+          "name": "DW",
+          "titel": "EU countries approve assisted driving software for Tesla cars",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3lDVmdnaTZKMUlqUWpYU2JQTVh0VzlGTVBsa0lQZmVJQzVZSXBFcWlTYWxGYXpheWpDUVg0RktYUUItWUVMYVpPNDlKRWQ2MXZvcUtsRHZ6RjVXR1RoTllua0c4OGVINUV2bDBvT3hvSTY4aE51X1JxZi04dHZSSU9MSDc2Qklyemkyak1nOENlaknSAZMBQVVfeXFMUEFqaW1zc0E5Vk5zejloLTNtbFpZUGctUzh3d2ZXUFM3ZHQ4SU1taTNETUlGSTVPOEljajI2YzFtQTdOSnd0STFXTW52bjg3aGZtT1pKbUJENVd3eHN3c3VKbDNiUFRQVzhrczE3d3M5MlJ3MGEwU2tUejRxSnRFSnRqSk8zRGFUcW84VGJTU3hOWGdN?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ASML",
+      "notiz": "ASML stieg am Tag um 5,19 %, in der Woche um 7,47 %; CNBC berichtet über einen Streit um Exportkontrollen, der zum G20 gelangt.",
+      "quellen": [
+        {
+          "name": "CNBC",
+          "titel": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uR3Vvb1BjYkZxdDhzaTMxamMyNlFhT0pmUElKSnc0T2xTVFJ0d2czOVNiT0RVb19oLW16M0tBbVQyRkJ2VEM5a211NzFRc2J3TEJkMFRyWUc4a2tMdXBkNWdLdzZodnRvcjlCeWxQTdIBdEFVX3lxTE1aSXFPTzFhRHFRTUowN3ZTVHVtbDgwY0VneWsyUkh1d0w1bXVfMGNzdEJkLWI0SjhTMWZVcE9fRnRmWWhaVUtVRWVyUC1WTW1yN0Y1YWNUYXpLdmh2c2dKVlgycW56SEpmVklyZlZXZDhxUy1a?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "VOW3",
+      "notiz": "Der VW-Aufsichtsrat macht laut Reuters und Handelsblatt den Weg für Audis ersten US-Standort frei; die Aktie lag am Tag bei -0,59 %.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Volkswagen clears way for Audi's first US plant, softens stance on German factories",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFVFb21GWjBscG96eC1hRVlVV0VpS1FMUktnN1g5czU0TlRGLWpUTmNyTnpLdTZHTEthdHFCMlBVb0YzMlN2OUFsdnlyZFFaX0J0NG9uakpRLWdtY09kaVlnUzZ2WlFfNF81dnlGR0tsOG5kS21pNXhSWHh5N1U0a0txUDRuY3A0dG9Ka2hzWERhTnlHNG42U0lKQQ?oc=5"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Volkswagen: Aufsichtsrat macht Weg für US-Werk von Audi frei",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa2RVa3ZmVlRCVWJnMGwyNnZRSjFsU2RDc05WWHdkMFlBYk1ZTEhKRTdvMS1Fdms1cS1zU0ZEUEU1UkYxWmdsel9XSVdXUmhfVTREbTlkZ0J5SXFPbTdLR2JIZ3pKOEpKdzJzM2N5dzBxbFpySDhFRTBYbEJ2b1F6bDVaMnpYNjd4R1VmYnI5dElKMFc5OFJoR3cyZTdpaXdTVXRjY3JCZEJWSHFUMWlBa2p6X216OHJGVVZ5em9HZXRLQ1M5?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "RHM",
+      "notiz": "Rheinmetall liegt seit Jahresbeginn bei -49,56 %; Handelsblatt berichtet über den Kurssturz der Aktie, am Tag lag der Kurs bei -0,44 %.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "titel": "Rheinmetall: Was der Kurssturz der Aktie für Anleger bedeutet",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNX01WS2NEaVR5OHFvWmloc3VUV1U0Zjk0RS14Z3c4VmNOWFJSWWVZSFcwc3gwWXdNdWp3OGIyWWhCY0x1QWZjWXpiUUhsQlZ1anVwVi1BVEJNMnVtSmxXTVd0azZPYktUVlA2ZzRwRE9vN2FjeXJLYjJ4STNoeEpFbzdlcndyTzRyTUxqaVhNMUZlR25aU1l3WHRnMU5hTy1MdmlHa2JxNWEyRUFrUl9hbmVQMks?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "IFX",
+      "notiz": "Infineon stieg am Tag um 5,50 %; Tagesschau führt den DAX-Start auf gute Halbleiterwerte in den USA zurück.",
+      "quellen": [
+        {
+          "name": "Tagesschau",
+          "titel": "Marktbericht: DAX startet über 25.000 Punkten",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html"
+        }
+      ]
+    }
+  ],
+  "europa_chancen": [
+    {
+      "titel": "EU–Indien-Abkommen öffnet Märkte für Exporteure",
+      "warum": "BBC meldet das Abkommen als Marktöffnung; davon könnten exportorientierte deutsche Branchen wie Maschinenbau oder Autos profitieren.",
+      "werte": [
+        "SIE",
+        "VOW3",
+        "MBG"
+      ],
+      "risiko": "Details, Zollsätze und Ratifizierung sind aus den Meldungen nicht ersichtlich; US-Zölle belasten weiter.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+          "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html"
+        },
+        {
+          "name": "CNBC",
+          "titel": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+          "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+        }
+      ]
+    },
+    {
+      "titel": "Europäische Chipwerte profitieren vom KI-Rebound",
+      "warum": "Tagesschau führt den DAX-Anstieg auf gute US-Halbleiterwerte zurück; ASML (+5,19 %) und Infineon (+5,50 %) legten zu.",
+      "werte": [
+        "ASML",
+        "IFX"
+      ],
+      "risiko": "CNBC berichtet über einen Streit um Exportkontrollen bei ASML, und die Branche bleibt schwankungsanfällig.",
+      "quellen": [
+        {
+          "name": "Tagesschau",
+          "titel": "Marktbericht: DAX startet über 25.000 Punkten",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Nikkei, Topix, CSI 300: Nikkei schließt getrieben von US-Chipwerten im Plus",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-nikkei-schliesst-getrieben-von-us-chipwerten-im-plus/100278480.html"
+        },
+        {
+          "name": "CNBC",
+          "titel": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uR3Vvb1BjYkZxdDhzaTMxamMyNlFhT0pmUElKSnc0T2xTVFJ0d2czOVNiT0RVb19oLW16M0tBbVQyRkJ2VEM5a211NzFRc2J3TEJkMFRyWUc4a2tMdXBkNWdLdzZodnRvcjlCeWxQTdIBdEFVX3lxTE1aSXFPTzFhRHFRTUowN3ZTVHVtbDgwY0VneWsyUkh1d0w1bXVfMGNzdEJkLWI0SjhTMWZVcE9fRnRmWWhaVUtVRWVyUC1WTW1yN0Y1YWNUYXpLdmh2c2dKVlgycW56SEpmVklyZlZXZDhxUy1a?oc=5"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2026-12-18",
+      "was": "Zinsentscheid der Bank of Japan (laut Polymarket-Enddatum)",
+      "warum_wichtig": "Wirkt auf Yen und japanische Anleihen; Reuters meldet, Japan erwäge neue Schulden von 40 Billionen Yen im nächsten Jahr."
+    },
+    {
+      "datum": "2026-12-22",
+      "was": "Treffen von Israels Premier Eisenkot mit Trump (laut Reuters)",
+      "warum_wichtig": "Zeigt die Linie der US-Israel-Politik und könnte Ölpreis und Nahost-Risiko beeinflussen."
+    },
+    {
+      "datum": "2027-01-27",
+      "was": "Zinsentscheid der US-Notenbank (FOMC)",
+      "warum_wichtig": "Polymarket sieht eine 25-bp-Erhöhung bei 78,5 %."
+    },
+    {
+      "datum": "2027-03-17",
+      "was": "Zinsentscheid der US-Notenbank (FOMC) mit Projektionen",
+      "warum_wichtig": "Neue Zins- und Konjunkturprognosen der Fed."
+    }
+  ]
+}

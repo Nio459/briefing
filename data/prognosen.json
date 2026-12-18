@@ -71,14 +71,16 @@
         "ja_pct": 85.5,
         "link": "https://polymarket.com/event/bank-of-england-decision-in-december-2026"
       },
-      "status": "offen",
+      "status": "unklar",
       "verlauf": [
         {
           "datum": "2026-12-12",
           "wahrscheinlichkeit": 0.85,
           "grund": "Reuters meldet, dass die Mehrheit der Befragten nun eine Erhöhung auf 4,25 % erwartet; Standard Chartered stimmt zu; Polymarket 83,5 %."
         }
-      ]
+      ],
+      "aufgeloest_am": "2026-12-18",
+      "aufloesung": "Die Rohdaten (Stand 17.12., 10:55 UTC) liegen vor der BoE-Entscheidung; ein Ergebnis ist nicht belegt (Datenabruf aktuell blockiert)."
     },
     {
       "id": "p-20261210-5",
@@ -331,6 +333,18 @@
       "kriterium": "Schlusskurs ASML (ASML) am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 1.200 EUR = eingetreten.",
       "begruendung": "ASML steht bei 1.243,8 EUR (Tag +3,88 %, Woche +1,70 %, Monat -4,81 %); die Schwelle liegt rund 3,5 % darunter. CNBC berichtet über einen Streit um Exportkontrollen, Zinssorgen belasten Technologiewerte; der Abstand spricht leicht für ein Ergebnis über der Schwelle.",
       "markt": null,
+      "status": "offen",
+      "verlauf": []
+    },
+    {
+      "id": "p-20261218-1",
+      "erstellt": "2026-12-18",
+      "faellig": "2027-01-29",
+      "frage": "Steigt der ifo-Geschäftsklimaindex im Januar 2027 gegenüber Dezember 2026?",
+      "wahrscheinlichkeit": 0.5,
+      "bereich": "Konjunktur",
+      "kriterium": "Offizielle ifo-Veröffentlichung für Januar 2027 (bis 29.01.2027): Index höher als im Dezember 2026",
+      "begruendung": "Reuters und Tagesschau melden den achten Anstieg in Folge, der Euroraum-Einkaufsmanagerindex fiel laut Reuters aber auf ein Sechsmonatstief; Momentum und Bremsfaktoren halten sich die Waage.",
       "status": "offen",
       "verlauf": []
     }
