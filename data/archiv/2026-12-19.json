@@ -1,0 +1,483 @@
+{
+ "datum": "2026-12-19",
+ "kurzfassung": [
+  "EZB und Bank of Japan haben die Zinsen angehoben, die Bank of England pausierte (AP, BBC, CNBC).",
+  "In den USA stieg der S&P 500 laut AP um 3,2 %, getragen von KI-Aktien; Nvidia legte um 11,75 % zu.",
+  "Handelsminister Lutnick steht wegen der Nvidia-Chipexporte nach China unter Druck (BBC, Reuters).",
+  "Der Kongress überstimmte Trumps Veto beim Epstein-Gesetz; die Ukraine griff erneut die Krim-Brücke an.",
+  "Die Märkte erwarten laut Polymarket mit 81,5 % eine Fed-Zinserhöhung im Januar."
+ ],
+ "themen": [
+  {
+   "titel": "Notenbanken erhöhen weltweit die Zinsen: EZB und Bank of Japan ziehen nach",
+   "region": "Global",
+   "lage": "Laut AP und DW hat die EZB die Leitzinsen um einen Viertelpunkt angehoben, es ist die dritte Erhöhung 2026; sie nennt den „Energieschock“ seit März im Zuge des Iran-Konflikts. Laut Handelsblatt liegt der Satz nun bei 2,75 %, und die Inflation soll laut CNBC 2026 und 2027 bei durchschnittlich 3,1 % liegen. Die Bank of Japan hob laut AP, BBC und Reuters den Leitzins auf rund 1,5 % an, den höchsten Stand seit 1995. Die Bank of England ließ den Zins laut CNBC überraschend unverändert.",
+   "trend": "verschaerft",
+   "einschaetzung": "Die Zinswende gleich mehrerer Notenbanken könnte Anleihen und zinsempfindliche Branchen belasten. Die Spanne zwischen BoE-Pause und EZB-Erhöhung könnte zudem die Währungen bewegen (Reuters spricht von möglicher Divergenz zur Fed).",
+   "markt": {
+    "betroffen": [
+     "Staatsanleihen",
+     "Banken",
+     "Währungen (EUR, JPY)",
+     "wachstumsstarke Aktien"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Höhere Leitzinsen verteuern Kredite und drücken Anleihekurse; Banken könnten von höheren Zinsmargen profitieren, Wachstumswerte reagieren oft empfindlich."
+   },
+   "werte": [
+    "DE10Y",
+    "EURUSD",
+    "ALV"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5"
+    },
+    {
+     "name": "DW",
+     "titel": "ECB raises interest rates again amid Iran war energy inflation",
+     "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "CNBC",
+     "titel": "European Central Bank follows Fed with rate hike after surprise UK hold",
+     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Leitzins: EZB-Prognose sieht 2027 noch eine weitere Zinserhöhung vor",
+     "link": "https://www.handelsblatt.com/finanzen/geldpolitik/leitzins-ezb-prognose-sieht-2027-noch-eine-weitere-zinserhoehung-vor/100278911.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+     "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "BOJ raises interest rates to 31-year high",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFQwaFZrcVN3Yk0wTXpJRzZzMlNvdDFqRXUtMnhzMWx3Nzc5R0NsWnZDQVNGUk1feGc5Tl93NWs4SGV0bU5MUEJGbXNqc2lQUFhXOFYzdTUxXzlPVENWRTVOTkgzeTgwNWprMWducU1uVWk2NktIVVpTN2dKQUIxRGU4bWpFUktSM04wYWJoa08?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Fed bleibt auf Inflationskurs, Märkte erwarten Zinserhöhung im Januar",
+   "region": "USA",
+   "lage": "Reuters berichtet, Fed-Vertreter seien sich im Kampf gegen die Inflation einig, legten sich aber bei der Zinsrichtung nicht fest; Gold steuert laut Reuters wegen „hawkisher“ Fed-Signale und eines starken Dollars auf den zweiten wöchentlichen Rückgang zu. Laut KURSE liegt die 10-jährige US-Rendite bei 4,98 %, die 2-jährige bei 4,80 %. Bei Polymarket liegt eine 25-bp-Erhöhung im Januar bei 81,5 % (Termin 27.01.).",
+   "trend": "verschaerft",
+   "einschaetzung": "Der Markt preist weitere Straffung ein; das könnte Gold und Kryptowerte weiter unter Druck setzen und Aktienbewertungen belasten. Risiko: Überraschend schwache Daten könnten die Erwartung schnell drehen.",
+   "markt": {
+    "betroffen": [
+     "US-Staatsanleihen",
+     "Gold",
+     "Bitcoin",
+     "Tech-Aktien"
+    ],
+    "richtung": "negativ",
+    "erklaerung": "Höhere Zinsen erhöhen die Renditealternative zu zinslosen Anlagen wie Gold und diskontieren künftige Gewinne stärker ab."
+   },
+   "werte": [
+    "US10Y",
+    "US2Y",
+    "GOLD",
+    "BTC"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Fed officials united on inflation fight, but keeping rate view cards close",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Gold heads for second weekly fall on hawkish Fed signals, dollar strength",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "titel": "European Central Bank follows Fed with rate hike after surprise UK hold",
+     "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Rally an der Wall Street, aber Sorgen um den Speicherzyklus",
+   "region": "USA",
+   "lage": "Laut AP stieg der S&P 500 um 3,2 % und der Dow um mehr als 1.000 Punkte, getragen von KI-Aktien. Laut KURSE legte Nvidia am Tag um 11,75 % zu, AMD um 11,6 %, Broadcom um 7,9 % und TSMC um 7,1 %. MarketWatch schreibt, Microns Zahlen hätten die Sorge nicht ausgeräumt, der Speicher-Boom könnte seinen Höhepunkt erreichen; Reuters meldet für Micron Druck durch Exportkontrollen und Chinas Schwäche. Reuters schreibt zugleich, KI-Sorgen blieben bestehen.",
+   "trend": "stabil",
+   "einschaetzung": "Nach so starken Tagesgewinnen könnten Schwankungen hoch bleiben. Risiko: Enttäuschen Ausblicke wie bei Micron, könnte sich die Stimmung rasch drehen.",
+   "markt": {
+    "betroffen": [
+     "Halbleiter",
+     "Speicherchips",
+     "KI-Infrastruktur"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Hohe Investitionen in KI stützen Chipnachfrage; Zweifel an der Dauer des Zyklus und Exportbeschränkungen belasten einzelne Werte."
+   },
+   "werte": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "TSM",
+    "MU"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+     "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Micron flags pressure on chip demand from export controls, China weakness",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Lutnick unter Druck wegen Nvidia-Chips und China-Exportkontrollen",
+   "region": "USA",
+   "lage": "Laut BBC wurde US-Handelsminister Lutnick bei einer Senatsanhörung zu Chip-Schmuggel nach China scharf kritisiert und wies die Verantwortung zurück; Rücktrittsforderungen kamen auch aus den Reihen der Republikaner. Reuters meldet, Lutnick kündige eine Pflicht zur Chip-Ortung an, und ein Senatsausschuss drohe, den Nvidia-Vorstand zur Aussage zu zwingen. Die Nvidia-Aktie legte laut Reuters zu.",
+   "trend": "verschaerft",
+   "einschaetzung": "Strengere Kontrollen oder Aussagepflichten könnten das China-Geschäft von Chipherstellern erschweren. Der Aktienkurs reagierte bislang gegenläufig positiv.",
+   "markt": {
+    "betroffen": [
+     "Halbleiter",
+     "Nvidia",
+     "US-China-Handel"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Verschärfte Exportregeln könnten Umsätze in China begrenzen; Kurse reagieren aber auch auf die allgemeine KI-Rally."
+   },
+   "werte": [
+    "NVDA"
+   ],
+   "quellen": [
+    {
+     "name": "BBC",
+     "titel": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Lutnick says chip-tracking requirement in the works",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDRWbzlVUUcwaU5vcUNYZUFqQUwyampnZ2VCckxpLUNxOFlMem5odVVyVjJSQ3dlWXJBSnUtbEtBTmxLeDZLcFgtZDBRLXlSNVVXakNVdEx1aF9xWGdPemxoWEZrbTZqbjR0U1I5UXRRdXpoeVNiUi1JTEhFM2tJVEhyeXFNWXE3Wi1Db0t2MA?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Nvidia shares jump as Lutnick defends China chip controls",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdzhBUWdzcDNhTEU2aFE5Q2hYMDNHa2VMazZaRWJkSU5BLWpuUkFRRTVSbU5yRXJFbHE2QUp4SjJJRlBDUkJKSzBjVUNwZjZUOXkxZzlZalNOd1VFT3Z0SUREckZnUlk0eU1VS19hbFI3aHRWTjNyVW8zbk9NM3M3dXlwcVI5LTBRMEF6U3JVelVQMnlvQ2xKSWlmOWZfQno4bm5MdWlwamJwVUh5VkFtMUlkM0RjUUo0WGVwZG5fOFpsWlhsU1hBTVNfUlNVTlRZZkdpRnVlZG94UE5wSmhzajJYSFdBNWM?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Kongress überstimmt Trumps Epstein-Veto",
+   "region": "USA",
+   "lage": "Laut BBC und Tagesschau hat der Kongress Trumps Veto gegen das Epstein-Gesetz überstimmt. Trump hatte das Veto laut BBC mit dem Schutz der Privatsphäre von Opfern begründet und sagt, er habe „nichts zu verbergen“. AP wertet das Votum als Hinweis auf schwindenden Einfluss als „lame duck“.",
+   "trend": "verschaerft",
+   "einschaetzung": "Die Abstimmung könnte Trumps Durchsetzungsfähigkeit im Kongress vor Haushalts- und Handelsfragen schwächen; direkte Marktwirkung ist bislang nicht belegt.",
+   "markt": {
+    "betroffen": [
+     "US-Aktienmarkt allgemein"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Politische Unsicherheit könnte die Planbarkeit von Gesetzen und Handelspolitik verringern."
+   },
+   "werte": [],
+   "quellen": [
+    {
+     "name": "BBC",
+     "titel": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
+     "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
+    },
+    {
+     "name": "AP",
+     "titel": "A strong rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUV6YUM3ZVI0elBGQmJjU0pDaHo4VEU1a0RLaTBiUURMUkVZXzliMU9RRDhHQnFwREhCQ1BaMmphTV94VnNuMUNndEc1LVdpbm5UV01URW16MktmN3hKemFXcHVhTVJiMmZJTW9FbjlfZFkzR09MckFCUEhrSkJpRF93Z1JGS1p3amtRck5md24wbGRYZ0pMcXdFSlpmRE1E?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Ukraine greift erneut Krim-Brücke an",
+   "region": "Osteuropa",
+   "lage": "Laut Reuters, BBC und Tagesschau hat die Ukraine nach Angaben des von Moskau eingesetzten Krim-Chefs die Brücke zur Krim erneut angegriffen; der Verkehr wurde eingestellt, das Ausmaß der Schäden ist unklar. Reuters zitiert Selenskyj, die europäische Reaktion in dieser Woche sei „wie am ersten Kriegstag“ gewesen.",
+   "trend": "verschaerft",
+   "einschaetzung": "Die Eskalation spricht gegen eine baldige Feuerpause und könnte Rüstungswerte stützen sowie Risikoaufschläge erhöhen. Unklar bleibt, wie stark die Brücke beschädigt ist.",
+   "markt": {
+    "betroffen": [
+     "Rüstung",
+     "Energie",
+     "Weizen"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Anhaltende Kämpfe stützen Rüstungsnachfrage, belasten aber Konjunkturerwartungen in Europa."
+   },
+   "werte": [
+    "RHM"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Krim-Brücke: Ukraine greift offenbar erneut an",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html"
+    }
+   ]
+  },
+  {
+   "titel": "USA beschließen Verbot chinesischer Autos; Handelsdeals reformieren Lieferketten",
+   "region": "Global",
+   "lage": "Laut AP, Reuters und BBC hat der Kongress ein Verbot chinesischer Fahrzeuge für mindestens 15 Jahre (bis 2042) beschlossen und an Trump geschickt; die BBC nennt die Maßnahme weitgehend symbolisch, da hohe Zölle chinesische Autos bereits faktisch ausschließen. Die BBC meldet außerdem ein Handelsabkommen zwischen Indien und der EU.",
+   "trend": "stabil",
+   "einschaetzung": "Das Verbot könnte US-Autobauer schützen; laut Handelsblatt und FAZ ist auch Mercedes vom Streit um Verkaufsverbote in den USA berührt. Das EU-Indien-Abkommen könnte europäischen Exporteuren neue Märkte öffnen.",
+   "markt": {
+    "betroffen": [
+     "Autoindustrie",
+     "Handel"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Schutzmaßnahmen begünstigen US-Hersteller, neue Abkommen könnten europäische Exportbranchen stützen."
+   },
+   "werte": [
+    "MBG",
+    "VOW3"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Congress votes to ban Chinese vehicles for at least 15 years. It’s a boon for US automakers",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR1FYUnI1aFYycENsQ2VaSmZObFhScklsTEYtRS05a3ZIZGktbjZQVHZ6cWVnZWhvRjJVSW5ZeXVNZWxlYTB3RXRCUTV6dUxvem92MmQ1XzFJbFduQXIxbl9rSHgzZk56OEdNWEtHRnIxZkFQWE5nQzV1ZGFrUnBvTlExVVVITmxFNURNZXdjVVVDdlk?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "US House votes to approve Chinese car ban, sends to Trump",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+     "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "titel": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "werte": [
+  {
+   "id": "NVDA",
+   "notiz": "Die Aktie stieg laut KURSE um 11,75 % am Tag, während Lutnick laut Reuters die China-Chipkontrollen verteidigte und ein Senatsausschuss laut Reuters mit einer Vorladung des Vorstands droht.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Nvidia shares jump as Lutnick defends China chip controls",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "AMD",
+   "notiz": "AMD legte laut KURSE 11,6 % am Tag und 24,5 % in einer Woche zu; MarketWatch zählt AMD zu Wells Fargos Favoriten unter den Chipwerten für 2027.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjFyRWl5OG5LOEt3RVBrM3JQOVc4eE5UeXRXVmp1LUV0NmVid0R5clZZT3pOaWlUZVBLNTVQRTNzYXF2RlQtTnBHSnhZRXFQUUVmMnkwcGZoTkJUbTNjM05JUEl6RDhJTHlvOGR3ZDJWcE8xLUhmRFZ0ZDVxWVBKUEc5S1dubnhoZjBmSXhKR081MXlHWU1pdkZENWowd1lQNVZMZ0tCUncwaFNSNVIxWFpnNmJBMWI1OHgza05Ob0lycUZUaG03MjdsRnA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "AVGO",
+   "notiz": "Broadcom stieg laut KURSE 7,9 % am Tag; Reuters berichtet, SpaceX entwickle einen eigenen KI-Chip mit Broadcom.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX3Flb2J2RzRkVTJwbjlrSWhEbEhsc28tbHN4WVViT0hIajU0cEp1ejdfN1pHbms2S1NMM2JUVXNuQTEyNGtMMmRMS3BlVUdoejZNRHVGMkkxWEszZV94N2lSeS13WUUwbFBYcVVRaEJyaWVkbUpsRE15SXp4aExCVXN2VlM5UTM3Q2FqUVFkM2xyYnlEZ2VFYzNuSEtGdnRTTURiQjlHYTJMTWFsRmFrV1FQVjVVN0I2bVoxZ2E4M3dhRG91RE5uU1Y0UnlhWmFEQXc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "MU",
+   "notiz": "Micron stieg laut KURSE 7,2 % am Tag, doch MarketWatch und Reuters beschreiben Sorgen, der Speicherzyklus könnte seinen Höhepunkt erreichen, sowie Druck durch Exportkontrollen.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+     "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Micron flags pressure on chip demand from export controls, China weakness",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "TSM",
+   "notiz": "TSMC legte laut KURSE 7,1 % zu; Reuters und MarketWatch melden eine neue 22,6-Mrd.-Dollar-Fabrik in Texas.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "TSMC confirms new $22.6 billion factory in Texas",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "TSMC Shares Climb After $22.6 Bln Investment Plan in Texas",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGhSU0I4UWFzSzhpSUFwNXlTY25FM2ZnTlJSSDVreEUwNjlMNjFDMF93NEg1ZzNNT2F2bEQtU05GdGZmR0wwNGs3M1BaSVFxLXZPdEh5Z0U2dW51bnYtREdqdUVWeXh6RElHTFZPQ2ZreEkybm1xU1VFMnp0M3FRYVdEWHpadXd6Z094NnJadzBrSkVSSG9yc2tLOTRfVlBQT0xhdXRuRy1faENZQThFdkRB?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "TSLA",
+   "notiz": "Tesla bekam laut BBC und Reuters die Zulassung für sein Assistenzsystem in der ganzen EU; die Aktie stieg laut KURSE 3,4 % am Tag.",
+   "quellen": [
+    {
+     "name": "BBC",
+     "titel": "Tesla's self-driving system approved for whole of EU",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LeTBpaWlVRkxCSFduTTFVVWEtVG1MUjFweEpMRHpMZGRaUW5aY3dBU2htbWFXeV9NZjlFQ2pOTkk2bUM2X2lHTTBLUmVZVlZrQXFzVXdsVDJfQXc?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "MBG",
+   "notiz": "Laut Handelsblatt ist ein Verkaufsverbot für Mercedes in den USA vorerst abgewendet; die FAZ berichtet, Senator Rand Paul blockiere das Gesetz gegen chinesische Autos.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Autobauer: Verkaufsverbot für Mercedes in den USA vorerst abgewendet",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN0xBWllEWktaZHBjOUFfLV8tZzdraHM5MkZTbE1xald0eTZRQ0hxYUxJNVNIZTcxUmQwLVdHNnRUSmdTemtBUXRLY2RKSXVoMlZ4LXRqamxXYTdMZktPZTE2a19oRC13bXZ6dkhDTGhPTkdUWDVqSW4yb1MyWm1fU1I0cHp5OUQ2Nm42Sm1pX3hiMFY4Y1lnUWttWTg0a3FnSlQwTk1PUEhWMi1JVWNiZXoxZ1pSQWloV2hzZHJvWi10NnVBaXV5TDhCYUN5U1U?oc=5"
+    },
+    {
+     "name": "FAZ",
+     "titel": "Rand Paul blockiert US-Gesetz gegen chinesische Autos zum Schutz von Mercedes-Benz",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU0pPcERMMUJHWkRQRjNlQTBhNExzYnl0VkF6RlB4RGduaGNkbVhmWEtXckI3YzlSVkdVdGJKLUFlczNNTjFDdzRyNkdISXRZUVFaSnM4cFVGYVNKY05OUDlKQ3VMbkVFS21MWVdKWWdyM3RUeFl0T2hVN2E4LVRXaG9ZRTN2OWRSbGY5OGhpVTk1cFE0MWpxSGN1eEhudHJwWGFMd3hUWmJpaUhIM2NFN0JUbFhQOEhpN0p5M2xPdjFqNDFLX3g4cW16V0NsaGhXakE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "RHM",
+   "notiz": "Rheinmetall liegt laut KURSE seit Jahresbeginn bei -50 % (Woche -4 %); Handelsblatt erläutert, was Anleger nach dem Kurseinbruch wissen sollten.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Rheinmetall: Was Anleger nach dem Kurseinbruch der Aktie wissen sollten",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZUJUbkpkUjl5M210dnhmSEdHRVVWX1hvRGVHdm9hd2xDUW9FVklpdzhzMDh0LVNnaUQwTnRPYktPLU12Q1ptdTd4MFNoaXhka1ZFVGdCbHZtTjRUMFZtNlZ2Rm5FTnR6dUdvTl9ETXp0SVN3TjB2X2NRLWpUUlVGLXBNWGd5VkZEWUdjVUpUR2hDSHFzTDV1MEhKNWpLbFMtczlRYW9mVGNPVzhNRmhBcGxLbGVEbHY1SXFkb1BkQm8?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
+    }
+   ]
+  }
+ ],
+ "europa_chancen": [
+  {
+   "titel": "EU-Indien-Handelsabkommen und besseres Ifo-Klima",
+   "warum": "Laut BBC öffnet das Abkommen Märkte; Reuters meldet zugleich den höchsten Ifo-Geschäftsklimawert seit drei Jahren. Das könnte Exporteuren wie Autobauern oder Industrie Chancen bieten.",
+   "werte": [
+    "SIE",
+    "VOW3",
+    "MBG"
+   ],
+   "risiko": "Details und Umsetzungsdauer sind unklar; US-Zölle und Konjunkturschwäche könnten Effekte überlagern.",
+   "quellen": [
+    {
+     "name": "BBC",
+     "titel": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "German Ifo business sentiment hits highest level in three years",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT2doZlc4NlRLSXJrdVdUa1NOcXo4Yl9la0FyR2pTMU93MDhlWlhNYlVUcVZZemxDS1dmY0x0X21JODAwOGotTGttMVVMTWw1M0Q4cklPMEN5LTZzR1hNRlpnNzlpcHc1OExpV2lxZjYzaGNqNm9nNXpuaVdYN3Y0TF94eExPUWF5NnhOYVRONDUyNXpEUlFRdTMyQ04zMzc3NjgwRUN5MlFERUFFUzNITg?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Verteidigung und Rüstungsaufträge in Deutschland",
+   "warum": "Laut Tagesschau schließt die Bundeswehr einen Milliarden-Rüstungsdeal mit Israel; Handelsblatt berichtet, Airbus laufe beim Kampfjet die Zeit davon. Das könnte Rüstungs- und Luftfahrtunternehmen Aufträge bringen.",
+   "werte": [
+    "RHM",
+    "AIR"
+   ],
+   "risiko": "Rheinmetall liegt laut KURSE seit Jahresbeginn rund 50 % im Minus; Aufträge gehen teils an Nicht-EU-Anbieter.",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "titel": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Verteidigung: Airbus läuft beim Kampfjet die Zeit davon",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcWF2M0dhX2xwVGNOUzFTQTlHUHVHTjAxaFIwZTQ4ZEpiU0p0cWhRQ3dFTERQTHdtWkNLMnlTVzZMYjhkUXplN1hNOFN0Mjl4OVctT0RwcjhKdmxyb1FydGNNYTk4RXJyZWVveGgxY3dJa0NUX1Y1ZVotSlJqd3NBVjlpU214MFpKR2pEeTcyVEg1WVJVQ2F6d0JPRThhc1oxRDRxS2lCZzB5ZkFMVTdEZFU2SEFuZFozaHg5ZExB?oc=5"
+    }
+   ]
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-01-27",
+   "was": "Zinsentscheid der US-Notenbank (FOMC)",
+   "warum_wichtig": "Polymarket sieht eine 25-bp-Erhöhung bei 81,5 %."
+  },
+  {
+   "datum": "2027-03-17",
+   "was": "Zinsentscheid der US-Notenbank (FOMC) mit Projektionen",
+   "warum_wichtig": "Neue Zins- und Konjunkturprognosen der Fed."
+  }
+ ]
+}
