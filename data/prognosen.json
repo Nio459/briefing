@@ -21,6 +21,11 @@
           "datum": "2026-12-16",
           "wahrscheinlichkeit": 0.66,
           "grund": "Polymarket sieht eine 25-bp-Erhöhung bei 78,5 %; die Kern-Erzeugerpreise stiegen laut CNBC um 0,4 %, das spricht für Erhöhung. Ich bleibe unter dem Markt, da Kursverluste und der Streit um die Fed (Cook-Fall) eine Pause begünstigen könnten."
+        },
+        {
+          "datum": "2026-12-20",
+          "wahrscheinlichkeit": 0.7,
+          "grund": "Polymarket sieht eine 25-bp-Erhöhung bei 82,5 %; EZB und Bank of Japan haben zuletzt erhöht (Handelsblatt). Ich bleibe deutlich unter dem Markt (Abstand 12 Punkte), da der Termin über fünf Wochen entfernt ist."
         }
       ]
     },
@@ -53,6 +58,11 @@
           "datum": "2026-12-16",
           "wahrscheinlichkeit": 0.55,
           "grund": "Der DAX schloss laut Kursdaten bei 25.141,77 (Tag -0,9 %), nur gut 0,5 % über der Schwelle; Handelsblatt berichtet über schwache ZEW-Daten und Zinssorgen."
+        },
+        {
+          "datum": "2026-12-20",
+          "wahrscheinlichkeit": 0.62,
+          "grund": "Der DAX schloss laut Kursdaten bei 25.464,88 (Tag +1,15 %), gut 1,8 % über der Schwelle."
         }
       ]
     },
@@ -133,6 +143,11 @@
           "datum": "2026-12-16",
           "wahrscheinlichkeit": 0.68,
           "grund": "Brent liegt bei 83,17 USD (Woche -7,5 %), Reuters nennt ein Vier-Monats-Tief beim Öl; der Abstand zur Schwelle von 80 USD ist auf unter 4 % geschrumpft."
+        },
+        {
+          "datum": "2026-12-20",
+          "wahrscheinlichkeit": 0.8,
+          "grund": "Brent liegt laut Kursdaten bei 90,02 USD (Woche +6,2 %), rund 11 % über der Schwelle; Störungen an Seewegen stützen den Preis (DW, AP)."
         }
       ]
     },
