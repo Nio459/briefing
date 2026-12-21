@@ -1,100 +1,77 @@
 {
-  "datum": "2026-12-20",
+  "datum": "2026-12-21",
   "kurzfassung": [
-    "EZB (2,75 %) und Bank of Japan (1,5 %) haben die Leitzinsen angehoben; die Börsen schlossen dennoch im Plus.",
-    "Die Ukraine griff erneut die Krim-Brücke an, eine Woche vor der von den USA vermittelten Feiertags-Feuerpause (Reuters, AP, BBC).",
-    "Deutschland berief ein Treffen zur Sicherheit der Seewege im Schwarzen Meer, in Hormus und im Bab el-Mandeb ein (DW, AP).",
-    "Bei Nvidia bleiben nach Huangs Rückkehr als CEO und den Schmuggel-Ermittlungen Fragen offen (AP, Reuters).",
-    "Am Freitag schloss der S&P 500 laut Kursdaten 1,46 % höher, der DAX 1,15 %; Micron fiel um 6,2 %. Polymarket sieht eine Fed-Erhöhung im Januar bei 82,5 %."
+    "Rumänien macht Russland für Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer verantwortlich; die Ukraine griff erneut die Krim-Brücke an (AP, BBC, Reuters, Tagesschau).",
+    "Jemenitische Huthi melden Angriffe auf Kraftwerke in Saudi-Arabien und drohen saudischen Häfen; Brent liegt laut Kursdaten bei 90,02 USD (+6,19 % in der Woche).",
+    "In Israel protestierten erneut Tausende gegen die Regierung Eisenkot, in Frankreich wurden laut Innenminister fast 700 Menschen bei Protesten gegen hohe Preise festgenommen.",
+    "Die Börsen schlossen am Freitag fester: S&P 500 +1,46 %, DAX +1,15 %, der VIX fiel um 14,67 % auf 17,39. Polymarket sieht eine Fed-Erhöhung im Januar bei 84,5 %.",
+    "Bei Nvidia bleibt der Streit um Chip-Schmuggel und Exportregeln ein Thema; Micron fiel am Tag um 6,22 %."
   ],
   "themen": [
     {
-      "titel": "Zinswende weltweit: EZB bei 2,75 %, Bank of Japan bei 1,5 %",
-      "region": "Global",
-      "lage": "Laut Handelsblatt hat die EZB den Leitzins auf 2,75 % angehoben und ihre Prognose sieht für 2027 eine weitere Erhöhung vor; ob und wann, sei offen. Die Bank of Japan hob den Leitzins laut Handelsblatt und BBC auf 1,5 % an, den höchsten Stand seit 1995, es ist die dritte Erhöhung in diesem Jahr. Laut Reuters verschieben Wall-Street-Häuser ihre Wetten auf eine BoE-Erhöhung auf Februar. Die Börsen legten laut Reuters trotzdem zu: Der S&P 500 schloss laut Kursdaten am Freitag 1,46 % höher.",
-      "trend": "verschaerft",
-      "einschaetzung": "Weitere Zinsschritte könnten Anleihen und kreditfinanzierte Branchen belasten, stützen aber Banken und Versicherer. Risiko: Überraschend hohe Inflationsdaten könnten die Zinserwartungen erneut verschieben.",
+      "titel": "Zinsen: Prognosemarkt sieht Fed-Erhöhung im Januar bei 84,5 %",
+      "region": "USA",
+      "lage": "Laut Kursdaten schloss der S&P 500 am Freitag 1,46 % höher, der VIX fiel um 14,67 % auf 17,39. Die Rendite der 10-jährigen US-Anleihe lag bei 4,985 % (Tag +1,4 Basispunkte), die der 2-jährigen bei 4,822 %. Polymarket sieht für die Fed-Sitzung im Januar eine Erhöhung um 25 Basispunkte bei 84,5 %. Laut AP stehen Inflation und die Stimmung der Verbraucher im Mittelpunkt der Woche.",
+      "trend": "stabil",
+      "einschaetzung": "Hohe Renditen könnten Wachstumswerte und kreditfinanzierte Branchen weiter unter Druck setzen, stützen aber Banken. Risiko: Überraschend hohe Inflationsdaten könnten die Zinserwartungen erneut verschieben und die Kurse belasten.",
       "markt": {
         "betroffen": [
-          "Staatsanleihen",
+          "US-Staatsanleihen",
+          "Technologiewerte",
           "Banken",
-          "Immobilien/Bauzinsen",
-          "Währungen (EUR, JPY)"
+          "US-Dollar"
         ],
         "richtung": "gemischt",
-        "erklaerung": "Höhere Leitzinsen verteuern Kredite und drücken auf Anleihekurse, erhöhen aber die Zinsmargen von Banken. Laut Polymarket liegt die Wahrscheinlichkeit einer 25-bp-Erhöhung der Fed im Januar bei 82,5 %."
+        "erklaerung": "Höhere Zinserwartungen verteuern Kredite und drücken auf Anleihekurse, erhöhen aber die Zinsmargen von Banken. Der Euro liegt laut Kursdaten bei 1,0665 USD (Woche -1,09 %)."
       },
       "werte": [
+        "SPX",
+        "VIX",
         "US10Y",
-        "DE10Y",
+        "US2Y",
         "EURUSD",
-        "ALV",
         "JPM"
       ],
       "quellen": [
         {
-          "name": "Handelsblatt",
-          "titel": "Leitzins: EZB-Prognose sieht 2027 noch eine weitere Zinserhöhung vor",
-          "link": "https://www.handelsblatt.com/finanzen/geldpolitik/leitzins-ezb-prognose-sieht-2027-noch-eine-weitere-zinserhoehung-vor/100278911.html"
+          "name": "AP",
+          "titel": "Inflation and how consumers feel about the economy remain the big focus this week",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMWREajBHZFdHS3ExWFdKZndmV0lZb0JHa0Z5cThXWmhaYzg3b2Y5aFpQczlYaHZDQ0dsYWhWRVh2VG5EUXJRLUZXNnZUeDdKanpRbWtuMmtoMHJneUxadElfemRkNVd3bVBSZ1RmeDdoUFBRV0xpU1pJY2hVcTRFUndlNkRJN3VKbndqQXRzOUhHQnl2RVJtQ0VWSDhxeGNWbldn?oc=5"
         },
         {
-          "name": "Reuters",
-          "titel": "European shares gain as investors digest ECB rate decision",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVU1nNU0zZ1JpMElvOEM3aGEtZFVXUWtRdWhJT3UzWlRzMnpyQUdpV1NyRERoT3lkaldsT0xhQUd3TEw3WVNDSHFua3NpSm5DOGluQVJBUUNkaGtPNjN0Rm1tcTEySklYTm5lMWo4R3lJSmFvX0N5d18wOURKRDNHWVNoQzVjQXNzcDhIRGprWnc5dTNXd09tbjJET1BKM3RZbVpCMDQtVmRrWHR3d25uYkV1djQtdmNscVZ5RE85aw?oc=5"
-        },
-        {
-          "name": "BBC",
-          "titel": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Wall Street brokerages shift BoE rate hike bets to February",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQektmZk1sX2ljZzAtT1ZSajRZMWE3NGMtVW5IUXVMdDM5UFpISGt6dmhnRVNUY1ZsRk5UaDdDMktvQVpkRmhXdUNmcnhWVnN3STlsLTdFb1BsZlA1cm9yb1pXZWExNUZnWlQ5NGpSTFhrVUpIN3dHT3FrRUs0ZzJhUVMwamdoU3dQbTh2Tml4TWdITDQ1RjdHUTNxci1STGNtVC0xcnVCelZfcVY0U3hmNkpldjFlSTVoQUF0eDl3?oc=5"
-        },
-        {
-          "name": "Tagesschau",
-          "titel": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html"
+          "name": "Polymarket",
+          "titel": "Fed Decision in January?",
+          "link": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
         }
       ]
     },
     {
-      "titel": "Nvidia: Huangs Rückkehr als CEO, Chip-Schmuggel-Ermittlungen und Exportstreit",
-      "region": "USA",
-      "lage": "Laut AP und Reuters hat Nvidia Jensen Huang wieder als CEO eingesetzt; der Verwaltungsrat hat dafür laut Reuters US-Sicherheitsbehörden konsultiert, laut AP bleiben Fragen offen. Reuters berichtet exklusiv, das Justizministerium habe versucht, einen Beamten des Handelsministeriums zur Rolle in einer Ermittlung zu Chip-Schmuggel zu befragen. Laut Reuters sagte Trump, Bessent und Lutnick hätten den Streit um chinesische Chip-Exporte „geradegerückt“. MarketWatch stuft Nvidia im laufenden Jahr als zweitletzten in einem großen Chip-Index ein; die Aktie stieg laut Kursdaten zuletzt um 2,5 % (Woche +10,7 %).",
+      "titel": "Chips und KI: Streit um Nvidia-Schmuggel und Exportregeln für China",
+      "region": "Global",
+      "lage": "Laut BBC lehnte Lutnick in einer Anhörung die Verantwortung für den Schmuggel von Nvidia-Chips ab; es gibt Rufe nach seinem Rücktritt. Trump sagt laut Reuters, Bessent und Lutnick hätten den Streit um Chip-Exporte nach China „geklärt“. Reuters meldet außerdem, dass Taiwan Unternehmen untersucht, die auf einer neuen US-Technologie-Sperrliste stehen, und dass der Nvidia-Verwaltungsrat vor der Rückkehr von Huang US-Sicherheitsbehörden konsultiert hat. Laut Kursdaten stieg Nvidia in der Woche um 10,73 %, Micron fiel am Freitag um 6,22 %.",
       "trend": "stabil",
-      "einschaetzung": "Führungs- und Rechtsunsicherheit könnte die Bewertung weiter belasten, solange Ermittlungen und Exportregeln ungeklärt sind. Risiko: Neue Auflagen für Chip-Exporte nach China könnten Umsätze der gesamten Branche treffen.",
+      "einschaetzung": "Strengere oder unklare Exportregeln könnten die Umsätze von Chipherstellern mit China belasten, klarere Regeln könnten Planungssicherheit schaffen. Risiko: Weitere Untersuchungen oder Sperrlisten könnten Lieferketten in Taiwan treffen.",
       "markt": {
         "betroffen": [
           "Halbleiter",
           "KI-Infrastruktur",
-          "Rechenzentren"
+          "Taiwanische Zulieferer"
         ],
-        "richtung": "unklar",
-        "erklaerung": "Nvidia gilt laut AP als Stütze der KI-Branche; Rechts- und Exportrisiken wirken daher auf Zulieferer und Kunden. Micron fiel laut Reuters trotz starker Rechenzentrumsnachfrage wegen schwächerer Verbrauchernachfrage und drohender Regulierung."
+        "richtung": "gemischt",
+        "erklaerung": "Exportbeschränkungen wirken auf die Nachfrage aus China; zugleich stützen KI-Investitionen die Nachfrage nach Speicher- und Rechenchips (Micron-CEO laut CNBC: Rechenzentrums-Nachfrage über Plan)."
       },
       "werte": [
         "NVDA",
         "MU",
         "AMD",
+        "AVGO",
         "TSM"
       ],
       "quellen": [
         {
-          "name": "AP",
-          "titel": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVRTM2plVk92bjlWNmtMckcyR1FfVVlxZkVTSGJURGdaczd2eFhuUmxyVTc5dmpSQkRIX2g3di1FYk9xRUxYcDE1WkktRnhpanV0QXg5dTRyUXhVOTBjRjFGMzhKQklzUTJ6aHdpWDRYZVVJam40QXlEclZhS0U1aDlfT3hmcGNiNTdTTEFn?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Nvidia board consulted US national security officials before Huang's return",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5"
+          "name": "BBC",
+          "titel": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5"
         },
         {
           "name": "Reuters",
@@ -102,73 +79,27 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5"
         },
         {
-          "name": "MarketWatch",
-          "titel": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-          "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
+          "name": "Reuters",
+          "titel": "Taiwan to investigate companies named in new US tech blacklist",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDgxY1NPLUlIWVZMcjFBQ1duVWNiSVFDYUdPN1poWFRjT1Nfbm1leDBkOVlVUHN6cEdNRm5QcmtGR0J2Z2dEOFE4TTVmTmlOWEFSdlB1OWNSWHlCbncwTUphWXdNN01Ibm5YN0VxVXVfaDBPNGFtcENMdzBiR3lmT244NVdEcnNUMXp0cFZ1QmtpYVQ0eEdKV2tQX3daZEZrSkItYjZQR3N1LTBMRzlqMQ?oc=5"
         }
       ]
     },
     {
-      "titel": "Ukraine greift erneut die Krim-Brücke an – kurz vor der Feiertags-Feuerpause",
-      "region": "Osteuropa",
-      "lage": "Laut BBC meldet Russland einen ukrainischen Angriff auf die Brücke zur Krim; der Zugverkehr wurde zeitweise eingestellt, das Ausmaß des Schadens ist unklar. Reuters und AP berichten den Angriff rund eine Woche vor der von den USA vermittelten Feiertags-Feuerpause; AP zufolge drängt Selenskyj auf eine verlängerte Waffenruhe. Russland wirft der Ukraine laut Reuters eine Eskalation im Schwarzen Meer vor, Rumänien beschuldigt Russland laut Tagesschau, Handelsschiffe anzugreifen.",
+      "titel": "Golf-Region: Huthi-Angriffe auf Saudi-Arabien, Brent bei 90 USD",
+      "region": "Nahost",
+      "lage": "Laut Reuters meldet die saudisch geführte Koalition, eine Huthi-Drohne habe ein Gasunternehmen in Dschidda getroffen; die Huthi sagen, sie hätten Kraftwerke in der Region Dschasan getroffen, und drohen saudischen Häfen. Laut Kursdaten kostet Brent 90,02 USD (Woche +6,19 %, seit Jahresbeginn +47,94 %). Polymarket sieht eine Rückkehr zu normalem Schiffsverkehr in der Straße von Hormus bis 31.12. bei 0,2 %. BBC berichtet, ein führender US-Demokrat sei empört über geplante Waffenverkäufe an Israel (Teil eines Pakets von 7,8 Mrd. USD an vier Verbündete); laut Reuters will der US-Senat untersuchen, wie Trump die USA in den Krieg mit Iran geführt hat.",
       "trend": "verschaerft",
-      "einschaetzung": "Die Angriffe auf Verkehrswege und Schiffe könnten die Feuerpause belasten. Laut Polymarket liegt die Wahrscheinlichkeit eines Waffenstillstands bis Ende 2026 nur bei 5,6 %.",
+      "einschaetzung": "Weitere Angriffe auf Energieanlagen oder Häfen könnten den Ölpreis stützen und Reedereien sowie Versicherer belasten. Risiko: Eine Beruhigung der Lage könnte den Preis rasch wieder drücken.",
       "markt": {
         "betroffen": [
-          "Rüstung",
-          "Getreide/Schiffsfracht Schwarzes Meer",
-          "Energie"
+          "Rohöl",
+          "Energiewerte",
+          "Schifffahrt",
+          "Rüstung"
         ],
         "richtung": "gemischt",
-        "erklaerung": "Eskalation am Schwarzen Meer erhöht Transport- und Versicherungsrisiken; eine Entspannung würde dagegen Rüstungswerte tendenziell weniger stützen."
-      },
-      "werte": [
-        "RHM",
-        "BRENT"
-      ],
-      "quellen": [
-        {
-          "name": "BBC",
-          "titel": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "AP",
-          "titel": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Russia accuses Ukraine of Black Sea escalation",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5"
-        },
-        {
-          "name": "Tagesschau",
-          "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-          "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
-        }
-      ]
-    },
-    {
-      "titel": "Seewege unter Druck: Schwarzes Meer, Hormus und Bab el-Mandeb",
-      "region": "Nahost",
-      "lage": "Außenminister Wadephul lud laut DW acht Staaten zu einem Gipfel über Störungen der Schifffahrt im Schwarzen Meer, in der Straße von Hormus und im Bab el-Mandeb; AP berichtet ebenfalls über das Treffen. Laut AP brennt ein saudisch verbundener Öltanker vor Dschibuti, bleibt aber über Wasser. Der UN-Sicherheitsrat unterstützt laut Reuters und AP einen schrittweisen Abzug der UNIFIL-Truppe aus dem Libanon. Brent liegt laut Kursdaten bei 90,02 USD (Woche +6,2 %).",
-      "trend": "stabil",
-      "einschaetzung": "Störungen wichtiger Seewege könnten Ölpreis und Frachtraten hoch halten. Laut Polymarket liegt die Chance, dass die US-iranische Waffenruhe bis 22.12. hält, bei 84 %.",
-      "markt": {
-        "betroffen": [
-          "Öl und Gas",
-          "Reedereien/Fracht",
-          "Versicherungen"
-        ],
-        "richtung": "unklar",
-        "erklaerung": "Angriffe oder Sperrungen an Engpässen verteuern Transporte und Rohöl; Importeure wie Europa wären stärker betroffen als Produzenten."
+        "erklaerung": "Störungen bei saudischer Energie-Infrastruktur verknappen das Angebot und stützen den Ölpreis; höhere Energiepreise belasten ölabhängige Branchen und die Inflation."
       },
       "werte": [
         "BRENT",
@@ -176,108 +107,201 @@
       ],
       "quellen": [
         {
-          "name": "DW",
-          "titel": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-          "link": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-xml-mrss"
-        },
-        {
-          "name": "AP",
-          "titel": "Germany hosts European and regional powers to discuss maritime security",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWVWX2tEbW5SWFU2aXZrajM2NXBma3dxZ185TGczRWx0d1ZpYnl0ZEg5SFNmTzFaTHNJaVZJd3dBR05RYjFpckNvajRaY2M1aEpaTXJESElQQVgxOF9PZ3cyRE9XckFHZk95Qk82bER0azVwdTZHdG1QWVIwajAyby1TN0UxVUlBMXlFd2xqOWhLMUdMTlpNcHNVckVpcDRhaEgwYzJ6WjQ?oc=5"
-        },
-        {
-          "name": "AP",
-          "titel": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEJUbFBvQVdab2wwdmJhVnNMQVA2bzNHSnN5SUptbTNOX1lrNGdnMFFNVGNlQVNtejc3THBGLUlKUXQtRERCUUdYSmdiVjN5YkFXaHczTWpySkpleEh6LURCVEdPc1QtYmV1TEZZQmJfa0xsWlJsdHgyVmY2QlpKcHBlQldGWVU2TkxHMGQwdUhqWDg4?oc=5"
+          "name": "Reuters",
+          "titel": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
         },
         {
           "name": "Reuters",
-          "titel": "UN Security Council backs phased UNIFIL exit from Lebanon",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5"
+          "titel": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5"
         },
         {
-          "name": "AP",
-          "titel": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5"
+          "name": "BBC",
+          "titel": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Polymarket",
+          "titel": "Strait of Hormuz traffic returns to normal by December 31?",
+          "link": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-by-december-31"
         }
       ]
     },
     {
-      "titel": "USA: Demokraten planen Agenda für den neuen Kongress, Epstein-Gesetz tritt in Kraft",
-      "region": "USA",
-      "lage": "Laut Tagesschau und AP wollen die Demokraten nach der Übernahme des Kongresses im Januar in den ersten 100 Stunden mehrere Gesetze einbringen; Fraktionschef Jeffries stellte die Agenda vor. Laut Reuters nennt Schumer Leitplanken für KI als Spitzenthema. Der Kongress hat laut DW Trumps Veto gegen das Epstein-Gesetz überstimmt; AP berichtet, die Regierung bereite sich auf einen Rechtsstreit über das Gesetz vor.",
-      "trend": "stabil",
-      "einschaetzung": "Ein geteilter Kongress könnte Gesetzesvorhaben der Regierung verlangsamen; die Regierung betont dagegen ihre Rechtsposition. Risiko: Regulierung von KI könnte Technologiewerte betreffen.",
+      "titel": "Russland: Drohnenangriffe auf Schiffe vor Rumänien, Krim-Brücke, Serbien-Explosion",
+      "region": "Osteuropa",
+      "lage": "Rumäniens Präsident macht Russland für Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer verantwortlich, laut BBC in den Gewässern eines Nato-Staates (AP, Reuters, Tagesschau). Die Ukraine griff laut Tagesschau erneut die Krim-Brücke an; nach russischen Angaben wurden 200 Drohnen und Raketen abgeschossen. Nach der Explosion in einer Sprengstofffabrik in Serbien (16 Tote, mehr als 1.700 Verletzte) machen laut New York Times (zitiert von Reuters und Tagesschau) US-Geheimdienste Russland verantwortlich; Serbien schließt laut BBC keine Ursache aus. Polymarket sieht einen russischen Militäreinsatz gegen ein EU-Land bis Ende 2026 bei 6,2 %.",
+      "trend": "verschaerft",
+      "einschaetzung": "Weitere Angriffe auf Handelsschiffe könnten Frachtraten und Versicherungsprämien im Schwarzen Meer erhöhen und die Debatte über höhere Verteidigungsausgaben stützen. Risiko: Eine Waffenruhe oder Verhandlungsfortschritte könnten Rüstungswerte rasch belasten.",
       "markt": {
         "betroffen": [
-          "Technologie/KI",
-          "Gesamtmarkt (Politikrisiko)"
+          "Rüstung",
+          "Schifffahrt/Versicherung",
+          "Agrarrohstoffe"
+        ],
+        "richtung": "gemischt",
+        "erklaerung": "Mehr Spannungen erhöhen die Nachfrage nach Rüstungsgütern, stören aber Handelsrouten; Rheinmetall lag laut Kursdaten am Tag bei -1,38 %."
+      },
+      "werte": [
+        "RHM",
+        "AIR"
+      ],
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+          "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Neuer ukrainischer Angriff auf Krim-Brücke",
+          "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+          "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+        },
+        {
+          "name": "Polymarket",
+          "titel": "Russia military action against EU country by...?",
+          "link": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt"
+        }
+      ]
+    },
+    {
+      "titel": "Israel: Größte Proteste gegen die Regierung Eisenkot seit Amtsantritt",
+      "region": "Nahost",
+      "lage": "Laut AP versammelten sich Tausende zur bisher größten Demonstration seit dem Amtsantritt von Premier Eisenkot. Laut Reuters ruft Ex-Premier Netanyahu zum Sturz der Regierung auf, die Proteste in Tel Aviv wurden erneut gewalttätig. Eisenkot sagt laut BBC, seine Regierung werde „nicht kapitulieren“. Laut Tagesschau ist es das zweite Wochenende in Folge mit Zusammenstößen mit der Polizei; die Polizei bereitet sich auf weitere Proteste vor.",
+      "trend": "verschaerft",
+      "einschaetzung": "Anhaltende Unruhen könnten die politische Planbarkeit in Israel verringern. Risiko: Eine Eskalation könnte auch regionale Verhandlungen und Waffenstillstände erschweren.",
+      "markt": {
+        "betroffen": [
+          "Israelischer Schekel",
+          "Israelische Anleihen",
+          "Rüstung"
         ],
         "richtung": "unklar",
-        "erklaerung": "Neue Mehrheiten im Kongress verändern die Chancen für Steuer-, Haushalts- und KI-Gesetze; konkrete Marktwirkungen sind noch nicht absehbar."
+        "erklaerung": "Politische Instabilität erhöht tendenziell die Risikoaufschläge auf israelische Anlagen; direkte Marktdaten dazu liegen in den Rohdaten nicht vor."
       },
       "werte": [],
       "quellen": [
+        {
+          "name": "AP",
+          "titel": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+          "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+        }
+      ]
+    },
+    {
+      "titel": "Frankreich: Proteste gegen hohe Preise, fast 700 Festnahmen",
+      "region": "Europa",
+      "lage": "Laut Tagesschau wurden bei landesweiten Protesten gegen soziale Ungleichheit und hohe Preise nach Angaben von Innenminister Nuñez fast 700 Menschen festgenommen. Laut AP waren 70.000 Polizisten im Einsatz, trotz Verboten kamen kleinere Menschenmengen zusammen. Reuters spricht von Protesten gegen die Regierung mitten im Weihnachtsgeschäft. Laut Polymarket führt Marine Le Pen die Wette zur Präsidentschaftswahl 2027 bei 46,2 % an, vor David Lisnard (31,1 %).",
+      "trend": "verschaerft",
+      "einschaetzung": "Anhaltende Proteste könnten den politischen Druck auf die Regierung erhöhen und die Wahrnehmung französischer Staatsanleihen verändern. Risiko: Kurzfristig zeigen die Aktienmärkte laut Kursdaten (Euro Stoxx 50 +1,15 %) keine Belastung.",
+      "markt": {
+        "betroffen": [
+          "Französische Staatsanleihen",
+          "Einzelhandel",
+          "Euro"
+        ],
+        "richtung": "unklar",
+        "erklaerung": "Politische Unsicherheit kann die Renditeaufschläge französischer Anleihen erhöhen und den Konsum dämpfen; die Rohdaten enthalten dazu keine Marktdaten."
+      },
+      "werte": [
+        "SX5E",
+        "MC"
+      ],
+      "quellen": [
+        {
+          "name": "Tagesschau",
+          "titel": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+          "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
+        },
+        {
+          "name": "AP",
+          "titel": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5"
+        },
+        {
+          "name": "Polymarket",
+          "titel": "French Presidential Election Winner",
+          "link": "https://polymarket.com/event/next-french-presidential-election"
+        }
+      ]
+    },
+    {
+      "titel": "USA: Demokraten übernehmen im Januar den Kongress, Streit um Epstein-Akten",
+      "region": "USA",
+      "lage": "Laut Tagesschau wollen die Demokraten nach der Machtübernahme im Kongress Anfang Januar schnell viele populäre Gesetze auf den Weg bringen. AP berichtet, dass Vizepräsident Vance bei einer Veranstaltung von Turning Point nach den Niederlagen bei den Midterms ausgebuht wurde. Laut Tagesschau verklagt der Bundesstaat Oklahoma nach einem überstimmten Trump-Veto das Justizministerium auf Herausgabe weiterer Epstein-Akten.",
+      "trend": "stabil",
+      "einschaetzung": "Ein geteilter Kongress könnte Gesetzesvorhaben der Regierung bremsen und Vetokonflikte erzeugen. Risiko: Haushaltsstreit und politische Blockaden könnten die Planungssicherheit für Unternehmen verringern.",
+      "markt": {
+        "betroffen": [
+          "US-Staatsanleihen",
+          "Gesundheit",
+          "Regulierte Branchen"
+        ],
+        "richtung": "unklar",
+        "erklaerung": "Wechselnde Mehrheiten verändern die Aussichten für Steuer-, Regulierungs- und Haushaltspolitik; konkrete Marktreaktionen sind in den Rohdaten nicht belegt."
+      },
+      "werte": [],
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "Vance faces jeers at Turning Point as he tries to rally crowd after midterm defeats",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVlJdXZvTTduRjNOa3dzWW91TzNuZnVuZE1oc3J4cWZfX0NSdnk4NUZTc0s0SWFqYzVZaGpKbURLX1lqa2NNa0VvQVJ1Y2NFdERLSElGOUZpaF9rQWhISXZZc3J6dEFianhWUDVic0FrdFRHTDFla3E1MHV0OTNndXpDVFpEZWdScldwRmozenBqZENxeGJlbERESzVnb1R4azlmSmhJTEc4dHFa?oc=5"
+        },
         {
           "name": "Tagesschau",
           "titel": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
           "link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html"
         },
         {
-          "name": "AP",
-          "titel": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXRJWUxsOFVVMktkUF9NdWQ4cGJBVjg4aVhLc2JELUpZRUlEVXFJSEplY3pjY0pTcTNycTZWdVRaVTd3YkJTTnNFb0tNaVZmbzB5dy1kRTgtXzJHZ3VscWJxdVpYYmxDclMxXzZxb05tSk43d1hMX0xmVmxlT19UWnVXcjE4d1hsS2k2SWZEQ3lyRkw2dlE?oc=5"
-        },
-        {
-          "name": "DW",
-          "titel": "What will happen to Epstein files after Congress overrides Trump veto?",
-          "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-xml-mrss"
-        },
-        {
-          "name": "AP",
-          "titel": "Trump administration gears up for a legal fight over new Epstein files law",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDVteGFFalVKdHAzS2IzWVpaVV9nSVM1TDFZZTVXM3F6dVFhUWVtaFZNRlZERzJtdGlHSWVGemRmRFRGdTJtY2xDNDlMRjItQS1HRWRib0F3V0xNNFo5YmFNQzQxVVlNaUZCenFkY1VCZmNKbnNfT1ZKWHpWT2VJSmY4bUF5TDZaQzVyVHpOa0lyQV9MRDA0OFRQMUl1Ty1Uc1NjNENVbmU?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5"
-        }
-      ]
-    },
-    {
-      "titel": "Ostasien: Japan rüstet auf, China warnt vor Taiwan-Kurs",
-      "region": "Asien",
-      "lage": "Laut BBC hat Japan eine deutliche Erhöhung der Verteidigungsausgaben beschlossen und nennt China die „größte strategische Herausforderung“; Peking wirft Tokio vor, den regionalen Frieden zu gefährden. DW berichtet, China warne Japan, bei Taiwan „die Linie nicht zu überschreiten“; ein neues Handelsabkommen zwischen Japan und Taiwan verschärfe den Druck. AP meldet, Taiwan habe drei weitere verspätete US-Kampfjets erhalten.",
-      "trend": "verschaerft",
-      "einschaetzung": "Der Streit könnte Handel und Lieferketten in der Region belasten. Laut Polymarket liegt die Wahrscheinlichkeit einer chinesischen Invasion Taiwans bis Jahresende bei 0,2 %.",
-      "markt": {
-        "betroffen": [
-          "Halbleiter",
-          "Rüstung",
-          "Währungen (JPY, CNY)"
-        ],
-        "richtung": "unklar",
-        "erklaerung": "Taiwan ist zentral für die Chipfertigung (TSMC); eine Zuspitzung träfe Lieferketten, höhere Verteidigungsbudgets stützen Rüstungsfirmen."
-      },
-      "werte": [
-        "TSM"
-      ],
-      "quellen": [
-        {
-          "name": "BBC",
-          "titel": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-          "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "DW",
-          "titel": "China warns Japan to 'stop crossing the line' on Taiwan",
-          "link": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-xml-mrss"
-        },
-        {
-          "name": "AP",
-          "titel": "Taiwan receives 3 more delayed US fighter jets",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUZ3OUtEaHA4M1U5NS1EWFZKLXA1Uy1uWUdjRmEyOE9ZaVFsNTV6TzJBb0hLYVdMSVlEYXdsZVdQb2tUaW9VUmNWQzcwQWNzb3BuOHd3STNKazFpTXp0bjBIZFBsWGp1VzlZM2F2a3dJU1JuNWY4eElXc2YyUTR3OGZCeWdTV19abEJQSklPN3ZlWnM3SnE0?oc=5"
+          "name": "Tagesschau",
+          "titel": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
+          "link": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html"
         }
       ]
     }
@@ -285,71 +309,98 @@
   "werte": [
     {
       "id": "NVDA",
-      "notiz": "Die Aktie stieg laut Kursdaten um 2,5 % (Woche +10,7 %, Jahr −24,3 %). Im Fokus stehen Huangs Rückkehr als CEO, die Schmuggel-Ermittlungen und der Exportstreit mit China.",
+      "notiz": "Nvidia stieg laut Kursdaten am Tag um 2,50 % und in der Woche um 10,73 % (seit Jahresbeginn -24,28 %). Reuters berichtet, der Verwaltungsrat habe vor Huangs Rückkehr US-Sicherheitsbehörden konsultiert; laut BBC steht Lutnick wegen des Chip-Schmuggels in der Kritik.",
       "quellen": [
-        {
-          "name": "AP",
-          "titel": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVRTM2plVk92bjlWNmtMckcyR1FfVVlxZkVTSGJURGdaczd2eFhuUmxyVTc5dmpSQkRIX2g3di1FYk9xRUxYcDE1WkktRnhpanV0QXg5dTRyUXhVOTBjRjFGMzhKQklzUTJ6aHdpWDRYZVVJam40QXlEclZhS0U1aDlfT3hmcGNiNTdTTEFn?oc=5"
-        },
         {
           "name": "Reuters",
           "titel": "Nvidia board consulted US national security officials before Huang's return",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTVpKRUJybjFvbXZGQS1hbWlQRTZuYVVTajFyMDluajd2OGRQc1pRcUxnalViZ3Bkck0xMWVERWUybE5kS011b2hXY2dMMFNQZzdtN2ttN1dDaVU?oc=5"
         }
       ]
     },
     {
       "id": "MU",
-      "notiz": "Micron fiel laut Kursdaten um 6,2 %. Reuters nennt schwächere Verbrauchernachfrage und drohende Regulierung von Rechenzentren als Gründe; CNBC zitiert den CEO, die Rechenzentrumsnachfrage sei stärker als geplant.",
+      "notiz": "Micron fiel am Tag um 6,22 %, steht aber in der Woche bei +6,56 % und seit Jahresbeginn bei +182,53 %. Barron's schreibt, auch große Aktienrückkäufe beruhigten die Wall Street nicht; laut CNBC sagt der CEO, die Rechenzentrums-Nachfrage liege über den Erwartungen, Skepsis bleibe.",
       "quellen": [
         {
-          "name": "Reuters",
-          "titel": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5"
+          "name": "Barron's",
+          "titel": "Micron Stock Falls. Even Big Buybacks Aren’t Reassuring Wall Street.",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3ZRMmhpNGpGRHd4V3RVTTZOR0NsaTlBanBUdUNaY2dGZU5RODBVcXNGYlVCSFhkYW9lWkVaYU5GakVGN0tiNDgwQ3h6c0JKSVZfRUdlZnVaZXV1WU9hM08zSFBOQ3lPRE5XQ29CV3U3cTJVUGhfT195dDNXSy00eEhfRU9wdV92UUE?oc=5"
         },
         {
           "name": "CNBC",
           "titel": "Micron CEO: Data center demand continues to be very strong, higher than what we projected",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR3AyaGFMRURCUWwzZ0RJMGkxM3RpRXZPaHRYODRyNnFHVlBDZTVlOHA0eUJmWFVJZFhfdmFHNmxBRXdTTXZ3SV9jRHI0XzlYdFFjUndsS3hxWWRTQUgxOUxydTNDSjVIT0NJaXlBYVpMblZ1RlI3bk5RS2czVWRQcQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "RHM",
-      "notiz": "Rheinmetall fiel laut Kursdaten um 1,4 % (Monat +7,0 %, Jahr −50,3 %). Laut Handelsblatt plant der Konzern eine Fregattenwerft in Florida, laut Tagesschau übernimmt er das Alstom-Werk in Kassel.",
-      "quellen": [
-        {
-          "name": "Handelsblatt",
-          "titel": "Rüstung: Rheinmetall plant Bau von Fregatten-Werft in Florida",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZXZqLS1RRkRNWF9SY3pYVDVmMkFiTnVsdGp4ZEs0dGoxUTdPNy1PN1lFNXUycDJvT2FUbERGWWFONk5kbWs1ZFJTSWVtcWZ3a3kwbmlTQ3RnRnBPclZkbGhIUXRhU2oxZkYxaVBQWFE5Wk12Vms2WjhYSDhuWTdGZTVuTWhGVmZ6V0RxTzl3eXJNXzRrdFE4RTJXRVV6MVkzanBRM2h3c0tkNElJdHBEWHFnYjhfTGZGSGFXNHZhcVFSRkNrSlE?oc=5"
         },
         {
-          "name": "Tagesschau",
-          "titel": "Rheinmetall übernimmt Alstom-Werk in Kassel",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3pSTmNPbTQ2cWg1V3FZcDlQX3hUZllSNmdHVzFnNTktaTZNSF9yN3dvNFN6M1I2UU5VMVYyTHF6OWJIRHY1ZXgzNG1mQXFrVW9qUEN0VEo2di1DLUxOeVFhbngyejkyc01UajFJcnpMNXhtZi1hSG1WWk52b0NpV3diWktWSUpIRFkybHZFeHE3T2RLcVd1Ri04SklxOGhOUnd5b2JrTEU?oc=5"
+          "name": "CNBC",
+          "titel": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdm9Ya1o1NjdEVlNlUUR1bTJlbW9TTW5NUGc1X0NTRDFpaTZINFNSOHhsZGZCa0xnb0ljMlZNUWJqUEdQSUpUY19ZQ3FibGFjeUFGUGtZRnNlTml6OWxEUTJMcUNyN1B1eTVJTUNEVDY2OGRQd1hsbVVaZExra3l3OGlYdGhVNHVhVUpJYnJBdXg2MVhiT0hvMUdVbFU0SklMbktfZkFqYWNOQdIBrwFBVV95cUxOcUhPTGQ0OGU5TFFWOC1ZXzhoTWxzbzg4VVZIdDVFRkg5S0l4STQ1Rzl3cVZWM0lmdnZtREdJN2pKOTVHM1JxY0p1VnFZZGZ4QVlhX3BaVTF2bkNOUHg5N0dZVWdWTnhNOVM2SVY4YndyRDFHR05WZi0zci04alFQaTF1X2ZMUlQxaFFZYmM5MjVvaTZFR1draVRINWNlcXlRTjRrQjV0Y0NvZGszODQ4?oc=5"
         }
       ]
     },
     {
-      "id": "MBG",
-      "notiz": "Laut Reuters hat China das neue Joint Venture von Mercedes-Benz bedingungslos genehmigt; laut Handelsblatt wurde ein Verkaufsverbot in den USA vorerst abgewendet. Die Aktie stieg um 1,2 %.",
+      "id": "TSLA",
+      "notiz": "Tesla stieg am Tag um 4,60 % und in der Woche um 12,65 %. Barron's nennt einen Schub durch die Technologie-Rally, schreibt aber auch über einen Unfall mit dem Cybercab.",
+      "quellen": [
+        {
+          "name": "Barron's",
+          "titel": "Tesla Stock Gets a Needed Boost From the Tech Rally",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wc01mZ2hkQjl0b1NUWGJvVC1reGt2NUlXRlk0VmVuLTlfN3cwN21zdGs2T2JMamxrbXZkWEY4eDVsb1NUcEpCOFFTV3c1NHVTZkV6amRGdllqNkVJWFMtdi1jR0VhRGRFQmh1MTROb1E2WjhYOHc?oc=5"
+        },
+        {
+          "name": "Barron's",
+          "titel": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3NQS0lIY1JqSWlpNHVGXzljZUpxbkcxaUZaZURkbXA5dFJXeDItUzgxRE9ocmJ6UVVDVHNGenRjYzBsZFF2b2RxckgxdVgwdE9OU18za0xpNXlValVndl81YUdLWUJfc1o3MkVzTE5ubWVuOXp2NkNtNGJvaTQ0SnFn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "AMD",
+      "notiz": "AMD legte in der Woche um 22,02 % zu (seit Jahresbeginn +139,47 %). MarketWatch berichtet, Wells Fargo zähle AMD und Broadcom für das kommende Jahr zu den Favoriten unter den Chipwerten, Micron nicht.",
+      "quellen": [
+        {
+          "name": "MarketWatch",
+          "titel": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjFyRWl5OG5LOEt3RVBrM3JQOVc4eE5UeXRXVmp1LUV0NmVid0R5clZZT3pOaWlUZVBLNTVQRTNzYXF2RlQtTnBHSnhZRXFQUUVmMnkwcGZoTkJUbTNjM05JUEl6RDhJTHlvOGR3ZDJWcE8xLUhmRFZ0ZDVxWVBKUEc5S1dubnhoZjBmSXhKR081MXlHWU1pdkZENWowd1lQNVZMZ0tCUncwaFNSNVIxWFpnNmJBMWI1OHgza05Ob0lycUZUaG03MjdsRnA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "AVGO",
+      "notiz": "Broadcom stieg in der Woche um 11,47 %. Wells Fargo nennt Broadcom laut MarketWatch unter den bevorzugten Chipwerten für das kommende Jahr.",
+      "quellen": [
+        {
+          "name": "MarketWatch",
+          "titel": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjFyRWl5OG5LOEt3RVBrM3JQOVc4eE5UeXRXVmp1LUV0NmVid0R5clZZT3pOaWlUZVBLNTVQRTNzYXF2RlQtTnBHSnhZRXFQUUVmMnkwcGZoTkJUbTNjM05JUEl6RDhJTHlvOGR3ZDJWcE8xLUhmRFZ0ZDVxWVBKUEc5S1dubnhoZjBmSXhKR081MXlHWU1pdkZENWowd1lQNVZMZ0tCUncwaFNSNVIxWFpnNmJBMWI1OHgza05Ob0lycUZUaG03MjdsRnA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "MSFT",
+      "notiz": "Microsoft stieg am Tag um 2,95 %, liegt auf Monatssicht aber bei -11,04 %. Reuters meldet, das Wachstum der Copilot-Abonnenten verlangsame sich laut The Information stark; Morgan Stanley zählt Microsoft laut MarketWatch zu den besten Softwarewerten für das kommende Jahr.",
       "quellen": [
         {
           "name": "Reuters",
-          "titel": "China unconditionally approves Mercedes-Benz's new China JV",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSU1kcnJWajdnNWVxM0tNS05SOUJpLUhSNjRDMHhDYTA5VnQ2WmdBSkNTSVJyS0c3Z3luUllPSlpGUVdqbjVibXFITkhGeURnT0s5WXFMczl3TC1PUGZ1ZUJORTI2TmxaUERQVUdlT1lLTDV6aUl3QS0yZGozZDNOQ281SUtFbWdET2c0bnRnT3Z2M3pfWG9PV1prak1OUHNtUjlfZ1BRR0RhUQ?oc=5"
+          "titel": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3N6NUJ6X3I5eVEzbTVDUTYxY2JKN01GaXpoRVJNNXE3TEg0T0RMWWJkQWRpQURtVEQwQTExcVNwTFNXNGZTd1lfUkdPYnREN1VaM1dkVDh1M0R2SWNacjBhUkZYU3VWSlZWcE1NOG03SV9ZUTlsMklsdFVuUWlQTEtqR1hGdFhtc3NlSEUzbm4yb3o5TXRMOW05Tjg0NjhwcmMxZHZIQTVlVzlzaVhRcVlmNGtlRk5zekpEeA?oc=5"
         },
         {
-          "name": "Handelsblatt",
-          "titel": "Autobauer: Verkaufsverbot für Mercedes in den USA vorerst abgewendet",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN0xBWllEWktaZHBjOUFfLV8tZzdraHM5MkZTbE1xald0eTZRQ0hxYUxJNVNIZTcxUmQwLVdHNnRUSmdTemtBUXRLY2RKSXVoMlZ4LXRqamxXYTdMZktPZTE2a19oRC13bXZ6dkhDTGhPTkdUWDVqSW4yb1MyWm1fU1I0cHp5OUQ2Nm42Sm1pX3hiMFY4Y1lnUWttWTg0a3FnSlQwTk1PUEhWMi1JVWNiZXoxZ1pSQWloV2hzZHJvWi10NnVBaXV5TDhCYUN5U1U?oc=5"
+          "name": "MarketWatch",
+          "titel": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1lZVnZoaWQ1dE93SjU5VnNQeDZ6SVBIb2x2VlZuYmpIMHJUdFlBT3R0STJGVkJVZnRIVS1oQ2NaaGc0STlhU3U4UXc3SWYtTlU4N0RhYzdGZWlvbXBTb1RWX0ZLWEhwcnJXdUxTUHkxbDFuYkotbzBDLUhsRml5cEYzLTY1VFZPT2VweHcxZWU4YWVVWlliQUpnekxVWkRYbTF4S0pEdEVQUDNHM1NvY2NwTVNDR2llbldkUG9feklMMjVjbFhtdndEQlNoVkozM2VN?oc=5"
         }
       ]
     },
     {
       "id": "NVO",
-      "notiz": "Novo Nordisk fiel laut Kursdaten um 4,3 %. Reuters und MarketWatch berichten über die US-Zulassung eines neuen Abnehmmittels im Wettbewerb mit Lilly.",
+      "notiz": "Novo Nordisk fiel am Tag um 4,28 % (seit Jahresbeginn -24,35 %). Laut Reuters hat Novo die US-Zulassung für ein Abnehmmittel der nächsten Generation erhalten und konkurriert damit mit Lilly.",
       "quellen": [
         {
           "name": "Reuters",
@@ -364,86 +415,9 @@
       ]
     },
     {
-      "id": "TSLA",
-      "notiz": "Tesla stieg laut Kursdaten um 4,6 % (Woche +12,7 %). Barron's berichtet über einen Unfall mit dem Cybercab, Reuters über einen Antrag auf Tests fahrerloser Fahrzeuge in Kalifornien.",
+      "id": "RHM",
+      "notiz": "Rheinmetall fiel am Tag um 1,38 % und liegt seit Jahresbeginn bei -50,26 %. Handelsblatt berichtet über eine geplante Fregatten-Werft in Florida; Tagesschau über die Übernahme des Alstom-Werks in Kassel.",
       "quellen": [
-        {
-          "name": "Barron's",
-          "titel": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3NQS0lIY1JqSWlpNHVGXzljZUpxbkcxaUZaZURkbXA5dFJXeDItUzgxRE9ocmJ6UVVDVHNGenRjYzBsZFF2b2RxckgxdVgwdE9OU18za0xpNXlValVndl81YUdLWUJfc1o3MkVzTE5ubWVuOXp2NkNtNGJvaTQ0SnFn?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Tesla seeks driverless vehicle testing permit in California",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTzYzR1NNeFUzdlhLeWc4dHZIVjZjQ0trQUdSMk1tb1NaQ1BJZU85dHlvVWN4Z2RtSmlxYTlQclUzMW84aXAzR2QyUXZBcko1UUNWNVItckstbXV6aGFSd2c5TTFSTldQRE1VTEZldmdBazJjLU1aWDBkMWgzZEZyWlhpSkY1R3AxNlNqb2RiQWlqMGRWY1FCQzBXekxEdExXeERxT281WlZia2w1MFZBUWFEZ1V3TUNqUktEcWpXY0RnQzR3cTZIdjBlNlZpcVgtZmFhOE9TLUlsTm1tR3c?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "VOW3",
-      "notiz": "Laut Reuters stellen Investoren die Nachfolgeregelung der Familien Porsche und Piëch infrage; VW-Tochter Audi baut laut Handelsblatt ein neues Gelände-SUV für die USA in South Carolina. Die Aktie stieg um 1,0 %.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "titel": "EXCLUSIVE: Volkswagen investors challenge Porsche-Piech dynasty over succession",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLVcybGVNSENhdnZab0Z1OWpFbVRKdDRWdkZSUFhpdUhBcWo4RERzNFplTnZMc2RMQ0RQZzVaYTZhcWVXU0xqYkx2S2E5Mm5ST19tRWxwN05RY0ZpVkwwVmFTVjI2YzlqbjJEbEFOMmZsTW9uenNReWJxWXFMTHU1ODE3VVprdk93WlJpQmlPSmtFU0NXbHRmTzE2TXJMUDhwMC1xMWY1Qzhta3ZoamFkUmFKQXA5c3RtYUtvR1dn?oc=5"
-        },
-        {
-          "name": "Handelsblatt",
-          "titel": "Volkswagen: Audi will neues Gelände-SUV für die USA in South Carolina bauen",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZGxTV0l3NDZVNVRvT3dPWVBhejRRR1FsT182bFlBNWpnbVZzcXd0NjFNZ0FjNG4yU3JMSk9NZGJzMVhCUzFGSGF2QmstTFZ0WXdTUktVdjZjNVo3Wm5zMktXNWNqQmhZQ2dXX2QzTVlLY1dEbXZjZ1AyWGxXZDhsUUtBZ1RaZ3NLd1hQbXhNLUlyYmlkS05XZWpOWFE2VTZxTm1KMk9KMm5KS2VObjlRMk11U2hpRW1HYnpyOFhaZG10UUtWVGxHYWhrV1VYbURtSm1OYk04VjREdw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "AMD",
-      "notiz": "AMD stieg in der Woche laut Kursdaten um 25,9 % (Jahr +139 %). MarketWatch berichtet, Wells Fargo zähle AMD und Broadcom zu den bevorzugten Chipwerten für 2027.",
-      "quellen": [
-        {
-          "name": "MarketWatch",
-          "titel": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjFyRWl5OG5LOEt3RVBrM3JQOVc4eE5UeXRXVmp1LUV0NmVid0R5clZZT3pOaWlUZVBLNTVQRTNzYXF2RlQtTnBHSnhZRXFQUUVmMnkwcGZoTkJUbTNjM05JUEl6RDhJTHlvOGR3ZDJWcE8xLUhmRFZ0ZDVxWVBKUEc5S1dubnhoZjBmSXhKR081MXlHWU1pdkZENWowd1lQNVZMZ0tCUncwaFNSNVIxWFpnNmJBMWI1OHgza05Ob0lycUZUaG03MjdsRnA?oc=5"
-        },
-        {
-          "name": "CNBC",
-          "titel": "Jim Cramer talks the bull case for AMD",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXpqbEtSbFhPQU92TDZVeUhLRkhhQ25EODAzUnlKQ24xRHp3YVkwRnRCVGM2Mzhxck83NlpHbHVFVXBDS3RzVnBjRkEwMERJRWU3V3k0R3BxSDhvdW5vNmhxWG1DTG9Uc21veTJ0S3ZVejBJQjBCbkRwR1BnYzhBazNaRnUzWkkwc2h6b1NLQTdfV1ZxR1pFblRJSQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "TSM",
-      "notiz": "Laut Reuters bestätigt TSMC eine neue Fabrik in Texas für 22,6 Mrd. USD; MarketWatch meldet steigende Kurse. Die Aktie fiel zuletzt um 0,6 %.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "titel": "TSMC confirms new $22.6 billion factory in Texas",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5"
-        },
-        {
-          "name": "MarketWatch",
-          "titel": "TSMC Shares Climb After $22.6 Bln Investment Plan in Texas",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGhSU0I4UWFzSzhpSUFwNXlTY25FM2ZnTlJSSDVreEUwNjlMNjFDMF93NEg1ZzNNT2F2bEQtU05GdGZmR0wwNGs3M1BaSVFxLXZPdEh5Z0U2dW51bnYtREdqdUVWeXh6RElHTFZPQ2ZreEkybm1xU1VFMnp0M3FRYVdEWHpadXd6Z094NnJadzBrSkVSSG9yc2tLOTRfVlBQT0xhdXRuRy1faENZQThFdkRB?oc=5"
-        }
-      ]
-    }
-  ],
-  "europa_chancen": [
-    {
-      "titel": "Deutsche Rüstungsindustrie: Bund steigt bei KNDS ein, Rheinmetall expandiert",
-      "warum": "Laut Tagesschau hält der Bund künftig 50 % an KNDS (Leopard 2), ebenso viele wie Frankreich. Rheinmetall übernimmt laut Handelsblatt und Tagesschau Standorte in Kassel und plant eine Werft in Florida. Das könnte Auslastung und Aufträge heimischer Hersteller stützen.",
-      "werte": [
-        "RHM",
-        "AIR",
-        "SIE"
-      ],
-      "risiko": "Eine dauerhafte Waffenruhe in der Ukraine könnte die Nachfrage dämpfen; Rheinmetall liegt laut Kursdaten im Jahr rund 50 % im Minus.",
-      "quellen": [
-        {
-          "name": "Tagesschau",
-          "titel": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-          "link": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
-        },
         {
           "name": "Handelsblatt",
           "titel": "Rüstung: Rheinmetall plant Bau von Fregatten-Werft in Florida",
@@ -457,24 +431,135 @@
       ]
     },
     {
-      "titel": "Bundesbank erwartet Wachstum bis 2029 – staatliche Investitionen als Treiber",
-      "warum": "Die Tagesschau berichtet, die Bundesbank erwarte durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung; das könnte Industrie und Bau begünstigen. Die EZB-Erhöhung auf 2,75 % verteuert allerdings Finanzierungen.",
-      "werte": [
-        "SIE",
-        "ENR",
-        "SAP"
-      ],
-      "risiko": "Laut Tagesschau bleiben strukturelle Probleme bestehen; höhere Zinsen könnten die Investitionen bremsen.",
+      "id": "VOW3",
+      "notiz": "Volkswagen stieg am Tag um 0,99 % (seit Jahresbeginn -37,05 %). Reuters meldet, eine VW-Einheit investiere 800 Mio. USD in ein Werk in South Carolina für ein Audi-Modell; FAZ nennt Hannover den größten Problemfall unter den VW-Werken.",
       "quellen": [
         {
-          "name": "Tagesschau",
-          "titel": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-          "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html"
+          "name": "Reuters",
+          "titel": "VW unit to invest $800 million in South Carolina plant to build Audi vehicle",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWXhBVU5paFI1U25UcWNycXFoQzJCOU9MSnU4SlA5VDdjcUdNV212eDY1eFI2aGFuN2Y2YkxFRG1zY2VKZkZQQXp3RzF0VnlnYnVWcExuZ0dXNFlLTC1WT0lyQUNvcnR2b1pfLXpXN0lQc2h1YUlHVmNyQjZuU1NTOUVUV1FxVUlOUU1qNzNBZTc5c0V0cDk4X25ha092djJlVk1vQlNWVFhRZUlwRHlEVVh3Qk5JaEJmaGVqUG5qb3BidWJ1UUp5aU8wY0s?oc=5"
+        },
+        {
+          "name": "FAZ",
+          "titel": "Hannover, der größte Problemfall unter den VW-Werken: Zu teuer, zu wenig ausgelastet",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb0ZNcjM4WExpSHZBUlBIaTJoLXkxdGNTU01tNXRQbFJvZE4tSktJNXF6SlpBSEhLcmVKbkRjOGx0TlFyNXRUOU9nUWh6MFYwcnR6QU1fN2hadUdCV1ZOSTVwSHV0ZHl4d2RoY3gwanJQSmh4UFkzVEtRMS1BU0JsSXUweURzWkt4SDBvSi16R1hIVTFUcVZQdFFwc0MwaUxqX0Z6VU1HUWZKZzMtc2p5Mk5iY1M3c0QxQ0ZlSWl0SXQ4bW53ZXNoUzJoLXZUNmxTZXA1cG9JakxVTUgxMWFPV2JQNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "MBG",
+      "notiz": "Mercedes-Benz stieg am Tag um 1,24 % (seit Jahresbeginn -38,62 %). Laut Reuters hat China das neue China-Gemeinschaftsunternehmen ohne Auflagen genehmigt; laut Handelsblatt wird ein Verkaufsverbot in den USA unwahrscheinlicher.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "China unconditionally approves Mercedes-Benz's new China JV",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSU1kcnJWajdnNWVxM0tNS05SOUJpLUhSNjRDMHhDYTA5VnQ2WmdBSkNTSVJyS0c3Z3luUllPSlpGUVdqbjVibXFITkhGeURnT0s5WXFMczl3TC1PUGZ1ZUJORTI2TmxaUERQVUdlT1lLTDV6aUl3QS0yZGozZDNOQ281SUtFbWdET2c0bnRnT3Z2M3pfWG9PV1prak1OUHNtUjlfZ1BRR0RhUQ?oc=5"
         },
         {
           "name": "Handelsblatt",
-          "titel": "Immobilien: Käufermarkt in Sicht: Das bedeutet die EZB-Zinserhöhung für die Bauzinsen",
-          "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-fuer-hauskaeufer-ergeben-sich-gelegenheiten/100277615.html"
+          "titel": "Autobauer: Verkaufsverbot von Mercedes in den USA wird unwahrscheinlicher",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMm5VVjBNaUtwTUFaU1UzQWJnX1Z5WE14UW1tMGxvcHRFOVhKcDdoS0xFX0lMMnUwaGR3VDJ5RF9sNDFlVFZnMGVrWG5SR1IyYUd4Rk1nVnpMeEdqbExwdkRITktfVTB1LWMtVzRQaU8ta2FJR050UzFuQVRTYWNTNkZXNlZrTzJkS0dDUXYzMGs2ZjZYQnhtVWRhSVRnQ2tfTkZ1amlHUElQM3NrRC15eDBNVVJtNnEtZERzOU5mUHloVmtQVWNDRG5UdTVueVF6ZmNjbg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "AIR",
+      "notiz": "Airbus stieg am Tag um 1,35 %. Reuters berichtet, VietJet habe einen Streit mit Leasinggebern beigelegt, was Lieferungen von Airbus und Boeing ermögliche; Handelsblatt schreibt, beim Kampfjet laufe Airbus die Zeit davon.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd1gtWkt1bWROTjFTN1VGb3hWZzBudllPTjRHdlZLano3bU1aZHlWaHpqZE5BcnVzLU91UTdXUXN0NHRvRmYza19GbFByMDdEN1oybGQ3ZlNmSy05eVU3SlJ4aWUxMHd0MGFNdUJTUU1TVmpyM1lwSUdGTWVFRnhZclVkLU5RdFJyZTZHa2g5dlVvdkdmTVFwc2Rra3JBbURhRG1KWnQ4eUVIVDhPYmJ6Rk1LS2JnNjB0TWk3OEZ2NC1UQ1J3bWlUSWFHU1lMd2V2Z1N2eEw3aDJBVEE?oc=5"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Verteidigung: Airbus läuft beim Kampfjet die Zeit davon",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcWF2M0dhX2xwVGNOUzFTQTlHUHVHTjAxaFIwZTQ4ZEpiU0p0cWhRQ3dFTERQTHdtWkNLMnlTVzZMYjhkUXplN1hNOFN0Mjl4OVctT0RwcjhKdmxyb1FydGNNYTk4RXJyZWVveGgxY3dJa0NUX1Y1ZVotSlJqd3NBVjlpU214MFpKR2pEeTcyVEg1WVJVQ2F6d0JPRThhc1oxRDRxS2lCZzB5ZkFMVTdEZFU2SEFuZFozaHg5ZExB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "JPM",
+      "notiz": "JPMorgan stieg am Tag um 1,11 %. Reuters meldet exklusiv, Dimon peile für die Umstellung auf Post-Quanten-Verschlüsselung Juli an; zudem helfen JPMorgan und BofA bei der Finanzierung eines 21-Mrd.-USD-Chipprojekts mit japanischer Unterstützung.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel9QUXA0TWhDMm5nb2NYR19iRHhIUGRTSUlqcjBnbmVrNXJFZnNzdk13QWFndEZUejFEUEFCbDlqRXlRemxTVVh5ckhNMWVscl9tNjhpdkVFSlNpTHd0LTZieEpXd2lKM2tvYWk3Rk5YWk44VjBlLXVGVldVNEozN2RzcmRWdzMxZVZEZEdpeG1RY2M5UkVDb0ZlcGdkM3JiWTRoUXloQkl3cC1yakl4MGs2QQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "JPMorgan, BofA to help finance $21 billion Japan-backed US chip project",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDhFY2R0bV9xbXNybHFNLU5jcXNXcUhXcGVOcGExRG9NYnlVVDJyVzNZU3Z3LVZHdlhkdGdLYnZkX0JfSWJ1amlqREotaXB6ZlA1SHFFWGxrMTZkSDg1akJhc2dsYnNGS0ZOa3A4MWpzNWxiT05XRG1IbVRTdGlFb3RBMl94MmN3TXVmcUVzb0dfRjBsc09UUW1YbGpGb0tnUVhXRnBraVBldndub21vYkE1WVZJV05vMkNv?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "RGTI",
+      "notiz": "Rigetti stieg am Tag um 17,42 % und in der Woche um 28,63 %; IonQ legte am Tag um 11,10 % zu. Die Rohdaten enthalten keine Meldung, die die Bewegung erklärt.",
+      "quellen": [
+        {
+          "name": "MarketWatch",
+          "titel": "RGTI | Rigetti Computing Inc. SEC Filings",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMG9aaDRWczdZRGxtelk3R1Vmbnl5dmRCNlRjcHloTm5ZSUdsRHA1dzRLQmVHTDhHVGdZajRiZTY0SWhJMDVtMlRIWEh6UW1nM3k5ZjFYUFVpNkxza3B6U3U3eWpvQ3hYeDk1WTF0dlN1SEhfbmJTdWM1Mkp5OEhZNE1LMWRoYzg0SzFoX3ZB?oc=5"
+        }
+      ]
+    }
+  ],
+  "europa_chancen": [
+    {
+      "titel": "Deutsche Autobauer: Marktzugang in China und den USA",
+      "warum": "Reuters meldet die unbedingte chinesische Genehmigung für das neue Mercedes-Gemeinschaftsunternehmen, Handelsblatt ein unwahrscheinlicheres Verkaufsverbot in den USA; VW-Tochter Audi investiert laut Reuters 800 Mio. USD in South Carolina. Das könnte Absatz und Planungssicherheit stützen.",
+      "werte": [
+        "MBG",
+        "VOW3"
+      ],
+      "risiko": "Beide Aktien liegen seit Jahresbeginn bei rund -38 % bzw. -37 %; FAZ nennt Hannover einen teuren, schlecht ausgelasteten VW-Standort, und Zölle oder Streit zwischen den USA und China könnten die Lage wieder verschlechtern.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "China unconditionally approves Mercedes-Benz's new China JV",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSU1kcnJWajdnNWVxM0tNS05SOUJpLUhSNjRDMHhDYTA5VnQ2WmdBSkNTSVJyS0c3Z3luUllPSlpGUVdqbjVibXFITkhGeURnT0s5WXFMczl3TC1PUGZ1ZUJORTI2TmxaUERQVUdlT1lLTDV6aUl3QS0yZGozZDNOQ281SUtFbWdET2c0bnRnT3Z2M3pfWG9PV1prak1OUHNtUjlfZ1BRR0RhUQ?oc=5"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Autobauer: Verkaufsverbot von Mercedes in den USA wird unwahrscheinlicher",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMm5VVjBNaUtwTUFaU1UzQWJnX1Z5WE14UW1tMGxvcHRFOVhKcDdoS0xFX0lMMnUwaGR3VDJ5RF9sNDFlVFZnMGVrWG5SR1IyYUd4Rk1nVnpMeEdqbExwdkRITktfVTB1LWMtVzRQaU8ta2FJR050UzFuQVRTYWNTNkZXNlZrTzJkS0dDUXYzMGs2ZjZYQnhtVWRhSVRnQ2tfTkZ1amlHUElQM3NrRC15eDBNVVJtNnEtZERzOU5mUHloVmtQVWNDRG5UdTVueVF6ZmNjbg?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "VW unit to invest $800 million in South Carolina plant to build Audi vehicle",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWXhBVU5paFI1U25UcWNycXFoQzJCOU9MSnU4SlA5VDdjcUdNV212eDY1eFI2aGFuN2Y2YkxFRG1zY2VKZkZQQXp3RzF0VnlnYnVWcExuZ0dXNFlLTC1WT0lyQUNvcnR2b1pfLXpXN0lQc2h1YUlHVmNyQjZuU1NTOUVUV1FxVUlOUU1qNzNBZTc5c0V0cDk4X25ha092djJlVk1vQlNWVFhRZUlwRHlEVVh3Qk5JaEJmaGVqUG5qb3BidWJ1UUp5aU8wY0s?oc=5"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Volkswagen: Audi will neues Gelände-SUV für die USA in South Carolina bauen",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZGxTV0l3NDZVNVRvT3dPWVBhejRRR1FsT182bFlBNWpnbVZzcXd0NjFNZ0FjNG4yU3JMSk9NZGJzMVhCUzFGSGF2QmstTFZ0WXdTUktVdjZjNVo3Wm5zMktXNWNqQmhZQ2dXX2QzTVlLY1dEbXZjZ1AyWGxXZDhsUUtBZ1RaZ3NLd1hQbXhNLUlyYmlkS05XZWpOWFE2VTZxTm1KMk9KMm5KS2VObjlRMk11U2hpRW1HYnpyOFhaZG10UUtWVGxHYWhrV1VYbURtSm1OYk04VjREdw?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Rheinmetall: Ausbau in Deutschland und den USA",
+      "warum": "Handelsblatt berichtet über eine geplante Fregatten-Werft in Florida, Tagesschau und FAZ über die Übernahme des Alstom-Werks in Kassel mit rund 450 Beschäftigten. Die Spannungen im Schwarzen Meer könnten die Debatte über höhere Verteidigungsausgaben stützen.",
+      "werte": [
+        "RHM"
+      ],
+      "risiko": "Die Aktie liegt seit Jahresbeginn bei -50,26 %; Handelsblatt thematisiert den Kurseinbruch. Eine Waffenruhe in der Ukraine könnte die Erwartungen weiter dämpfen.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "titel": "Rüstung: Rheinmetall plant Bau von Fregatten-Werft in Florida",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZXZqLS1RRkRNWF9SY3pYVDVmMkFiTnVsdGp4ZEs0dGoxUTdPNy1PN1lFNXUycDJvT2FUbERGWWFONk5kbWs1ZFJTSWVtcWZ3a3kwbmlTQ3RnRnBPclZkbGhIUXRhU2oxZkYxaVBQWFE5Wk12Vms2WjhYSDhuWTdGZTVuTWhGVmZ6V0RxTzl3eXJNXzRrdFE4RTJXRVV6MVkzanBRM2h3c0tkNElJdHBEWHFnYjhfTGZGSGFXNHZhcVFSRkNrSlE?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Rheinmetall übernimmt Alstom-Werk in Kassel",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3pSTmNPbTQ2cWg1V3FZcDlQX3hUZllSNmdHVzFnNTktaTZNSF9yN3dvNFN6M1I2UU5VMVYyTHF6OWJIRHY1ZXgzNG1mQXFrVW9qUEN0VEo2di1DLUxOeVFhbngyejkyc01UajFJcnpMNXhtZi1hSG1WWk52b0NpV3diWktWSUpIRFkybHZFeHE3T2RLcVd1Ri04SklxOGhOUnd5b2JrTEU?oc=5"
+        },
+        {
+          "name": "FAZ",
+          "titel": "Rheinmetall und Alstom besiegeln Zukunft des Werks Kassel",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTF9EU1RkZkR3aGRET0RaOF9VVlNURDVxRzQwMTRQeWFZYWRPalpqYzdlZGxUSnpQb05FcXJqbnRJU2w0NE9QUkNUREd2X1JQbS1pRktfRjRqclhadUZMM3NtYmdTTEtaMkpqSU81bjdJd3RRcmZuVVp6Sm4wbnd6Y2UydHZuRFJzdGMwSXhrZ25ZQmZGRDBoVFVUV1FpVWRYVTRWeHVCcXhwOXRPbkE0ZWhKOA?oc=5"
         }
       ]
     }
@@ -483,7 +568,7 @@
     {
       "datum": "2027-01-27",
       "was": "Zinsentscheid der US-Notenbank (FOMC)",
-      "warum_wichtig": "Laut Polymarket liegt die Wahrscheinlichkeit einer 25-bp-Erhöhung bei 82,5 %."
+      "warum_wichtig": "Polymarket sieht eine Erhöhung um 25 Basispunkte bei 84,5 %."
     },
     {
       "datum": "2027-03-17",
