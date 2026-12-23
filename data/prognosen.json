@@ -322,8 +322,10 @@
       "kriterium": "Reuters- oder AP-Bericht bis 23.12.2026, dass der IWF neue Mittel für die Ukraine genehmigt hat = eingetreten.",
       "begruendung": "Reuters schreibt, der IWF wolle die Mittel am 22. Dezember genehmigen. Abschlag für Verschiebungen oder Berichtslücken.",
       "markt": null,
-      "status": "offen",
-      "verlauf": []
+      "status": "unklar",
+      "verlauf": [],
+      "aufgeloest_am": "2026-12-23",
+      "aufloesung": "In den Rohdaten (Stand 22.12., 11:28 UTC) findet sich keine Reuters- oder AP-Meldung zu einer IWF-Entscheidung über Ukraine-Mittel; ein Ergebnis ist nicht belegt."
     },
     {
       "id": "p-20261216-2",
@@ -360,6 +362,19 @@
       "bereich": "Konjunktur",
       "kriterium": "Offizielle ifo-Veröffentlichung für Januar 2027 (bis 29.01.2027): Index höher als im Dezember 2026",
       "begruendung": "Reuters und Tagesschau melden den achten Anstieg in Folge, der Euroraum-Einkaufsmanagerindex fiel laut Reuters aber auf ein Sechsmonatstief; Momentum und Bremsfaktoren halten sich die Waage.",
+      "status": "offen",
+      "verlauf": []
+    },
+    {
+      "id": "p-20261223-1",
+      "erstellt": "2026-12-23",
+      "faellig": "2027-01-31",
+      "frage": "Kündigt China bis zum 31.01.2027 offiziell konkrete Gegenmaßnahmen gegen die neuen US-Chip-Exportkontrollen an?",
+      "wahrscheinlichkeit": 0.4,
+      "bereich": "Geopolitik",
+      "kriterium": "Reuters- oder AP-Bericht bis 31.01.2027, dass Chinas Regierung oder Handelsministerium konkrete Maßnahmen (z. B. Zölle, Exportbeschränkungen, Sanktionen gegen Unternehmen) als Reaktion auf das US-Gesetz verhängt oder offiziell angekündigt hat = eingetreten.",
+      "begruendung": "Peking droht laut BBC und AP mit Gegenmaßnahmen und bestellte laut Reuters/FT Chiphersteller ein; MarketWatch verweist aber darauf, dass China möglicherweise abwartet. Eine bloße Warnung zählt nicht.",
+      "markt": null,
       "status": "offen",
       "verlauf": []
     }
