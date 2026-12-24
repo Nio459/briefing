@@ -26,6 +26,11 @@
           "datum": "2026-12-20",
           "wahrscheinlichkeit": 0.7,
           "grund": "Polymarket sieht eine 25-bp-Erhöhung bei 82,5 %; EZB und Bank of Japan haben zuletzt erhöht (Handelsblatt). Ich bleibe deutlich unter dem Markt (Abstand 12 Punkte), da der Termin über fünf Wochen entfernt ist."
+        },
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.74,
+          "grund": "Polymarket sieht eine 25-bp-Anhebung bei 84,5 %; US10Y bei 5,02 %, der Dollar nahe einem 21-Monats-Hoch (Reuters). Ich bleibe unter dem Markt, da der Termin über einen Monat entfernt ist."
         }
       ]
     },
@@ -63,6 +68,11 @@
           "datum": "2026-12-20",
           "wahrscheinlichkeit": 0.62,
           "grund": "Der DAX schloss laut Kursdaten bei 25.464,88 (Tag +1,15 %), gut 1,8 % über der Schwelle."
+        },
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.72,
+          "grund": "Der DAX schloss laut Kursdaten bei 26.294,26 (Tag +1,4 %), gut 5 % über der Schwelle."
         }
       ]
     },
@@ -173,7 +183,13 @@
       "kriterium": "Schlusskurs EUR/USD am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 1,0700 = eingetreten.",
       "begruendung": "EUR/USD steht bei 1,0784 (Woche +0,21 %, Monat -0,39 %); die Schwelle liegt etwa 0,8 % darunter, bei einer Zinswende-Debatte in USA und Großbritannien ist die Richtung offen.",
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.5,
+          "grund": "EUR/USD liegt laut Kursdaten bei 1,0681, knapp unter der Schwelle von 1,0700; der Dollar notiert nahe einem 21-Monats-Hoch (Reuters)."
+        }
+      ]
     },
     {
       "id": "p-20261212-3",
@@ -185,7 +201,13 @@
       "kriterium": "Schlusskurs VIX am 08.01.2027 laut Kursdaten (Abschnitt KURSE) unter 25,00 = eingetreten.",
       "begruendung": "Der VIX liegt bei 23,41 (Monat +33,9 %) und fiel am Freitag um 10,75 %; Zins- und KI-Sorgen können ihn aber wieder über 25 treiben.",
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.8,
+          "grund": "Der VIX liegt laut Kursdaten bei 17,27, deutlich unter der Schwelle von 25."
+        }
+      ]
     },
     {
       "id": "p-20261213-1",
@@ -197,7 +219,13 @@
       "kriterium": "Schlusskurs S&P 500 am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 7.000 = eingetreten.",
       "begruendung": "Der S&P 500 steht bei 7.066 (Woche -3,2 %, Monat -7,3 %); die Schwelle liegt rund 1 % darunter, bei hohem VIX (23,3) und Zinssorgen ist die Richtung offen.",
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.72,
+          "grund": "Der S&P 500 schloss laut Kursdaten bei 7.318,07, etwa 4,5 % über der Schwelle; Risiko: Tag -0,4 %, Chipwerte unter Druck."
+        }
+      ]
     },
     {
       "id": "p-20261213-2",
@@ -209,7 +237,13 @@
       "kriterium": "Schlusskurs Gold am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 3.700 USD = eingetreten.",
       "begruendung": "Gold steht bei 3.753 USD (Woche -0,8 %, Monat -6,2 %); die Schwelle liegt etwa 1,4 % darunter, bei gleichzeitig steigenden Zinserwartungen.",
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.38,
+          "grund": "Gold steht laut Kursdaten bei 3.623,2 und damit rund 2 % unter der Schwelle von 3.700."
+        }
+      ]
     },
     {
       "id": "p-20261213-3",
@@ -221,7 +255,13 @@
       "kriterium": "Schlusswert Rendite Bundesanleihe 10 J. am 15.01.2027 laut Kursdaten (Abschnitt KURSE) über 3,00 % = eingetreten.",
       "begruendung": "Die Rendite liegt bei 3,12 % (Woche -11,4 Basispunkte, Monat -25,6); die Schwelle liegt 12 Basispunkte darunter, der Abwärtstrend der letzten Wochen birgt aber Risiko.",
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.8,
+          "grund": "Die 10-jährige Bundesanleihe rentiert laut Kursdaten bei 3,25 %, 25 Basispunkte über der Schwelle."
+        }
+      ]
     },
     {
       "id": "p-20261214-1",
@@ -234,7 +274,13 @@
       "begruendung": "Der Euro Stoxx 50 steht bei 6.075 (Woche -2,0 %, Monat -5,1 %); die Schwelle liegt rund 1,2 % darunter. Zinssorgen und der Abwärtstrend sprechen gegen, der Abstand und die Jahresbilanz (+4,9 %) dafür.",
       "markt": null,
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.72,
+          "grund": "Der Euro Stoxx 50 liegt laut Kursdaten bei 6.237,55, knapp 4 % über der Schwelle."
+        }
+      ]
     },
     {
       "id": "p-20261214-2",
@@ -247,7 +293,13 @@
       "begruendung": "Bitcoin steht bei 47.952 USD (Monat -20,5 %); die Schwelle liegt rund 17 % darunter. Wegen der hohen Schwankung und des Abwärtstrends nur moderate Wahrscheinlichkeit.",
       "markt": null,
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.8,
+          "grund": "Bitcoin liegt laut Kursdaten bei 47.206 US-Dollar, rund 18 % über der Schwelle; hohe Volatilität bleibt (Monat -22 %)."
+        }
+      ]
     },
     {
       "id": "p-20261214-3",
@@ -260,7 +312,13 @@
       "begruendung": "Nvidia steht bei 127,53 USD (Woche -8,1 %, Monat -26,6 %); die Schwelle liegt rund 6 % darunter. Die Krisenmeldungen (AP, CNBC) und die hohe Volatilität sprechen für ein knappes Ergebnis.",
       "markt": null,
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.58,
+          "grund": "Nvidia schloss bei 134,93 US-Dollar (Tag -4,6 %), rund 12 % über der Schwelle; S&P-Herabstufung (Reuters) und Exportkontrollen erhöhen die Unsicherheit."
+        }
+      ]
     },
     {
       "id": "p-20261215-1",
@@ -273,7 +331,13 @@
       "begruendung": "Die Rendite liegt bei 4,849 % (Woche -17,3 Basispunkte, Monat -25,4); die Schwelle liegt nur rund 5 Basispunkte darunter. Fed-Vertreter sprechen laut Reuters über Erhöhungen, die Rendite fiel zuletzt aber.",
       "markt": null,
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.68,
+          "grund": "Die 10-jährige US-Rendite liegt laut Kursdaten bei 5,02 %, 22 Basispunkte über der Schwelle."
+        }
+      ]
     },
     {
       "id": "p-20261215-2",
@@ -351,7 +415,13 @@
       "begruendung": "ASML steht bei 1.243,8 EUR (Tag +3,88 %, Woche +1,70 %, Monat -4,81 %); die Schwelle liegt rund 3,5 % darunter. CNBC berichtet über einen Streit um Exportkontrollen, Zinssorgen belasten Technologiewerte; der Abstand spricht leicht für ein Ergebnis über der Schwelle.",
       "markt": null,
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-24",
+          "wahrscheinlichkeit": 0.66,
+          "grund": "ASML schloss laut Kursdaten bei 1.258,6 €, knapp 5 % über der Schwelle; US-Exportkontrollen sind ein Risiko (Tagesschau)."
+        }
+      ]
     },
     {
       "id": "p-20261218-1",

@@ -1,42 +1,45 @@
 {
-  "datum": "2026-12-23",
+  "datum": "2026-12-24",
   "kurzfassung": [
-    "Der US-Kongress hat strengere Exportkontrollen für KI-Chips nach China beschlossen; China droht mit Gegenmaßnahmen, Nvidia und ASML standen unter Druck.",
-    "Im Nahen Osten meldet Iran neue Angriffe auf US-Ziele in Kuwait, Trump trifft den neuen israelischen Premier Eisenkot.",
-    "Die Ukraine griff die Krim-Brücke an; in Polen und Serbien beschäftigen Sabotageverdachtsfälle die Behörden.",
-    "An den Börsen setzte sich die Erholung fort: Wall Street schloss den vierten Tag in Folge im Plus, der DAX liegt bei 25.982 Punkten. Die US-Inflationsdaten dieser Woche gelten als nächster Prüfstein, die 10-jährige US-Rendite liegt bei 5,02 %."
+    "Der US-Kongress hat strengere Exportkontrollen für KI-Chips nach China beschlossen; Peking und die EU kritisieren das Gesetz, Reuters berichtet über erwogene chinesische Exportbeschränkungen bei Seltenen Erden.",
+    "Der neue israelische Premier Eisenkot traf Trump in Florida; beide haben laut Trump keine unmittelbaren Pläne für weitere Militäraktionen gegen Iran. Russland griff die Ukraine kurz vor der Weihnachts-Waffenruhe mit Raketen an.",
+    "Die Börsen sind gespalten: Der Nasdaq 100 gab zuletzt 1,33 % nach (Nvidia -4,6 %, AMD -5,8 %), während der DAX die Weihnachtsrally fortsetzt und laut Handelsblatt über 26.000 Punkte stieg.",
+    "Die US-Inflationsdaten gelten als nächster Prüfstein; die 10-jährige US-Rendite liegt bei 5,02 %, der Dollar nahe einem 21-Monats-Hoch, Brent fiel um 3,6 % auf 90,56 US-Dollar."
   ],
   "themen": [
     {
-      "titel": "KI-Chips: US-Kongress beschließt Exportkontrollen, China droht mit Gegenmaßnahmen",
+      "titel": "KI-Chips: US-Kongress beschließt Exportkontrollen, China und EU protestieren",
       "region": "Global",
-      "lage": "Der US-Kongress hat Beschränkungen für den Export leistungsstarker KI-Chips nach China verabschiedet, laut BBC im Gefolge des Nvidia-Skandals. Chinas Handelsministerium und die EU-Kommission kritisierten das Gesetz; Peking kündigte Gegenmaßnahmen an, falls die USA fortfahren (BBC, AP, Tagesschau). Laut Reuters/FT bestellte China Chiphersteller ein. Asiens Börsen gaben nach, Nvidia und ASML fielen laut MarketWatch vorbörslich; ASML hält laut Reuters an seinen Ausbauplänen fest.",
+      "lage": "Der US-Kongress hat ein Gesetz zur Beschränkung von KI-Chip-Exporten nach China verabschiedet. Trump warnte laut MarketWatch vor einem „großangelegten Handelskrieg“ und ließ auf die Frage, ob er unterschreibt, laut Reuters offen: „We'll see“. Chinas Handelsministerium kündigte laut BBC und AP Gegenmaßnahmen an; die EU und die Niederlande lehnen die Regeln laut AP und BBC ab. Reuters berichtet exklusiv, China erwäge weitergehende Exportbeschränkungen für Seltene Erden. Tagesschau sieht vor allem ASML und deutsche Zulieferer betroffen; die BBC verweist auf Schlupflöcher, die die Durchsetzung erschweren könnten.",
       "trend": "verschaerft",
-      "einschaetzung": "Das Gesetz dürfte vor allem Chip-Ausrüster und KI-Chip-Hersteller mit hohem China-Anteil belasten. Risiko: Eine chinesische Gegenreaktion, etwa bei Rohstoffen oder Marktzugang, könnte den Konflikt ausweiten; MarketWatch verweist dagegen darauf, dass Peking auch abwarten könnte.",
+      "einschaetzung": "Das Gesetz dürfte vor allem Chip-Ausrüster und KI-Chip-Hersteller mit hohem China-Geschäft belasten. Risiko: Eine chinesische Gegenreaktion bei Seltenen Erden könnte Lieferketten treffen; ob Trump unterschreibt, ist offen.",
       "markt": {
         "betroffen": [
-          "Halbleiter",
-          "KI-Infrastruktur",
-          "Chip-Ausrüster (Europa/Niederlande)"
+          "KI-Chips",
+          "Halbleiterausrüster",
+          "Seltene Erden",
+          "europäische Zulieferer"
         ],
         "richtung": "negativ",
-        "erklaerung": "Strengere Exportregeln schränken Absatzmärkte für Chipkonzerne ein und erhöhen die Gefahr von Gegenmaßnahmen; das belastet Halbleiterwerte, während Wettbewerber wie Intel laut Reuters von China-Zusagen profitieren."
+        "erklaerung": "Strengere Ausfuhrregeln können Umsätze mit China einschränken (Reuters: Ausrüster mit Umsatzrisiken); Gegenmaßnahmen könnten Rohstoffe verteuern."
       },
       "werte": [
         "NVDA",
+        "AMD",
+        "TSM",
         "ASML",
-        "TSM"
+        "MU"
       ],
       "quellen": [
         {
-          "name": "BBC",
-          "titel": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          "name": "MarketWatch",
+          "titel": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+          "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories"
         },
         {
-          "name": "Tagesschau",
-          "titel": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-          "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
+          "name": "Reuters",
+          "titel": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5"
         },
         {
           "name": "AP",
@@ -44,266 +47,231 @@
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5"
         },
         {
-          "name": "MarketWatch",
-          "titel": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-          "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
+          "name": "BBC",
+          "titel": "China and EU criticise US move to restrict AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Reuters",
-          "titel": "China summons chipmakers over threat from new US export controls, FT reports",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5"
+          "titel": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "US-Exportkontrollen sollen auch Europäer treffen",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html"
+        },
+        {
+          "name": "AP",
+          "titel": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5"
         }
       ]
     },
     {
-      "titel": "Nahost: Iran meldet neue Angriffe auf US-Ziele in Kuwait, Trump trifft Israels Premier Eisenkot",
+      "titel": "Nahost: Eisenkot trifft Trump, Iran-Waffenruhe im Fokus",
       "region": "Nahost",
-      "lage": "Iran meldet laut Tagesschau und Reuters erneute Angriffe auf US-Ziele in Kuwait; die Revolutionsgarden sprechen von einem Treffer auf ein Patriot-System. Irans Sicherheitschef kündigt laut Reuters Rache für „voreilige Tötungen“ an. Trump trifft in Florida erstmals den neuen israelischen Premier Eisenkot; auf der Agenda stehen laut Reuters und AP Iran, Gaza und Syrien. Laut BBC wurden bei israelischen Angriffen in Gaza sieben Menschen getötet. Iran schloss wegen Energieknappheit Schulen und Behörden (Tagesschau).",
-      "trend": "verschaerft",
-      "einschaetzung": "Die Angriffe und Racheankündigungen erhöhen das Risiko, dass die Waffenruhe zwischen den USA und Iran brüchig wird; Polymarket sieht ihr Fortbestehen bis 25.12. bei 85,5 % (−5,0 Punkte). Das Treffen Trump–Eisenkot könnte die Linie gegenüber Iran und Gaza klären.",
+      "lage": "Israels neuer Premier Eisenkot wurde von Trump in Florida empfangen und nannte ihn laut BBC den „besten Freund Israels“. Trump sagte laut AP, BBC und Tagesschau, es gebe „keine unmittelbaren Pläne“ für neue Militäraktionen gegen Iran. Laut Reuters stimmte Israel einem Dialog mit Syrien zu. Im Libanon verschärft die Hisbollah laut Reuters ihre Proteste gegen die Regierung; DW meldet, der Gaza-Friedensprozess stocke. Auf Polymarket liegt die Wahrscheinlichkeit, dass die US-Iran-Waffenruhe bis 31.12. hält, bei 76 %.",
+      "trend": "stabil",
+      "einschaetzung": "Die Signale gegen neue Angriffe dürften kurzfristig das Ölrisiko dämpfen. Risiko: Der Prognosemarkt sieht die Waffenruhe über den Jahreswechsel hinaus deutlich unsicherer, und Libanon und Gaza bleiben Konfliktherde.",
       "markt": {
         "betroffen": [
-          "Rohöl",
+          "Öl",
           "Rüstung",
           "Gold"
         ],
-        "richtung": "gemischt",
-        "erklaerung": "Eine Eskalation könnte die Ölpreise stützen (Brent laut Kursdaten +8,07 % in der Woche) und Rüstungswerte begünstigen, während Energie-importierende Branchen belastet würden."
+        "richtung": "unklar",
+        "erklaerung": "Weniger Eskalationsangst kann den Ölpreis drücken (Brent -3,6 % am Tag), bleibt aber abhängig von der Haltbarkeit der Waffenruhe."
       },
       "werte": [
         "BRENT",
-        "GOLD",
-        "RHM"
+        "GOLD"
       ],
       "quellen": [
         {
-          "name": "Tagesschau",
-          "titel": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-          "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Iran's security chief promises revenge for 'hasty assassinations'",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNSeXJXMWdsTjN0TzFoZnR5Mm03b2txME8tc05RLVhia1BSMEF5ZlNuZVZoMC10WndCeHFaZjZvQnJ2OHZZRmRsdUhxN3ZmNTlCelo4RDhCWDI3T3JqNkhOc2xNTU5BV1BqeVIzZkI3dUVzVFd5MHp4M1pJRTdla0hBV0w4S1NIODJvNGhsdGVpcWhrREg3eGtQVzZud01QOEpWd0E1NWhhazNLT3RtSjln?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5"
+          "name": "BBC",
+          "titel": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "AP",
-          "titel": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+          "titel": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
         },
         {
-          "name": "BBC",
-          "titel": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-          "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "titel": "Russland–Ukraine: Angriff auf Krim-Brücke, Sabotage-Verdacht in Europa",
-      "region": "Osteuropa",
-      "lage": "Nach einem ukrainischen Angriff auf die Krim-Brücke wurde der Zugverkehr laut AP, Tagesschau und BBC unterbrochen und nach etwa einem Tag wieder aufgenommen. Russland meldet laut Reuters Treffer auf eine Brücke und Frachtschiffe in Saporischschja. In Polen wurden laut Tagesschau vier mutmaßliche Agenten festgenommen, die Brandanschläge für das russische Militär geplant haben sollen. Zur Explosion in einer serbischen Sprengstofffabrik unterstützt Eurojust laut BBC die Ermittlungen; Tagesschau berichtet von Hinweisen auf eine mögliche russische Beteiligung.",
-      "trend": "verschaerft",
-      "einschaetzung": "Die Angriffe auf Infrastruktur und die Sabotagefälle dürften die Sicherheitslage in Europa weiter in den Vordergrund rücken. Risiko: Die Hinweise in Serbien sind laut Berichten noch nicht bestätigt; belastbare Ergebnisse liegen erst nach den Ermittlungen vor.",
-      "markt": {
-        "betroffen": [
-          "Rüstung",
-          "Versicherungen",
-          "europäische Aktien"
-        ],
-        "richtung": "unklar",
-        "erklaerung": "Anhaltende Kämpfe und Sabotageverdacht stützen die Nachfrage nach Verteidigungsgütern, erhöhen aber Risikoprämien für europäische Märkte; ein Ende des Krieges wäre für Rüstungswerte ein Gegenwind."
-      },
-      "werte": [
-        "RHM",
-        "AIR"
-      ],
-      "quellen": [
-        {
-          "name": "AP",
-          "titel": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV09MTUpsalZSR1lPeWlqcE5laVdDdHppZHBxTGM2cmlqNllPSEJpWUtzTkEzSjlLbzZ0MmNVRi12eEJMR0dzQ18zdmNlcEJXTHA3amlqcVN2WEhNWEJOd0x3dldSOHJMOEdjSTVwOV9ZMVRvMERXajlEZlRTVm9iTURTZ0VFRjZmUkRvTDVlZUtfQmFrb2tLT3F6R3pldjJZNXc?oc=5"
-        },
-        {
           "name": "Tagesschau",
-          "titel": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
-          "link": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html"
+          "titel": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+          "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
         },
         {
           "name": "BBC",
-          "titel": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          "titel": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Reuters",
-          "titel": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVFXOEp5RWUzT3N1Y2hnb0xYclI4SThIaTVyVzBjdHJ5SEhyLTZ4NjhFNmJ4UGxrdm9hZG94ejl0Umg1SUM4dzdTRzZfNWE3S29ScGRQaWR3bkhHNWpHY0FWX2JpM2VTcVUtZFFDYVlkT3VTdXBldnpBSTFWS0h3U1l2UDh3MW10eU9tNVdHZk5LUGJMemJVQnlwdy1ZN0RtY05tazhoWlBIY2hla2YtYkFRZEZjc3M?oc=5"
+          "titel": "Israel agrees to Syria dialogue, PM says after meeting Trump",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5"
         },
         {
-          "name": "Tagesschau",
-          "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-          "link": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
+          "name": "Reuters",
+          "titel": "Hezbollah steps up anti-government protests in Lebanon",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5"
         },
         {
-          "name": "BBC",
-          "titel": "European investigators to help Serbia establish cause of deadly explosion",
-          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+          "name": "DW",
+          "titel": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+          "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-xml-mrss"
         }
       ]
     },
     {
-      "titel": "Zinsen: US-Inflationsdaten in dieser Woche, US-Rendite über 5 %",
+      "titel": "Russland–Ukraine: Raketenangriffe vor der Weihnachts-Waffenruhe",
+      "region": "Osteuropa",
+      "lage": "Russland griff die Ukraine laut Reuters und BBC Stunden vor der geplanten Weihnachts-Waffenruhe mit Raketen an; die BBC meldet mindestens 10 Tote, darunter in Saporischschja, und Stromausfälle in Kiew. DW erörtert, ob die befristete Feuerpause (Weihnachten, Neujahr, orthodoxes Weihnachten) zu einer längeren Waffenruhe führen könnte. Der IWF warnt laut Reuters trotz 1,6 Mrd. US-Dollar Finanzierung vor der ukrainischen Schuldenlage. Laut Handelsblatt sinkt Russlands Ölförderung 2026 auf den niedrigsten Stand seit 17 Jahren.",
+      "trend": "stabil",
+      "einschaetzung": "Eine kurze Waffenruhe dürfte die Märkte kaum bewegen; ein belastbarer Waffenstillstand wäre eher ein langfristiges Szenario. Auf Polymarket liegt eine dauerhafte Waffenruhe bis 31.03.2027 bei 15,5 %.",
+      "markt": {
+        "betroffen": [
+          "Rüstung",
+          "Energie",
+          "europäische Aktien"
+        ],
+        "richtung": "unklar",
+        "erklaerung": "Fortgesetzte Kämpfe stützen Verteidigungsausgaben in Europa; eine echte Waffenruhe könnte Rüstungswerte belasten und Energiepreise sowie europäische Konjunkturerwartungen entlasten."
+      },
+      "werte": [
+        "RHM",
+        "BRENT"
+      ],
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "titel": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "name": "Reuters",
+          "titel": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Rohstoff: Russlands Ölförderung sinkt 2026 auf niedrigsten Stand seit 17 Jahren",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/rohstoff-russlands-oelfoerderung-sinkt-auf-niedrigsten-stand-seit-17-jahren/100279969.html"
+        }
+      ]
+    },
+    {
+      "titel": "Zinsen und Inflation: US-Rendite über 5 %, Dollar stark, Inflationsdaten im Blick",
       "region": "USA",
-      "lage": "Reuters berichtet, Gold gebe vor den US-Inflationsdaten nach und der Dollar festige sich; der Euro erhole sich vor dem „Inflationswert dieser Woche“. Die Rendite 10-jähriger US-Anleihen liegt laut Kursdaten bei 5,018 % (Woche +15,9 Basispunkte), die der Bundesanleihe bei 3,230 %. Polymarket sieht eine Fed-Zinserhöhung um 25 Basispunkte im Januar bei 84,5 %. Laut Reuters erreichte der Lohn, den Arbeitnehmer für einen neuen Job verlangen, laut NY-Fed-Umfrage einen Rekord; EZB-Vertreterin Santos Pereira sieht Zweitrundeneffekte der Inflation als begrenzt. US-Behörden stoppen laut Handelsblatt die geplante Lockerung der Liquiditätsregeln für Banken.",
-      "trend": "verschaerft",
-      "einschaetzung": "Dürfte die Inflationszahl über den Erwartungen liegen, könnte das die Zinssorgen verstärken und Wachstumswerte belasten; ein schwächerer Wert könnte die Rendite dämpfen. Risiko: Die hohen Renditen erhöhen auch die Finanzierungskosten für Unternehmen und Staaten.",
+      "lage": "Die Rendite der 10-jährigen US-Anleihe liegt laut Kursdaten bei 5,02 % (seit Jahresbeginn +87 Basispunkte). Der Dollar notiert laut Reuters nahe einem 21-Monats-Hoch vor den finalen US-Inflationsdaten des Jahres; laut AP ist das US-Verbrauchervertrauen nach dem Wahl-Anstieg wieder gefallen. Die Bank of Japan will laut Reuters (Oktober-Protokoll) weiter erhöhen. Auf Polymarket liegt die Wahrscheinlichkeit einer 25-bp-Anhebung der Fed im Januar bei 84,5 %; das Handelsblatt nennt KI-Blasenrisiko und höhere Zinsen als Themen für 2027.",
+      "trend": "stabil",
+      "einschaetzung": "Hohe Renditen dürften besonders hoch bewertete Wachstumswerte belasten. Risiko: Überraschend hohe Inflationsdaten könnten die Erwartung weiterer Zinserhöhungen verstärken; schwächere Daten könnten sie dämpfen.",
       "markt": {
         "betroffen": [
           "US-Staatsanleihen",
-          "Gold",
           "Wachstumsaktien",
+          "US-Dollar",
           "Banken"
         ],
         "richtung": "negativ",
-        "erklaerung": "Höhere Zinsen verteuern Kredite und senken den Barwert künftiger Gewinne; das belastet langlaufende Aktien und Gold, während der Dollar tendenziell stützt."
+        "erklaerung": "Höhere Zinsen erhöhen die Diskontierung künftiger Gewinne und stützen den Dollar, was Wachstumswerte und Rohstoffe in Dollar belasten kann."
       },
       "werte": [
         "US10Y",
         "US2Y",
-        "DE10Y",
-        "GOLD",
-        "EURUSD"
+        "EURUSD",
+        "JPM"
       ],
       "quellen": [
         {
           "name": "Reuters",
-          "titel": "Gold extends losses as dollar firms ahead of US inflation data",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
+          "titel": "Dollar holds near 21-month high ahead of final US inflation reading of the year",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5"
         },
         {
           "name": "Reuters",
-          "titel": "Euro finds small relief ahead of this week's US inflation print",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5"
+          "titel": "Global shares rise ahead of US inflation data as AI doubts linger",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
         },
-        {
-          "name": "Reuters",
-          "titel": "NY Fed survey finds wage needed to accept new job at record high",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUY4Ym9VM1FQNWpueXRCZXlaSExORWRnbDJWaGdGMjVscG9iUlpKOHU1d2Q4QkowbTdtdUVZMm5ycWFvS0NyNzN2aWJRVXNwTXVfUmd5cWFHMXZVTDJHaS0xV2pJNTctMTYweEZwOE5wZlM4dmY2UldLc0Y2eDdoWnc0WTlBRy1DREViOGZoeWw5WXRqSldYeFpvanNhT1ZYVVgzMHhSS193aVEtdXc?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "ECB's Santos Pereira says inflation's second-round effects are contained",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdTJzM21GZHJoRUdwMVZVYnpubkR5RWlZbUZ6TEdlRC1pU29qT3o5ekswYlVET21SVDYwS2lHc2xYaGRjTm1HSExHdnpHVWxaQjZweUZWS2hZSk5IM0ctY2ctUE0tdjNQRkdGSVV2U3FISl84V2JtWHVRMGViYm45N1pXaFVVcDRyQnRTOGdnVG9xT1k0UWg1S0tqUFgzclF4QVp6dFVEM25YWHRBa0ZHaTh3RDZ2QkRlUlBVMEJ3?oc=5"
-        },
-        {
-          "name": "Handelsblatt",
-          "titel": "US-Banken: US-Behörden stoppen geplante Lockerung von Liquiditätsregeln",
-          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/us-banken-us-behoerden-stoppen-geplante-lockerung-von-liquiditaetsregeln/100279462.html"
-        }
-      ]
-    },
-    {
-      "titel": "Aktienmärkte: Wall Street und DAX setzen Erholung vor Weihnachten fort",
-      "region": "Global",
-      "lage": "Wall Street schloss laut AP und Handelsblatt zum vierten Mal in Folge im Plus, die längste Gewinnserie seit Oktober. Der DAX stieg laut Tagesschau und Handelsblatt zeitweise über 26.000 Punkte; laut Kursdaten steht er bei 25.982 (Tag +0,76 %), der S&P 500 bei 7.349 (Tag +0,66 %) und der VIX bei 17,74. Reuters führt die Gewinne in Europa auf Rüstungs- und Autowerte zurück. Laut MarketWatch sehen Citi-Strategen Spielraum, bemängeln aber nachlassende Gewinnrevisionen; laut Handelsblatt rechnen 19 von 20 Instituten 2027 mit einem steigenden DAX, eine Bank mit einem Rückgang um 13 %.",
-      "trend": "entspannt",
-      "einschaetzung": "Die Jahresendrally könnte sich fortsetzen, bleibt aber von den Inflationsdaten und der Chip-Debatte abhängig. Risiko: Bei dünnem Handel zwischen den Feiertagen können schon einzelne Meldungen größere Ausschläge auslösen.",
-      "markt": {
-        "betroffen": [
-          "US-Aktien",
-          "DAX",
-          "Euro Stoxx 50"
-        ],
-        "richtung": "positiv",
-        "erklaerung": "Sinkende Schwankung (VIX deutlich unter dem Stand von vor einem Monat) und die Gewinnserie stützen die Stimmung; die Gegenrisiken liegen bei Zinsen und KI-Regulierung."
-      },
-      "werte": [
-        "SPX",
-        "DAX",
-        "VIX"
-      ],
-      "quellen": [
         {
           "name": "AP",
-          "titel": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5"
-        },
-        {
-          "name": "Handelsblatt",
-          "titel": "US-Börsen: Wall Street schließt im Plus – Hoffnung auf eine Jahresendrally lebt",
-          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-plus-hoffnung-auf-jahresendrally/100279483.html"
-        },
-        {
-          "name": "Tagesschau",
-          "titel": "Marktbericht: Klares Plus zum Wochenstart",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html"
+          "titel": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHJiMmFjYnUzalZXbHR4U1ZsN0tDVUVOYVZkOUJLNXAxTURvdGZ1NzJraVdKbjRQNGJ6ZF9MbDdLQmZXNXFUMDZSZldnZEMyOVBJRjY2V1M2MkhDN3czbHc3TU5fQUU5UV82MUhTRWE3U21qclFzazd6NXZ6VFVzTFE5aXFsVy12cjdnN3llZFpWNEZpbmtqd0trOWVTQW5KSmVJbQ?oc=5"
         },
         {
           "name": "Reuters",
-          "titel": "European shares rise buoyed by defence, auto firms",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVV5SkRXakRYSzExbnNxQlZzalpxWlVCeGZMYzM2LXpISTdwZTFIemx5NjN6UUt1UmFTTVF1SVpfejdDdktGelM1dXNveXQ0UzZEX0pQcnF0SC11MkxtNDk2YXd1clIyRVZnV2pRNFd1WFpjWWJYRll5bFY5UUZYZzFMcmFhX3Z2Sk1QaVFhTTNHWnlqWjhwYU1yOUI?oc=5"
+          "titel": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Märkte Insight: Zwei Trends, die das kommende Börsenjahr prägen werden",
+          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/aktienmarkt-zwei-trends-die-das-kommende-boersenjahr-praegen-werden/100279072.html"
         },
         {
           "name": "MarketWatch",
-          "titel": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
-          "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories"
+          "titel": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+          "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories"
         }
       ]
     },
     {
-      "titel": "Deutschland: VW-Warnstreiks ab Januar, Stellenabbau, Commerzbank-Spitze tritt zurück",
+      "titel": "Europa: DAX-Weihnachtsrally, deutsche Immobilienpreise fallen",
       "region": "Europa",
-      "lage": "Die IG Metall will laut Tagesschau und Reuters zum Jahresanfang bei Volkswagen zu Warnstreiks aufrufen; der Konzern nennt sie laut FAZ „unangemessen“. Laut ifo-Institut (Tagesschau) planen Unternehmen weiteren Stellenabbau, vor allem in der Autoindustrie. Im Übernahmekampf mit UniCredit bieten Commerzbank-Chefin Orlopp und drei weitere Vorstände laut Handelsblatt und Tagesschau ihren Rückzug an. Die Deutsche Telekom plant laut Tagesschau eine KI-Gigafactory in Bayern.",
-      "trend": "verschaerft",
-      "einschaetzung": "Ein Arbeitskampf bei VW könnte die Produktion belasten und die ohnehin schwache Stimmung in der Autoindustrie dämpfen. Die Führungswechsel bei der Commerzbank dürften den Weg für die weitere Entwicklung im Übernahmekampf mit UniCredit verändern; der Ausgang ist offen.",
+      "lage": "Der DAX setzte laut Handelsblatt und Tagesschau die Weihnachtsrally fort und stieg über 26.000 Punkte; laut Kursdaten liegt er bei 26.294 Punkten (Tag +1,37 %), der Euro Stoxx 50 bei 6.237,55. Laut Statistischem Bundesamt (Tagesschau, Handelsblatt) fielen die Wohnimmobilienpreise im dritten Quartal erstmals seit zwei Jahren gegenüber dem Vorjahr. Bei Volkswagen kündigt die IG Metall laut Handelsblatt, Reuters und Tagesschau Warnstreiks ab Januar an.",
+      "trend": "stabil",
+      "einschaetzung": "Die Rally am letzten Handelstag vor Weihnachten kann von dünnen Umsätzen geprägt sein. Risiko: Die US-Chipregeln und die Zinsentwicklung könnten Europas Exportwerte im neuen Jahr belasten.",
       "markt": {
         "betroffen": [
-          "Autohersteller",
-          "Banken",
-          "Telekommunikation/KI-Infrastruktur"
+          "DAX",
+          "Autowerte",
+          "Immobilien"
         ],
         "richtung": "gemischt",
-        "erklaerung": "Streiks und Stellenabbau belasten die Autowerte, während Investitionen in KI-Infrastruktur und Bewegung bei Bankübernahmen eigene Impulse setzen."
+        "erklaerung": "Breite Gewinne bei den europäischen Standardwerten stehen Belastungen durch Tarifkonflikt und schwächere Immobilienpreise gegenüber."
       },
       "werte": [
-        "VOW3",
-        "MBG",
-        "DTE"
+        "DAX",
+        "SX5E",
+        "VOW3"
       ],
       "quellen": [
         {
-          "name": "Tagesschau",
-          "titel": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
-          "link": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
+          "name": "Handelsblatt",
+          "titel": "Dax aktuell: Dax setzt Gewinnserie fort – und steigt über 26.000 Punkte",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html"
         },
         {
           "name": "Tagesschau",
-          "titel": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
-          "link": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html"
+          "titel": "Marktbericht: DAX klettert weiter",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Marktbericht: Weihnachtsrally am Aktienmarkt",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html"
         },
         {
           "name": "Handelsblatt",
-          "titel": "Commerzbank: Vorstandschefin Orlopp und drei Vorstände kündigen Rückzug an",
-          "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html"
+          "titel": "Wohnimmobilien: Immobilienpreise in Deutschland fallen erstmals seit zwei Jahren",
+          "link": "https://www.handelsblatt.com/finanzen/immobilien/wohnimmobilien-immobilienpreise-in-deutschland-fallen-erstmals-seit-zwei-jahren/100279919.html"
         },
         {
           "name": "Tagesschau",
-          "titel": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
-          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
-        },
-        {
-          "name": "Tagesschau",
-          "titel": "Telekom plant riesiges KI-Rechenzentrum",
-          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html"
+          "titel": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
+          "link": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html"
         },
         {
           "name": "Reuters",
@@ -311,9 +279,9 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3Bud0N5RGRLaW8tOWlRUnJWbDdubDAzZVQtdjBXbFF5bkFPZDczN3BuTHFQaS1aX1lWNXlCN1R3cm9pLVp3RHR0dWp3RGMzcFpPc3JGd0JoOEhRZ2Z3MlB2b0tvNThqbG5fSXpZQ1oxaDRqSTd5YU9FZkhTUGRZTDh5TzFwMUNzZnd6aDlJaWpjVFUxeXUwSDJNTUdqR1BZX3pkLXlFa19icWwtMGFwcHhIeTl2QmlsZXBZ?oc=5"
         },
         {
-          "name": "FAZ",
-          "titel": "VW kritisiert angekündigte Warnstreiks als „unangemessen“",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEx2ZzY1MXM3WGF0MlByRG16UmhMamJ0UnZmb0t1MXZmdm5kRHpJdHNDb2dhVVpHajNNejdZWkJMUG0ySE53M0JaZ0NLdG9Rd2ZhMjY5a3RndHJ1SnBoaWRITFJ1dFJnR3BIeEk1YW44bUpjTzNjWlJVUURPM0xwcTFiX0lSeXBaUkhCcF9zN1dZcFJ1LWVBTjUyNktaX0RfTVdEb0Q1UWs1U2FvM0MxNUNR?oc=5"
+          "name": "Handelsblatt",
+          "titel": "Ab Januar: VW-Tarifstreit: IG Metall macht Weg für Warnstreiks frei",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc3VmM0VVN3liNmhZQTc2SUhVMWlOSlZ1NlZiQVRZb1dvTmxoVUM3aHpjREluTzFTd3NPSXdUeEM4LXF1eHkwY24ycEl3ekVydVNSMXRsc0pXWUFOZEdUU09qMW1FZ1JWTmRpajBFYlVWVFdjcWpmMXZGVVY0RHFrb1ZzelBfUzE3NjJUV0pvalVxU0RmOFFoTDB5VnNrUDFSV3pIb3FfZk5HQkt2N3ZVZFZOeTB2NExRMzFER2NDVVplejVtN0ducU13?oc=5"
         }
       ]
     }
@@ -321,28 +289,108 @@
   "werte": [
     {
       "id": "NVDA",
-      "notiz": "Laut Kursdaten Tag +0,16 %, Woche +14,42 %, seit Jahresbeginn −24,16 %. Im Fokus stehen die verabschiedeten Exportkontrollen und der Nvidia-Skandal; Reuters berichtet über Aktionärsdruck auf den Verwaltungsrat und über Forderungen von Senatorin Warren nach DOJ-Prüfung der Hugging-Face-Übernahme.",
+      "notiz": "Nvidia fiel am Tag um 4,6 %, nach +13,2 % in der Woche. Laut Reuters stufte S&P die Kreditwürdigkeit um eine Stufe herab (Governance-Bedenken, Exportprüfung); Tagesschau berichtet über ein Übergangsteam für die Nachfolge von CEO Huang nach dessen kurzzeitigem Rücktritt.",
       "quellen": [
         {
           "name": "Reuters",
-          "titel": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5"
-        },
-        {
-          "name": "BBC",
-          "titel": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5"
+          "titel": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5"
         },
         {
           "name": "Reuters",
-          "titel": "Nvidia's troubles spur shareholder push for boardroom changes",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5"
+          "titel": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+        },
+        {
+          "name": "MarketWatch",
+          "titel": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeThTbFlQQkJGMnZ2WXlDNi1LNDJMNzFUSm9EX1JuWktqOUdxZjhUS0EzTEJLNWdZa1otbXRrZ1hpczFaV1I3LTJ4cklUMkVlemhoQV9NU2g0YTMxYl9icTMzVFJDOWJ5ODFpWTZZV0E4RHVCUEhMSEdSS3NocTdPajJnUmNBd0lvbGRpSkdEY2pNMGY0elN1Vkw3TkNIaWFmVi1RVlMxN2prZGcyN0pqZUp0NURFSEFfdWJ6bEtKeWhuUTRCdkJnNlo4NVpUT05z?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "AMD",
+      "notiz": "AMD verlor am Tag 5,8 % (Woche +16,4 %). Eine direkte Nachricht liegt nicht vor; die Bewegung fiel mit dem Kursrückgang der Chipwerte nach dem US-Beschluss zu Exportkontrollen zusammen.",
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5"
+        },
+        {
+          "name": "MarketWatch",
+          "titel": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+          "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories"
+        }
+      ]
+    },
+    {
+      "id": "TSM",
+      "notiz": "TSMC gab am Tag 3,1 % nach (Woche +9,4 %), im Zuge des Rückgangs der Chipwerte nach den neuen US-Exportkontrollen.",
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzFjLWwyM3ZTbXplby1xcHplZV9nUV8tUzNFbUNpbHM0Z3dQVElKcmpKbE5oR1JMWVRyQUY2MjZaZ3J4RE1PNG9lejFiaDNic3NwMjcwbVlfbjMyZFNycVNzcjJJclBfeGxYaVJTN3hLejJaclI2STROQXUzaUMxeVI0eU51bVJSeHFoTHlGeGFBcUtIVzJiSzRuS1Z0REMzaWZybmdUYWFOWmdjVm9aejNYRGs?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "MU",
+      "notiz": "Micron fiel am Tag um 3,3 % (seit Jahresbeginn +171 %). CNBC berichtet über den Kursrückgang; MarketWatch beschreibt Micron als einen der großen Gewinnbringer der USA.",
+      "quellen": [
+        {
+          "name": "CNBC",
+          "titel": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzAyblNUTkVoZGZ2cnp3QzQ4bG5oUk5fakV1REJQU2dEMHpVUXgzRHYtaU8zLVRfQy04MTF6Qk1RN3JycEtJbzRoeGtfMTgzbTlRSEUwQ3FXcGl1bDJvOFhpNTdOb3JVRkVSOVN3d3B1M0padXE5R21qVTdUTXktOFkza2VlX2hTbUFuNkRmR1FsZFRjdDBWR1BaYWIxelJzNDNOU2NHaFpJclNual9FNmRSR3htc2tBLV9sMg?oc=5"
+        },
+        {
+          "name": "MarketWatch",
+          "titel": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXJBNXpBUnlzeUd2NXp3TjAzdGNfZW1OZDhzME1SdFZOYkJDMkNFNUdOVkpGM2ZGQjZRRGpHQjRBd2xscmZaYjBLVkVWMUI3eVkzSWtDbjJJeHVKRUVNczl5WGpoX0sySElPWUYxd0hhNGRPZ3phamdGdE1HV3hhMnhHNDVkeFd2bUtTTlNBUW1lSGJKWVFPRmJSb2hoVDJrMjB6MlkxbjVSMzZkVW9YY3JkUTBmLXh3Znc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "IONQ",
+      "notiz": "IonQ verlor am Tag 9,7 % (Monat +57,8 %, seit Jahresbeginn -27,1 %). Eine konkrete Nachricht liegt in den Rohdaten nicht vor; die Bewegung fiel mit dem Rückgang der Technologiewerte zusammen.",
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Global shares rise ahead of US inflation data as AI doubts linger",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "RGTI",
+      "notiz": "Rigetti fiel am Tag um 10,9 % (Monat +59,1 %, seit Jahresbeginn -48,6 %). Konkrete Nachrichten liegen nicht vor; die Bewegung fiel mit dem schwächeren Technologiesektor zusammen.",
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Global shares rise ahead of US inflation data as AI doubts linger",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
         }
       ]
     },
     {
       "id": "ASML",
-      "notiz": "Laut Kursdaten Tag −2,96 %, Woche +3,49 %. Reuters: ASML hält trotz des neuen US-Gesetzes zu China-Verkäufen an den Ausbauplänen fest; die FAZ berichtet über einen Chip-Streit um China in den Niederlanden (ASML, Nexperia, NXP).",
+      "notiz": "ASML stieg laut Kursdaten um 0,4 %. Laut Reuters hält ASML trotz des US-Gesetzes an Ausbauplänen fest; die FAZ ordnet die Auswirkungen des MATCH Act für ASML und Zeiss ein.",
       "quellen": [
         {
           "name": "Reuters",
@@ -351,24 +399,29 @@
         },
         {
           "name": "FAZ",
-          "titel": "ASML, Nexperia und NXP: Dreifacher Chip-Streit um China in den Niederlanden",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWmNOWVM0RkdzYlFiNEtFVTkzckV3RjFXOXJNYWo0RU44b2RTQ2hXOXczMkxxd2FhMTd1cWs3WXRVQUpaTHJZanJnTUNGS2N6eVFLazhUbzNJTExUM3lYNVM0ejR4MlBObXhreWYycnBMMXkzSk15ZlVqMVVEVWRFR3RXd3dmemNmNzVBbnBMbTJ5YVZiTUx4Nk9fd0dqQ1lqd19ZNXJqR1h2MWpuTVlmSlRFUlRnVHFwcHJhMUtPdWUyamJmQlNyellfckR3Nmk3cHF5Sk56bFdtSUZC?oc=5"
+          "titel": "MATCH Act: Was der neue US-Chipkontrollzwang für Zeiss und ASML bedeutet",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdWx5Y3I3cG8ydUlGeWZTbEh2VXlYdXJNY0ZmT3FyVF90bjFYWTBSb2Y2ZjNkYm1xZVE0NnRQLWNPRUxfSFlKMy1FdGc1cWpDVVZ0Q0hGVXZ5eHFITjllTGh5TFBKaVRvYXNJeDJ6cVJnZ293SzhiMEQ2TFFoeUM4M0w4THUtUHdSU2pRbTRuZ0dKNi15c3FhMHc4N09UVHB2QXVVVWhpOTJwRWxPYjQ4Tl9sbzg3NjZfelBuaVh6dTU1U25paFdTZlpHSE9ZUzNfT2xEc0t6bGN6eTBXTkxEYlJRQ0tKRUU3?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "US-Exportkontrollen sollen auch Europäer treffen",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html"
         }
       ]
     },
     {
       "id": "MSFT",
-      "notiz": "Laut Kursdaten Tag +1,46 %, Woche +7,14 %. Nadella warnt laut Reuters und AP, KI mache Cyberangriffe leichter, und kritisiert die Preise der KI-Labore für Cyberabwehr als „permanente Steuer“ (CNBC/BBC).",
+      "notiz": "Microsoft stieg in der Woche um 8,7 %. CEO Nadella warnt laut Reuters, BBC, CNBC und AP, KI mache Cyberangriffe leichter und erzeuge eine „permanente Steuer“ für Abwehr; Italiens Regulierer prüft Microsoft laut Reuters.",
       "quellen": [
-        {
-          "name": "CNBC",
-          "titel": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXI3SzNoanBqdXBSem5vR0Rtb0ZJaHdyOWtIcmZxNmFCV21mWVNEUTFnaFItejBQX1hjOHhVTnFlbWlfODNKWW9Zd29DcUJGd0xWWTZGZS01VkN1N0hCalhUWi1memRsZVlQYVdiUFpCZThENmdweDFBYWZMSjkxTWNGZ0xFenNzd3Z30gGQAUFVX3lxTE9ZNFpqc0d0UVI1YmtpZ3c0V0k0TFQxVGpYNE4yQy1MRDE2YVI2OGF6YWFHeWtKeXp1U3hRaVdZM19LMDEzcE5QdWVLS2RQLWRQRnU1a056Z2xxYkN2Q1U0bmZ4SG9UX2lSX28zMzRaYlFzNjZteUdRNjJxY09KdUNDb0FLY01aZFdNVllBejd0eg?oc=5"
-        },
         {
           "name": "Reuters",
           "titel": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Tl9Eel9oX3N1dkpxNEI5QnpMV09fSzBFQ1ZaUnhCY1QtZE5XOW1uSXZITk8wdHYtZjFsN3gzenNhRkZXNGsxUnFxcnBCM2pDaE1HdUtRS0RrMUU?oc=5"
         },
         {
           "name": "AP",
@@ -378,8 +431,56 @@
       ]
     },
     {
+      "id": "META",
+      "notiz": "Meta legte in der Woche um 11,3 % zu (Monat +30,5 %). Laut Reuters führt ein Vergleich über 16,8 Mrd. US-Dollar zu Diskussionen über die Mittelverwendung für Jugendliche; Reuters meldet, die Aktie stieg zusammen mit Alphabet an der Wall Street.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa2ZfV0gybVl0V1o4UGNQMTczeUVBeTRzZXFSamxGSFJtdHA1V3JEU3VkaTFHTTF6YVA5ZlJtNktuME1hWW9PX3JicUZWaTlmWTl0SDVjMzBPRGIxZGF1eUFPVjFOdXl1WGZsQ3IzT1h3dHRHY2c0LTVNdktaQ3Q1S1RHNnAxb2R4eEdIdzZ3SGRBcWZHb3NlVUFybjlNME0tV1ZUcWpJZl9IRjlYdUdHQmxndmFzVEh1X1Rj?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "GOOGL",
+      "notiz": "Alphabet stieg in der Woche um 10,4 %. MarketWatch führt dies auf schnelle KI-Produktstarts zurück; Reuters berichtet über eine italienische Prüfung zu KI und Gaming.",
+      "quellen": [
+        {
+          "name": "MarketWatch",
+          "titel": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV2RnZ1FyelBaWDJTNVFZaldTOElTQTIwMzJCa1h5LW43bVNrUnJrX2J4TnpPMUNtcEs4cFR6b0JPLUJWYmhueXhzSk95ekp5Rk1qbkR6MEpoSTRMM3plcnRyd3IxVlQtRHBid09hRy1rajE1VDlzcWFkaUtuT1EwblViVXBsZVpENlViaU1MQWR5eE1oZkMzZGpWT2NOWGNZcnN6VE16YXVzZFNhQUU0?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "RHM",
+      "notiz": "Rheinmetall stieg am Tag um 1,2 % (seit Jahresbeginn -48,4 %). Laut Handelsblatt liefert Rheinmetall der Schweizer Armee ein Flugabwehrsystem und erhielt einen Auftrag in dreistelliger Millionenhöhe.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "titel": "Verteidigung: Rheinmetall liefert Schweizer Armee Flugabwehrsystem",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1BEUm9WdDB1WFdMNU9YdVkzVDhUZllCRkdqMjdzOExVS3dYWFpGZ0hEVFBueVpBSTB3bFlxNm94cHpmSVlMZE9vQ0g4cjVMYW5mR0VsTDdMbnYyaU1pMHFWRzdGYTdjZTZlTmxUWnhtVnZmWHBUN3pWWEpqZTZGU3ZtUXRsZWZpbVF0dVh2Szh3ZXktd2Y3RlBxd0lfeFlJSVd2NWg0WEVRZkdYVFNXLURsd1BBZ0ttR1pBd1BqSGF2NlQwNDRMeQ?oc=5"
+        },
+        {
+          "name": "FAZ",
+          "titel": "Rheinmetall liefert Schweizer Armee Flugabwehrsystem",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVTJWbFJpWWcwcWNWS3dSVEp2VEN0Vl8taFJRYTU2MVc1MEt6WGR4UHpBN3h6THZyLWZMRkttWjg0MU00NW1rdnh5dHhJekRQVWNtcVFMZ1JtRVVpTC1MSzl0LUdlMzZMRWdMb3phdGt6TThzWkVFWVhGMnZxMExtQkpZemhjaEcwYU1HUEpUeUlxT2pHNzVXLVA3cS04WXhOZlVaY05zS3ktYVhS?oc=5"
+        }
+      ]
+    },
+    {
       "id": "VOW3",
-      "notiz": "Laut Kursdaten Tag +2,08 %, seit Jahresbeginn −33,66 %. Die IG Metall will zum Jahresanfang zu Warnstreiks aufrufen (Handelsblatt, Reuters, Tagesschau); VW nennt sie laut FAZ unangemessen.",
+      "notiz": "Volkswagen stieg um 1,0 %. Die IG Metall will laut Handelsblatt und Reuters ab Januar Warnstreiks organisieren; VW nennt sie laut FAZ „unangemessen“.",
       "quellen": [
         {
           "name": "Handelsblatt",
@@ -399,220 +500,118 @@
       ]
     },
     {
-      "id": "RHM",
-      "notiz": "Laut Kursdaten Tag +0,27 %. Rheinmetall liefert laut Handelsblatt und FAZ ein Flugabwehrsystem an die Schweizer Armee und erhielt einen Auftrag in dreistelliger Millionenhöhe.",
+      "id": "AVGO",
+      "notiz": "Broadcom fiel am Tag um 2,7 % (Woche +11,1 %). CNBC nennt Broadcom und Microsoft unter den Top-Tech-Favoriten der Wall Street für 2027.",
       "quellen": [
         {
-          "name": "FAZ",
-          "titel": "Rheinmetall liefert Schweizer Armee Flugabwehrsystem",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVTJWbFJpWWcwcWNWS3dSVEp2VEN0Vl8taFJRYTU2MVc1MEt6WGR4UHpBN3h6THZyLWZMRkttWjg0MU00NW1rdnh5dHhJekRQVWNtcVFMZ1JtRVVpTC1MSzl0LUdlMzZMRWdMb3phdGt6TThzWkVFWVhGMnZxMExtQkpZemhjaEcwYU1HUEpUeUlxT2pHNzVXLVA3cS04WXhOZlVaY05zS3ktYVhS?oc=5"
+          "name": "CNBC",
+          "titel": "Broadcom, Microsoft lead Wall Street's 2027 top tech picks",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc29ZRDN0clZLMUNuaWV4elZ4cDY4WHZSZkNjeDQwUWR5VjVNX3dFR3pmeDdZWm41OXJyV3VuZUx1UUtYVHVkazNBczkxbnVsMk8xeWU1cndQRld2bVdBSklUTE04VEs0eEVHdFVsVWg1emlac1pvRDE4QTlVUTVNOV9yM2UzWjhDc3JGMVc4Q25vb3JSbnJHanFaci1ESHp5?oc=5"
         },
         {
-          "name": "Handelsblatt",
-          "titel": "Verteidigung: Rheinmetall liefert Schweizer Armee Flugabwehrsystem",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1BEUm9WdDB1WFdMNU9YdVkzVDhUZllCRkdqMjdzOExVS3dYWFpGZ0hEVFBueVpBSTB3bFlxNm94cHpmSVlMZE9vQ0g4cjVMYW5mR0VsTDdMbnYyaU1pMHFWRzdGYTdjZTZlTmxUWnhtVnZmWHBUN3pWWEpqZTZGU3ZtUXRsZWZpbVF0dVh2Szh3ZXktd2Y3RlBxd0lfeFlJSVd2NWg0WEVRZkdYVFNXLURsd1BBZ0ttR1pBd1BqSGF2NlQwNDRMeQ?oc=5"
-        },
-        {
-          "name": "Handelsblatt",
-          "titel": "Rüstung: Rheinmetall mit Auftrag in dreistelliger Millionenhöhe",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZS1OWUVHQmhiUWtMdVQzTXJvMlBpa1k2aXpqeW9wUFBqWW5JMl9jN3hfOThrRmNpZk02SFhGNG9OY0UxVFRFY1ZYQzlWcWFEUEc1RnExbFNFN2pGOV9GZWhlVnAtR1VyTEVsc2hfZkpNdkplLW1FdUhLWHJPQkZKZktrMHNETWpQRTRtY0tPY1p0NlFGeHVaNlRfa1dPcTNqeEJ2SmVDdWVDLVVSR3NJaDRuU1JPdmtoYlRmMkxpUko4SVdPSzRwbUxUOEdLUQ?oc=5"
+          "name": "AP",
+          "titel": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5"
         }
       ]
     },
     {
       "id": "DTE",
-      "notiz": "Laut Kursdaten Tag +1,44 %, Monat +9,64 %. Die Telekom plant laut Tagesschau eine KI-Gigafactory auf dem früheren US-Kasernengelände in Schweinfurt.",
+      "notiz": "Die Telekom stieg um 1,2 % (Monat +11,3 %). Laut Tagesschau plant sie ein KI-Rechenzentrum in Schweinfurt auf einem ehemaligen US-Kasernengelände.",
       "quellen": [
         {
           "name": "Tagesschau",
-          "titel": "Telekom plant riesiges KI-Rechenzentrum",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWJMMlNIMHFIRElkZVJmMXBxbWp4NzhDNWp4bTAtZ2llYnd5TE85QjFCN2tCOGx1YXZvYXZKVEV2NE9ZNThFUVVUdmZ4eXFMSElWNTh5YVB0djF3cVFaNGJXaDBKdFJDeEttdGc3QjhBMWdlYlNKM1AyMjJCZ2p5bHRQWEx0eC1EdzlYR0xQMnJCUmc?oc=5"
+          "titel": "Unabhängiger vom Ausland: Deutsche Telekom plant KI-Rechenzentrum",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ha2FyLXViVDg3RUhtZkwyM254ZHJsM2Ztckg1bzFGZFlpVU9QZlpzZ1BFYUFMYlFZVlFZMzJaT0JBMTRYazJwWll4cmVaTUQ1VmtMR2RHdGRuVWNnZGlnVGd3ZF84VTdTNFBJRXBEZw?oc=5"
         },
         {
-          "name": "Tagesschau",
-          "titel": "Deutsche Telekom plant KI-Rechenzentrum auf ehemaligem US-Kasernengelände in Schweinfurt",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pX042YWkxWnNsN1hrbGdnV3l5X0U5R05lS2xIdnd2RW5EMmFhM3NWWWNoQ2NCUjFLYU9ZcXh0TjUtUWgydm5WX0RFSk9DLVM2MVFZR1RrcXQyc2tENjc0?oc=5"
+          "name": "Handelsblatt",
+          "titel": "Dax aktuell: Dax setzt Gewinnserie fort – und steigt über 26.000 Punkte",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html"
         }
       ]
     },
     {
       "id": "SAP",
-      "notiz": "Laut Kursdaten Tag +0,11 %, seit Jahresbeginn −8,63 %. SAP will laut Handelsblatt und FAZ den französischen KI-Planungsspezialisten Pigment übernehmen; CNBC nennt unter Berufung auf eine Quelle einen Preis von 3 Mrd. USD.",
+      "notiz": "SAP stieg um 1,8 %. Laut Tagesschau will SAP das französische KI-Start-up Pigment übernehmen.",
       "quellen": [
+        {
+          "name": "Tagesschau",
+          "titel": "Baden-Württemberg: SAP will französisches KI-Start-Up Pigment übernehmen",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT1hQSTlfd0VEVkp3alJ3d3pBRGFadGlmTEZaTzZrS2k1YV9jLVY3NW56d0JVTThNNUZNVXVPVmEwalJRNzdoRVJQMXV2SXVEX1BYam9FN3M3OW1HYXItVHN0MmFJRllYRnRJSTFST2NDOFltMmtXelZwbGtpMTlVelg0bGJ0Q2Rnb25BTktBTFluUWprTFRZeU1ZVnB5TDZKQkM5b1dQNWh3cU1QWjUxQ1F1SWhMb19vandrUTIzSDFkRENvTHhj?oc=5"
+        },
         {
           "name": "Handelsblatt",
-          "titel": "Unternehmen: SAP will französischen KI-Spezialisten Pigment übernehmen",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORkxHWnFkNkFMdFE2bmFOdTFaOXdZM3FlbzdJNEdzYTFYVFJhRkt1S255QU5fajdYUnY1Uk1qeDk1TThZYmpqb0play1qUlhZTXZMa3NyVHhuRF8wRzQxelhWRjBEbVhHWFFJMW5uQlo5Y25uN1lrbld6cnVweWl1UTk0Tks0WHI0MF8zaFAwNkg4QWdicWFIZzFxWjZlX3c2QU51SG9aSFAyWWRQN2tUZmxSampJTTdON3pRck0wMkk2Z1NlVDVGbTFDUVprOU0xWlljT3cyZDk?oc=5"
-        },
-        {
-          "name": "FAZ",
-          "titel": "SAP will KI-Planungsspezialisten Pigment übernehmen",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkdSLU1aS0M3d3d5OXVPVGRtM1c5NFJIbjdWQ1B6VjBxeGMyYXBfcV91U2YxRmttZzU1ZGlXM0lwd3dLNVpKY3NVUWhRdmNlRGl6a3h2eVZEM08wTXpPM1pRdVdTX1hPclBjWldTZjg4VDlrblNDdVo0R3hMTEZnQXBIYWhvU0ZQd0xYS003NTdYY01WOFJKemcyNTJhOHliR0Z0STdmLWtvTE9l?oc=5"
-        },
-        {
-          "name": "CNBC",
-          "titel": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlLWDROWmNlTEVmQWxiUVVUZl9sT1E1TlFEc002VzRrOGl5NmlvUlYtTXZmYVV0THBYenJIb3p1VjBKdmVFTE1fZEhQZ081b3N0b2ZWb3NlcUN6TlNjSk5oMWdGZzNpQWt5U3Nsekg5b2xSX25BVEZBS2owbTdTVks0by1tMnFkWkhBd1A3cVNEVlM0clHSAZsBQVVfeXFMTXBnVTM5WW1Sbk8wS2JEb083bGsyRXBzWE4yM2VRMkhTZWZ6ODdpbkg2NUxhU3BDVVY0MWpYd3RmeGJoVGxBNHNpR2FIX01wNFZ6N1Y3Q2I5ZFBDY2VZWWlweFhLRUdKVTBJUTdROHd0Z0FjVlIxWXpRY20xblo4VFNoWHpuNGtEVlB5Sy0zdHJXUnotVTZyRUx5Skk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "GOOGL",
-      "notiz": "Laut Kursdaten Tag +2,72 %, Woche +8,84 %. Reuters nennt Alphabet und Meta als Treiber des vierten Gewinntags in Folge an der Wall Street; zugleich prüft Italiens Wettbewerbsbehörde laut Reuters Google und Microsoft.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "titel": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5faGlMajNneksyMW1PdS1RNnVGU0l0ZmVSakI5bFpIbXBCZkNPczJ4MHhXUTY2eHAxQTFqNGlacGNOUE5vZ0RKdktac2NRMmZncXB3UmRGSnR3b0wyMzBQblNlNzhWME0?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "META",
-      "notiz": "Laut Kursdaten Tag +1,41 %, Woche +9,61 %, Monat +21,18 %. Reuters nennt Meta neben Alphabet als Treiber des Handelstags; ein Vergleich über 16,8 Mrd. USD wird laut Reuters umgesetzt.",
-      "quellen": [
-        {
-          "name": "Reuters",
-          "titel": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "titel": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa2ZfV0gybVl0V1o4UGNQMTczeUVBeTRzZXFSamxGSFJtdHA1V3JEU3VkaTFHTTF6YVA5ZlJtNktuME1hWW9PX3JicUZWaTlmWTl0SDVjMzBPRGIxZGF1eUFPVjFOdXl1WGZsQ3IzT1h3dHRHY2c0LTVNdktaQ3Q1S1RHNnAxb2R4eEdIdzZ3SGRBcWZHb3NlVUFybjlNME0tV1ZUcWpJZl9IRjlYdUdHQmxndmFzVEh1X1Rj?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "AMD",
-      "notiz": "Laut Kursdaten Woche +20,14 %. Eine spezifische Meldung zu dem Wert liegt in den Rohdaten nicht vor; allgemein schloss die Wall Street laut AP den vierten Tag in Folge im Plus.",
-      "quellen": [
-        {
-          "name": "AP",
-          "titel": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "AVGO",
-      "notiz": "Laut Kursdaten Woche +14,84 %. Eine spezifische Meldung zu dem Wert liegt in den Rohdaten nicht vor; allgemein schloss die Wall Street laut AP den vierten Tag in Folge im Plus.",
-      "quellen": [
-        {
-          "name": "AP",
-          "titel": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "TSM",
-      "notiz": "Laut Kursdaten Woche +10,78 %. Eine spezifische Meldung zu dem Wert liegt in den Rohdaten nicht vor; allgemein schloss die Wall Street laut AP den vierten Tag in Folge im Plus.",
-      "quellen": [
-        {
-          "name": "AP",
-          "titel": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "IONQ",
-      "notiz": "Laut Kursdaten Woche +27,57 %, Monat +59,53 %. Eine spezifische Meldung zu dem Wert liegt in den Rohdaten nicht vor; allgemein schloss die Wall Street laut AP den vierten Tag in Folge im Plus.",
-      "quellen": [
-        {
-          "name": "AP",
-          "titel": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "RGTI",
-      "notiz": "Laut Kursdaten Woche +28,06 %, Monat +58,56 %. Eine spezifische Meldung zu dem Wert liegt in den Rohdaten nicht vor; allgemein schloss die Wall Street laut AP den vierten Tag in Folge im Plus.",
-      "quellen": [
-        {
-          "name": "AP",
-          "titel": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1UzVUJpU1RXdUlna2hyb2lxdUcxNGFLRzhPUV9WcEZ0Qzk4LWNaZ1M4UndXNzc3MjFydXRSczhYdlNEb3NMS0RWaV9xZWphbTVwUkVEYkgtNDJUclBMdDhjNWZFUG82dGp6T1gtYlpWcW4xdG1fck1qWHBqLUxLSXYxeHRLbXJ0cG9wb1NPMDkwb1Fu?oc=5"
+          "titel": "Dax aktuell: Dax setzt Gewinnserie fort – und steigt über 26.000 Punkte",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html"
         }
       ]
     }
   ],
   "europa_chancen": [
     {
-      "titel": "Europäische KI-Infrastruktur: Telekom-Gigafactory und SAP-Zukauf",
-      "warum": "Die Telekom plant eine KI-Gigafactory in Bayern (Tagesschau), SAP will Pigment übernehmen (Handelsblatt, CNBC). Die strengeren US-Exportregeln könnten den Wunsch nach unabhängigerer Infrastruktur in Europa stärken.",
+      "titel": "Europas Fabrik-Know-how im KI-Robotik-Wettlauf",
+      "warum": "Reuters berichtet, Europa setze im KI-Robotik-Rennen gegen die USA und China auf Fertigungserfahrung; davon könnten Industrie- und Automatisierungskonzerne profitieren.",
       "werte": [
-        "DTE",
-        "SAP"
+        "SIE",
+        "SU"
       ],
-      "risiko": "Hohe Investitionskosten, Abhängigkeit von Chips aus den USA und Asien sowie die Frage, ob die Nachfrage die Kapazität trägt.",
+      "risiko": "Der Vorsprung ist unbelegt, die USA und China investieren massiv, und neue Handelsbeschränkungen könnten Lieferketten stören.",
       "quellen": [
         {
-          "name": "Tagesschau",
-          "titel": "Telekom plant riesiges KI-Rechenzentrum",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWJMMlNIMHFIRElkZVJmMXBxbWp4NzhDNWp4bTAtZ2llYnd5TE85QjFCN2tCOGx1YXZvYXZKVEV2NE9ZNThFUVVUdmZ4eXFMSElWNTh5YVB0djF3cVFaNGJXaDBKdFJDeEttdGc3QjhBMWdlYlNKM1AyMjJCZ2p5bHRQWEx0eC1EdzlYR0xQMnJCUmc?oc=5"
+          "name": "Reuters",
+          "titel": "Europe bets on factory know-how in AI robot race against US, China",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5"
         },
         {
-          "name": "Handelsblatt",
-          "titel": "Unternehmen: SAP will französischen KI-Spezialisten Pigment übernehmen",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORkxHWnFkNkFMdFE2bmFOdTFaOXdZM3FlbzdJNEdzYTFYVFJhRkt1S255QU5fajdYUnY1Uk1qeDk1TThZYmpqb0play1qUlhZTXZMa3NyVHhuRF8wRzQxelhWRjBEbVhHWFFJMW5uQlo5Y25uN1lrbld6cnVweWl1UTk0Tks0WHI0MF8zaFAwNkg4QWdicWFIZzFxWjZlX3c2QU51SG9aSFAyWWRQN2tUZmxSampJTTdON3pRck0wMkk2Z1NlVDVGbTFDUVprOU0xWlljT3cyZDk?oc=5"
-        },
-        {
-          "name": "CNBC",
-          "titel": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlLWDROWmNlTEVmQWxiUVVUZl9sT1E1TlFEc002VzRrOGl5NmlvUlYtTXZmYVV0THBYenJIb3p1VjBKdmVFTE1fZEhQZ081b3N0b2ZWb3NlcUN6TlNjSk5oMWdGZzNpQWt5U3Nsekg5b2xSX25BVEZBS2owbTdTVks0by1tMnFkWkhBd1A3cVNEVlM0clHSAZsBQVVfeXFMTXBnVTM5WW1Sbk8wS2JEb083bGsyRXBzWE4yM2VRMkhTZWZ6ODdpbkg2NUxhU3BDVVY0MWpYd3RmeGJoVGxBNHNpR2FIX01wNFZ6N1Y3Q2I5ZFBDY2VZWWlweFhLRUdKVTBJUTdROHd0Z0FjVlIxWXpRY20xblo4VFNoWHpuNGtEVlB5Sy0zdHJXUnotVTZyRUx5Skk?oc=5"
+          "name": "MarketWatch",
+          "titel": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+          "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories"
         }
       ]
     },
     {
-      "titel": "Rüstung und Sicherheit in Europa",
-      "warum": "Reuters führt die Gewinne europäischer Aktien auch auf Rüstungswerte zurück; Rheinmetall meldet Aufträge aus der Schweiz (Handelsblatt). Sabotageverdacht in Polen und Serbien rückt Sicherheit weiter in den Fokus (Tagesschau, BBC).",
+      "titel": "Europäische Rechenzentren und digitale Unabhängigkeit",
+      "warum": "Die Telekom baut laut Tagesschau ein KI-Rechenzentrum in Deutschland, SAP will ein KI-Start-up übernehmen; beides passt zum Wunsch nach größerer Unabhängigkeit vom Ausland.",
       "werte": [
-        "RHM",
-        "AIR"
+        "DTE",
+        "SAP"
       ],
-      "risiko": "Eine politische Lösung im Ukraine-Krieg, Haushaltsgrenzen oder eine bereits hohe Bewertung könnten die Erwartungen dämpfen.",
+      "risiko": "Hohe Investitionen, Wettbewerb mit US-Hyperscalern und ein mögliches Platzen der KI-Euphorie.",
       "quellen": [
         {
-          "name": "Reuters",
-          "titel": "European shares rise buoyed by defence, auto firms",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVV5SkRXakRYSzExbnNxQlZzalpxWlVCeGZMYzM2LXpISTdwZTFIemx5NjN6UUt1UmFTTVF1SVpfejdDdktGelM1dXNveXQ0UzZEX0pQcnF0SC11MkxtNDk2YXd1clIyRVZnV2pRNFd1WFpjWWJYRll5bFY5UUZYZzFMcmFhX3Z2Sk1QaVFhTTNHWnlqWjhwYU1yOUI?oc=5"
+          "name": "Tagesschau",
+          "titel": "Unabhängiger vom Ausland: Deutsche Telekom plant KI-Rechenzentrum",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ha2FyLXViVDg3RUhtZkwyM254ZHJsM2Ztckg1bzFGZFlpVU9QZlpzZ1BFYUFMYlFZVlFZMzJaT0JBMTRYazJwWll4cmVaTUQ1VmtMR2RHdGRuVWNnZGlnVGd3ZF84VTdTNFBJRXBEZw?oc=5"
         },
         {
           "name": "Tagesschau",
-          "titel": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-          "link": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
-        },
-        {
-          "name": "BBC",
-          "titel": "European investigators to help Serbia establish cause of deadly explosion",
-          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+          "titel": "Baden-Württemberg: SAP will französisches KI-Start-Up Pigment übernehmen",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT1hQSTlfd0VEVkp3alJ3d3pBRGFadGlmTEZaTzZrS2k1YV9jLVY3NW56d0JVTThNNUZNVXVPVmEwalJRNzdoRVJQMXV2SXVEX1BYam9FN3M3OW1HYXItVHN0MmFJRllYRnRJSTFST2NDOFltMmtXelZwbGtpMTlVelg0bGJ0Q2Rnb25BTktBTFluUWprTFRZeU1ZVnB5TDZKQkM5b1dQNWh3cU1QWjUxQ1F1SWhMb19vandrUTIzSDFkRENvTHhj?oc=5"
         },
         {
           "name": "Handelsblatt",
-          "titel": "Verteidigung: Rheinmetall liefert Schweizer Armee Flugabwehrsystem",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1BEUm9WdDB1WFdMNU9YdVkzVDhUZllCRkdqMjdzOExVS3dYWFpGZ0hEVFBueVpBSTB3bFlxNm94cHpmSVlMZE9vQ0g4cjVMYW5mR0VsTDdMbnYyaU1pMHFWRzdGYTdjZTZlTmxUWnhtVnZmWHBUN3pWWEpqZTZGU3ZtUXRsZWZpbVF0dVh2Szh3ZXktd2Y3RlBxd0lfeFlJSVd2NWg0WEVRZkdYVFNXLURsd1BBZ0ttR1pBd1BqSGF2NlQwNDRMeQ?oc=5"
+          "titel": "Märkte Insight: Zwei Trends, die das kommende Börsenjahr prägen werden",
+          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/aktienmarkt-zwei-trends-die-das-kommende-boersenjahr-praegen-werden/100279072.html"
         }
       ]
     }
   ],
   "termine": [
     {
+      "datum": "2026-12-25",
+      "was": "Beginn der befristeten Weihnachts-Waffenruhe zwischen Russland und der Ukraine (laut Reuters/BBC/DW angekündigt)",
+      "warum_wichtig": "Zeigt, ob eine längere Waffenruhe möglich wird."
+    },
+    {
       "datum": "2027-01-27",
       "was": "Zinsentscheid der US-Notenbank (FOMC)",
-      "warum_wichtig": "Polymarket sieht laut Rohdaten eine Erhöhung um 25 Basispunkte bei 84,5 %."
+      "warum_wichtig": "Polymarket sieht eine 25-bp-Anhebung bei 84,5 %."
     },
     {
       "datum": "2027-03-17",
       "was": "Zinsentscheid der US-Notenbank (FOMC) mit Projektionen",
-      "warum_wichtig": "Neue Zins- und Konjunkturprojektionen der Fed."
+      "warum_wichtig": "Neue Zins- und Konjunkturprojektionen."
     }
   ]
 }
