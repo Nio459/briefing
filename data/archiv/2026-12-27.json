@@ -1,0 +1,465 @@
+{
+ "datum": "2026-12-27",
+ "kurzfassung": [
+  "In der Ukraine ist die Weihnachts-Waffenruhe ausgelaufen; Russland griff laut BBC, AP und Reuters wieder Kiew an (ein Toter), Finnland meldet zudem eine Luftraumverletzung.",
+  "Trump will das Gesetz zu KI-Chip-Exporten unterzeichnen, obwohl er laut BBC selbst vor einem möglichen Handelskrieg warnte; China droht mit Gegenmaßnahmen.",
+  "Die Spannungen zwischen den USA und Kuba nehmen zu: Ein US-Kriegsschiff wurde vor Kuba gesichtet, Trinidad und Tobago zog Diplomaten ab.",
+  "Die Märkte (Stand: zuletzt gehandelter Tag laut Kursdaten) lagen im Plus: S&P 500 +0,71 %, DAX +1,41 %; die 10-jährige US-Rendite bleibt bei 5,03 %, Polymarket sieht im Januar zu 88,5 % eine Fed-Zinserhöhung."
+ ],
+ "themen": [
+  {
+   "titel": "Ukraine: Waffenruhe endet, Russland greift Kiew wieder an",
+   "region": "Osteuropa",
+   "lage": "Die befristete Weihnachts-Waffenruhe ist am Abend ausgelaufen; kurz danach schlug Russland laut BBC und Tagesschau in Kiew ein (mindestens ein Toter, 13 Verletzte), auch Saporischschja und Odessa wurden angegriffen. Während der Feuerpause meldeten beide Seiten laut Tagesschau Hunderte Verstöße, das US-Militär berichtete laut Reuters keine größeren Langstreckenangriffe. Finnland meldet laut AP und Tagesschau eine Luftraumverletzung durch ein russisches Flugzeug, zwei Tage zuvor wurde ein mutmaßlich russischer Marschflugkörper abgeschossen.",
+   "trend": "verschaerft",
+   "einschaetzung": "Das Ende der Feuerpause dürfte Hoffnungen auf eine rasche Verlängerung dämpfen; Zwischenfälle an der NATO-Ostflanke bleiben ein Eskalationsrisiko. Der Prognosemarkt sieht eine Waffenruhe bis Jahresende nur bei 0,9 %.",
+   "markt": {
+    "betroffen": [
+     "Rüstung",
+     "Europäische Aktien",
+     "Energie"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Anhaltender Krieg und Grenzvorfälle stützen tendenziell die Nachfrage nach Rüstungsgütern, erhöhen aber das geopolitische Risiko für europäische Märkte insgesamt."
+   },
+   "werte": [
+    "RHM"
+   ],
+   "quellen": [
+    {
+     "name": "BBC",
+     "titel": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
+    },
+    {
+     "name": "AP",
+     "titel": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Kyiv hit by missiles after Christmas ceasefire, one person killed",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html"
+    },
+    {
+     "name": "Reuters",
+     "titel": "US military says no major long-range attacks reported during Ukraine ceasefire",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "USA–China: Chip-Exportgesetz sorgt für Streit",
+   "region": "Asien",
+   "lage": "Trump will laut Tagesschau das Gesetz zur Beschränkung von KI-Chip-Exporten unterzeichnen, obwohl er mehrfach vor negativen Folgen gewarnt hatte; laut BBC räumte er ein, es könne „wahrscheinlich einen großen Handelskrieg“ auslösen. China warnt vor globalem wirtschaftlichem Chaos und droht mit Gegenmaßnahmen. Laut Handelsblatt belastet die Sorge vor verschärften US-Exportkontrollen die Chipwerte in China, Nikkei und Topix schlossen im Minus.",
+   "trend": "verschaerft",
+   "einschaetzung": "Dürfte Chipkonzerne mit großem China-Geschäft und ihre Zulieferer (u. a. Ausrüster in Europa) belasten; konkrete Gegenmaßnahmen Pekings sind noch offen. Risiko: Eskalation der Handelsbeziehungen.",
+   "markt": {
+    "betroffen": [
+     "Halbleiter",
+     "Chipausrüster",
+     "Technologiewerte Asien"
+    ],
+    "richtung": "negativ",
+    "erklaerung": "Strengere Exportregeln könnten Absatzmärkte einschränken und Gegenreaktionen Chinas (z. B. bei Rohstoffen) nach sich ziehen."
+   },
+   "werte": [
+    "NVDA",
+    "ASML",
+    "TSM"
+   ],
+   "quellen": [
+    {
+     "name": "BBC",
+     "titel": "China warns of global economic chaos over US chip law",
+     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+    },
+    {
+     "name": "Handelsblatt",
+     "titel": "Nikkei und Topix: Börsen in Japan und China im Minus – Techwerte belasten",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-boersen-in-japan-und-china-im-minus-techwerte-belasten/100280225.html"
+    }
+   ]
+  },
+  {
+   "titel": "Zinsen: Fed-Protokoll im Blick, Anleiherenditen hoch",
+   "region": "USA",
+   "lage": "Laut AP stehen in der verkürzten Woche die Fed-Protokolle im Mittelpunkt und geben Einblick in den Kampf gegen die Inflation. Reuters berichtet, dass die Zinserwartungen in den USA die Märkte der Golfstaaten dämpfen. Die 10-jährige US-Rendite liegt laut Kursdaten bei 5,03 %, die 2-jährige bei 4,86 %; die Bundesanleihe bei 3,26 %. Polymarket sieht für die Fed-Sitzung im Januar zu 88,5 % eine Erhöhung um 25 Basispunkte.",
+   "trend": "stabil",
+   "einschaetzung": "Der Markt scheint eine weitere Zinserhöhung weitgehend einzupreisen; eine Überraschung (keine Erhöhung) könnte Anleihen und Wachstumswerte stützen. Risiko: Hohe Renditen belasten Bewertungen.",
+   "markt": {
+    "betroffen": [
+     "US-Staatsanleihen",
+     "Wachstumsaktien",
+     "US-Dollar"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Hohe Zinsen erhöhen die Diskontsätze für Aktien und machen Anleihen attraktiver; entscheidend ist der Ton der Fed am 27.01."
+   },
+   "werte": [
+    "US10Y",
+    "US2Y",
+    "DE10Y"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "UAE markets subdued as US interest rate expectations weigh",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Kuba: Spannungen mit den USA steigen",
+   "region": "Lateinamerika",
+   "lage": "Reuters meldet einen US-Kriegsschiff vor Kuba bei wachsender Furcht vor einem Militärschlag; laut BBC haben Sanktionen und Trumps eskalierende Drohungen die Spannungen auf einen Höchststand gebracht. Trinidad und Tobago zog laut AP Diplomaten aus Kuba ab. Polymarket sieht eine US-Invasion Kubas 2026 bei 11,3 % (+8,2 Punkte).",
+   "trend": "verschaerft",
+   "einschaetzung": "Ein militärischer Konflikt in der Karibik könnte Risikoaufschläge erhöhen; direkte Marktwirkung bislang gering. Der Prognosemarkt bleibt trotz Anstieg bei einer niedrigen Wahrscheinlichkeit.",
+   "markt": {
+    "betroffen": [
+     "Risikoaversion",
+     "Rohstoffe"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Geopolitische Eskalation kann kurzfristig Sicherheitswerte wie Gold stützen, die Wirkung hängt von einer tatsächlichen Eskalation ab."
+   },
+   "werte": [
+    "GOLD"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "US warship spotted off Cuba as fears of military strike mount",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "Why are tensions high between the US and Cuba right now?",
+     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "AP",
+     "titel": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Nahost: Milizenangriff auf US-Stützpunkt, Schiff im Jemen getroffen",
+   "region": "Nahost",
+   "lage": "Eine vom Iran unterstützte Miliz im Irak erklärt laut Reuters und AP, einen US-Stützpunkt in Kuwait angegriffen zu haben. Reuters berichtet unter Berufung auf jemenitische Militärquellen von einem Treffer auf ein Schiff im Hafen Ras Isa. DW erinnert ein Jahr nach den Protesten im Iran an die ausbleibende Aufarbeitung. Polymarket sieht die US-Iran-Waffenruhe bis 15.01. zu 61 % fortbestehen.",
+   "trend": "verschaerft",
+   "einschaetzung": "Die Vorfälle könnten die Waffenruhe belasten; die Angabe der Miliz ist bislang nicht unabhängig bestätigt. Risiko: Ausweitung auf Seewege und Ölversorgung (Brent derzeit 90,8 USD).",
+   "markt": {
+    "betroffen": [
+     "Öl",
+     "Schifffahrt",
+     "Rüstung"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Zwischenfälle an Seewegen können Ölpreis und Frachtraten erhöhen, während eine Beruhigung diese Prämien wieder abbauen würde."
+   },
+   "werte": [
+    "BRENT"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Werte: Nvidia unter Druck, Anleger prüfen Alternativen",
+   "region": "Global",
+   "lage": "Nvidia liegt seit Jahresbeginn bei −23,95 %, Micron fiel auf Wochensicht um 11,59 %. MarketWatch beschreibt, wie Nvidia den Spitzenplatz als wertvollstes Unternehmen verlor; Reuters berichtet über Singapurs Anklage gegen Megaspeed im Chip-Schmuggelfall. Laut CNBC kaufte Michael Burry Broadcom und nennt es einen „natürlichen Gewinner“.",
+   "trend": "stabil",
+   "einschaetzung": "Regulatorische Risiken und Rotation innerhalb des KI-Sektors prägen die Stimmung; Einzelmeinungen wie die von Burry sind keine Prognosen.",
+   "markt": {
+    "betroffen": [
+     "Halbleiter",
+     "KI-Infrastruktur"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Exportregeln und Schmuggelverfahren erhöhen das Regulierungsrisiko; zugleich verlagert sich Interesse auf andere Chipanbieter."
+   },
+   "werte": [
+    "NVDA",
+    "AVGO",
+    "MU",
+    "AMD"
+   ],
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXZOM2tWTGNCQjE4NUtxQUNzd1dXSnhZTXI2RGRDVkNXUklwbTZQQ0tKUTFGUURtU1FISVltTW5ELWU1aGZYZ1lnUkhfZDNuM0VsbkNXY0RLOExEdWR6TmloRlJJbTJIcDVueE5SRkVTclBJMW9jN1NIVGpGajYxb2sxbDg5dmVFYVZPNV9CZ1YyTEdzME5IQ0VtelRzVG9PdG5NVXpadnp2ZDlpbmROLW1KcGlmU2JhYjRDWEE0YlY?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "titel": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Bangladesch: Rückkehr der gestürzten Regierungschefin Hasina",
+   "region": "Asien",
+   "lage": "Die gestürzte Premierministerin Sheikh Hasina will laut Reuters, AP und BBC trotz ihres Todesurteils zurückkehren; AP nennt zunächst Samstag, Reuters Montag als Termin. Laut DW gibt es Proteste und Unruhen, besonders in ihrer Hochburg Gopalganj; die BBC berichtet über Furcht vor Gewalt.",
+   "trend": "verschaerft",
+   "einschaetzung": "Eine Rückkehr könnte die innenpolitische Lage vor den Wahlen destabilisieren; wirtschaftliche Folgen (z. B. für die Textilbranche) sind in den Meldungen nicht belegt.",
+   "markt": {
+    "betroffen": [
+     "Schwellenländer Südasien"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Direkte Marktwirkung ist aus den Meldungen nicht ableitbar."
+   },
+   "werte": [],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFfbVlCX2U5bXBBazRPRWFEbkl6TEo0UmRXNzBJM1NMUTZvZURWSHdUWlVXZUV0ejRYb1hHTno0VjdwLXoxbTcwU2hOdURvTmNTbklubVFKdFR4bWhUUkRMMl9xclF6QUtsYmc4S0t0ZFF4WkJSNmQ3bUZrQWtlXzdNcU94R0EwNkJ6eEE1TjFmanFQZDBDRjlpWXFXdw?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5"
+    },
+    {
+     "name": "DW",
+     "titel": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+     "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "BBC",
+     "titel": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+     "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "werte": [
+  {
+   "id": "NVDA",
+   "notiz": "Seit Jahresbeginn −23,95 %, Tag +0,72 %. MarketWatch beschreibt den Verlust des Spitzenplatzes als wertvollstes Unternehmen; Reuters berichtet über das Schmuggelverfahren in Singapur und das anstehende Chip-Exportgesetz.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXZOM2tWTGNCQjE4NUtxQUNzd1dXSnhZTXI2RGRDVkNXUklwbTZQQ0tKUTFGUURtU1FISVltTW5ELWU1aGZYZ1lnUkhfZDNuM0VsbkNXY0RLOExEdWR6TmloRlJJbTJIcDVueE5SRkVTclBJMW9jN1NIVGpGajYxb2sxbDg5dmVFYVZPNV9CZ1YyTEdzME5IQ0VtelRzVG9PdG5NVXpadnp2ZDlpbmROLW1KcGlmU2JhYjRDWEE0YlY?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "AVGO",
+   "notiz": "Auf Monatssicht +32,32 %. Laut CNBC kaufte Michael Burry Broadcom und sieht es als „natürlichen Gewinner“, während Nvidias Dominanz nachlasse.",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "titel": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "MU",
+   "notiz": "Micron fiel auf Wochensicht um 11,59 %, bleibt seit Jahresbeginn aber +166,35 %. MarketWatch nennt einen Gesundheitswert als Jahressieger mit 700 % Gewinn, vor Micron.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeDRGYk14MXFuMUcwWFluX180X1d0a24zZGdxc09iU2lQSlR4bHNPMkJzVUc1LTZORmI3MWE5c0o2N2ZSRmxJbl9CZHRfeG9SdktMR21YTU05N0wyRXJCT2hUUDJNX3ZPVENldG91Z3BNaS1BSEtRRzVscFE5NUdOaGlmRkJCTTV5UWRiazF5alZnd3FGY3VoQUNDVGNyYTRIaVlnVHNNUVIxTEJqZmFic1FCTTJJSTdWbGotdW9pX1htbUFC?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "META",
+   "notiz": "Ein niederländisches Gericht untersagte laut BBC, DW, AP und CNBC den Verkauf der Meta-Smartglasses in den Niederlanden aus Datenschutzgründen; Meta liegt auf Monatssicht +24,93 %.",
+   "quellen": [
+    {
+     "name": "BBC",
+     "titel": "Sale of Meta smart glasses banned in Netherlands",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5"
+    },
+    {
+     "name": "DW",
+     "titel": "Dutch court bans sale of Meta smart glasses",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmRpaVZNMVQzVy04X2JrYzFTek5MTE4xR1lTbXFNOXY3VjZDTExEbkdxamx0U3BDd1ZncTc4aW02SXYzUVNaUUFLWDl1eHhWTGdUUDJmVXd2bExNY0dlZlhYWmR0S014eWtoNXNsaVp2a0N0aF9LRGdGR1ZxRWdPS3lZVWZBaEk?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "TSLA",
+   "notiz": "Reuters meldet die erste Cybercab-Auslieferung an einen Privatkunden unter US-Aufsicht sowie eine Klage wegen eines tödlichen Unfalls mit Fahrassistenz.",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "AAPL",
+   "notiz": "Wochenplus +5,15 %. CNBC berichtet, Apple belohne Aktionäre, während Rivalen Milliarden in KI investieren.",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "titel": "Apple rewards shareholders while its rivals pour billions into AI",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORVNnb28yMjNTajl4ZUxXUkFVem8xYXVKVVZySGstZ2hmQlJTckpsN25hQjBXaTZqcGluX0ZvVldCdjE0MVZlSWNhcGx2X2dXVl82MjBZdTNNbl8xeFhvemR1UFZvQldWX3ZOaXhEYnZlY0lRd3FPZXZ0UXA0a1pCcFBnZGFTNEhXejcyaU5HTEx6LXRrUzRKcUIzbkRkY1lwT3VMNlNiaEF1MGRi?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "RHM",
+   "notiz": "Tag +3,56 %, Monat +12,23 %, seit Jahresbeginn −47,19 %. Aus den Meldungen ist kein Kurstreiber belegt; die Tagesschau berichtet zur Sicherheit des Werks in Neuss.",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "titel": "Nordrhein-Westfalen: Wie sicher ist das Rheinmetall-Werk in Neuss?",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcnZSMzc3OGhwcVZyWDJKTmZTOTM1ZnpGNWNOZDQyMkp6bUpxWG1NUm10NUFWRGNXbWppeXlhOUR5dFlUdlJXTlhlc2hqQzFzNVRwQ19LOTFhQ2t2Mms2OFZYNm80cTItTm10NlV5R2dSRHFIQ1VVRzZ3MnhDeUxMRlBZNkJzQWROMUVsSmNLcDdGVi1Zd2hpWDZjODFJbjk1dGE4T09TRVlHSVpVSDlEOUM0U1FtTzdIN1E4bkdLMloxZEJWWlZKWU1iODNVU1oxRnlKZ0ZrcjFrYUpK?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "MC",
+   "notiz": "Laut Handelsblatt und Reuters will die Familie Arnault 426 Euro je Aktie für die restlichen Christian-Dior-Anteile bieten.",
+   "quellen": [
+    {
+     "name": "Handelsblatt",
+     "titel": "Luxuskonzern: Familie Arnault will 426 Euro je Aktie für restliche Christian-Dior-Anteile bieten",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaUdfaTJ4VDBPNWV1VWxJbFQ4RjdGMWp5MjVJalhldTVpaDRwRDZ3aEVCcU13Yk9xMm1nUXhRWFpBdjB5RkJjb3NCdXJhOU80d2FPS3YzNzVtWHZFZHJIM09HV3oxckFpc2l2VTFEdlRoUVJBUUlXbUc4VlVzR3Y4a1BpeEZZS05TejVtUlphRG9uZTVZLVV0V1o2S0tJOHRaMDhkVGpvMG9ac0hRZFp5SkJaM3ExeG9VTy1Jb1cwd0JVbndka1o5aEI4dWNxd1FrVWd4TFdMd1k3ajVDWjRZcUxBM0xFOWhTeTlkMGxiVC14dVJIQjNNRXhmX09KMHkycXc?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Arnault family to offer €426 per share for remaining Christian Dior stake",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYW9SYXFyRlRidnU0VkhBeG1ILUtSRGtXMENMZnNhdm5oWHMwMWU0djB5VHhPakhSZldvNE9GMy1Gb3VxaFhxY1p2ZWNhdEZtalNWLXlVLVpwUjdMcDVJVDlxRl9sYXhrUDBlSlFveTRRMURQdE9xZWVQMVlpWGRHbGF3YWNYSF9lZFF3Mk1wWUJ6bzUxR1cwS0QtV2pOUnBZbjhTQTE5LU9IY2VDNmtLN043U3lzUFA4V2VxSFBoVjRLNUdn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ASML",
+   "notiz": "CNBC berichtet, ASML plane Lobbyarbeit gegen das US-Gesetz zu KI-Chip-Exporten; ein Fondsmanager hält die Aktie nicht für perfekt bewertet.",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "titel": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "titel": "Gabelli's John Belton: ASML not priced for perfection",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGZZRXpOZTB3ZUFBdFl3ZmVaa191Z2Y0QmNoZzN1aXh2VFQ2QUh2S1VRNDRZckZzRkhOUXlMU2hlb08xTjYyaGNwS3U1SHdGRzFraTBPc0Zldi1kOFRZM2dCTXlQNW5GOTFETzVyVmFYNFktbkdBcFdJeDNmdkkyd2hrMDExNHVyenBrTUdqMDFVU1MwY1ZCVGlR?oc=5"
+    }
+   ]
+  }
+ ],
+ "europa_chancen": [
+  {
+   "titel": "Rüstung und Sicherheit in Europa",
+   "warum": "Russische Angriffe und Grenzvorfälle in Finnland erhöhen den Sicherheitsdruck auf die NATO-Ostflanke, was europäische Verteidigungsbudgets stützen könnte.",
+   "werte": [
+    "RHM"
+   ],
+   "risiko": "Rheinmetall liegt seit Jahresbeginn −47,19 %; eine Waffenruhe oder Friedenslösung könnte die Erwartungen dämpfen.",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "titel": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html"
+    },
+    {
+     "name": "AP",
+     "titel": "Finnish president says downed object was likely a Russian cruise missile",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
+    }
+   ]
+  },
+  {
+   "titel": "Chipausrüster im Spannungsfeld der US-Exportregeln",
+   "warum": "ASML plant laut CNBC Lobbyarbeit gegen das US-Gesetz; Ausnahmen oder Abschwächungen könnten europäischen Ausrüstern zugutekommen.",
+   "werte": [
+    "ASML",
+    "IFX"
+   ],
+   "risiko": "Verschärfte Exportkontrollen und chinesische Gegenmaßnahmen könnten Absatz und Lieferketten belasten.",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "titel": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "China warns of global economic chaos over US chip law",
+     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-01-27",
+   "was": "Zinsentscheid der US-Notenbank (FOMC)",
+   "warum_wichtig": "Polymarket sieht zu 88,5 % eine Erhöhung um 25 Basispunkte."
+  },
+  {
+   "datum": "2027-03-17",
+   "was": "Zinsentscheid der US-Notenbank (FOMC) mit Projektionen",
+   "warum_wichtig": "Neue Zins- und Konjunkturprojektionen der Fed."
+  }
+ ]
+}
