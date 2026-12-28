@@ -1,0 +1,442 @@
+{
+ "datum": "2026-12-28",
+ "kurzfassung": [
+  "Nach dem Ende der Weihnachts-Waffenruhe hat Russland Kiew erneut mit Raketen angegriffen; Selenskyj warnt vor weiteren massiven Angriffen bis Jahresende.",
+  "Israel hat nach der Tötung eines Hisbollah-Kommandeurs Ziele in der Bekaa-Ebene angegriffen; in den USA wachsen Spekulationen über einen Militäreinsatz gegen Kuba.",
+  "Die Börsen zeigten zuletzt Stärke: S&P 500 +3,3 % und DAX +6,0 % auf Wochensicht, der VIX liegt bei 14,8.",
+  "Auffällig bleiben die Zinsen: Die 10-jährige US-Rendite steht bei 5,03 %, Polymarket sieht im Januar mit 89,5 % eine Zinserhöhung der Fed."
+ ],
+ "themen": [
+  {
+   "titel": "Israel greift nach Tötung eines Hisbollah-Kommandeurs die Bekaa-Ebene an",
+   "region": "Nahost",
+   "lage": "Israel hat nach einem Angriff nahe Beirut, bei dem laut Hisbollah deren Generalstabschef Abu Issa getötet wurde, Luftangriffe in der östlichen Bekaa-Ebene im Libanon geflogen und Anwohner zur Evakuierung aufgefordert. Es war laut Tagesschau der erste israelische Angriff seit Monaten und der erste unter dem neuen Premier Eisenkot. Zudem hat Hisbollah laut Reuters ein Sit-in vor dem Beiruter Flughafen abgehalten, Flüge wurden gestrichen; in Saudi-Arabien starben laut Reuters und AP zwei Frauen durch Trümmer einer abgefangenen Huthi-Rakete.",
+   "trend": "verschaerft",
+   "einschaetzung": "Die Eskalation im Libanon und die Huthi-Angriffe könnten das Risiko für die Region erhöhen; Risiko: weitere Vergeltungsschläge, die Energiepreise und Schifffahrtsrouten betreffen.",
+   "markt": {
+    "betroffen": [
+     "Öl (Brent)",
+     "Gold",
+     "Luftfahrt"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Eine Ausweitung regionaler Konflikte könnte Ölpreis und Risikoaufschläge steigen lassen; bisher zeigt der Kurs von Brent (+0,0 % am Tag, +1,3 % in der Woche) keine starke Reaktion."
+   },
+   "werte": [
+    "BRENT",
+    "GOLD"
+   ],
+   "quellen": [
+    {
+     "name": "DW",
+     "titel": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-xml-mrss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "Hezbollah's top military commander killed in Israeli air strike",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "Kuba: US-Militärpräsenz und Drohungen verstärken Spekulationen über einen Einsatz",
+   "region": "Lateinamerika",
+   "lage": "Die US-Luftwaffe hat laut Tagesschau Tankflugzeuge nahe Kuba verlegt, Reuters meldet ein US-Kriegsschiff vor der Küste. Der US-UN-Botschafter Mike Waltz bezeichnete laut BBC das kubanische Regime als „wackelig“; die BBC verweist auf Sanktionen und Drohungen von Präsident Trump mit Militäraktionen. Die Dominikanische Republik beschlagnahmte laut AP Diesel auf einem Schiff nach Kuba; Demokraten warnen laut Tagesschau vor einem Einsatz.",
+   "trend": "verschaerft",
+   "einschaetzung": "Ob es zu einem Einsatz kommt, ist offen. Der Prognosemarkt Polymarket sieht einen US-Schlag bis 31. Dezember bei 11,8 % (−5,3 Punkte zum Vortag) – die Lage dürfte also als angespannt, aber nicht als unmittelbar bevorstehend eingepreist sein.",
+   "markt": {
+    "betroffen": [
+     "Öl",
+     "Karibik-Tourismus",
+     "US-Verteidigung"
+    ],
+    "richtung": "unklar",
+    "erklaerung": "Direkte Marktwirkung ist bisher gering; ein Einsatz in der Karibik könnte kurzfristig die Risikoaversion erhöhen."
+   },
+   "werte": [],
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "titel": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+     "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
+    },
+    {
+     "name": "Reuters",
+     "titel": "US warship spotted off Cuba as fears of military strike mount",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "BBC",
+     "titel": "Why are tensions high between the US and Cuba right now?",
+     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "AP",
+     "titel": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+     "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html"
+    }
+   ]
+  },
+  {
+   "titel": "Russland greift nach Ende der Weihnachtswaffenruhe Kiew an",
+   "region": "Osteuropa",
+   "lage": "Nach dem Ende der Weihnachts-Waffenruhe hat Russland laut AP und Tagesschau Kiew mit Raketen angegriffen, mindestens ein Mensch starb. Präsident Selenskyj warnt laut BBC und Tagesschau vor weiteren massiven Angriffen in den letzten Tagen des Jahres. Finnland meldete laut BBC und Tagesschau eine neue russische Luftraumverletzung, nur zwei Tage nach dem mutmaßlichen Abschuss eines russischen Marschflugkörpers; der Vorfall wird untersucht.",
+   "trend": "verschaerft",
+   "einschaetzung": "Eine dauerhafte Feuerpause erscheint kurzfristig unwahrscheinlich; Risiko: Zwischenfälle an der NATO-Ostflanke. Polymarket sieht einen Waffenstillstand bis 31. Dezember 2027 bei 35,5 %.",
+   "markt": {
+    "betroffen": [
+     "Rüstung",
+     "Europäische Aktien",
+     "Erdgas"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Anhaltende Kämpfe stützen tendenziell Rüstungswerte, belasten aber Konjunkturerwartungen in Europa."
+   },
+   "werte": [
+    "RHM"
+   ],
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Selenskyj warnt vor neuen russischen Angriffen",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Finnland meldet Luftraumverletzung durch Russland",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Chips: Exportkontrollen und Speicherchip-Wettbewerb",
+   "region": "Global",
+   "lage": "Reuters berichtet, US-Präsident Trump müsse nach einem Nvidia-Skandal über Exportbeschränkungen für KI-Chips entscheiden (unterzeichnen, Veto oder nichts tun). SK Hynix hat laut Reuters die Produktion von HBM4E-Speicherchips begonnen, der Wettbewerb mit Samsung verschärft sich. MarketWatch schreibt, das Gewinnwachstum des S&P 500 hänge derzeit an Nvidia und Micron; CNBC meldet, Michael Burry kaufe Broadcom und sehe Nvidias Vormachtstellung schwinden.",
+   "trend": "stabil",
+   "einschaetzung": "Die Abhängigkeit der Indexgewinne von wenigen KI-Werten könnte Schwankungen verstärken; Exportregeln könnten Umsätze in China berühren. Micron liegt auf Wochensicht bei −11,6 %, Nvidia seit Jahresbeginn bei −24,0 %.",
+   "markt": {
+    "betroffen": [
+     "Halbleiter",
+     "Speicherchips",
+     "KI-Infrastruktur"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Neue Exportregeln könnten Absatzmärkte einschränken, während der Wettbewerb bei HBM-Speichern Margen beeinflussen könnte."
+   },
+   "werte": [
+    "NVDA",
+    "MU",
+    "AVGO"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "titel": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "China: Industriegewinne wachsen langsamer, Handelsuntersuchungen ohne veröffentlichte Ergebnisse",
+   "region": "Asien",
+   "lage": "Chinas Industriegewinne wuchsen im November laut Reuters so langsam wie seit drei Monaten nicht, die Nachfrage bleibt schwach. China hat laut Reuters Untersuchungen zu US-Handelsbarrieren abgeschlossen, hält die Ergebnisse aber zurück. Der deutsche Digitalminister Wildberger warnte laut Tagesschau vor Abhängigkeit von den USA und China bei KI.",
+   "trend": "stabil",
+   "einschaetzung": "Schwache chinesische Nachfrage könnte exportorientierte europäische Unternehmen belasten; ob die zurückgehaltenen Ergebnisse als Verhandlungsmasse dienen, ist offen.",
+   "markt": {
+    "betroffen": [
+     "Industrie",
+     "Luxusgüter",
+     "Rohstoffe"
+    ],
+    "richtung": "negativ",
+    "erklaerung": "Geringere Nachfrage aus China könnte Absatz und Rohstoffpreise dämpfen."
+   },
+   "werte": [
+    "MC"
+   ],
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "China completes US trade barrier probes, holds back findings",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
+    }
+   ]
+  },
+  {
+   "titel": "Deutsche Autoindustrie: Stellenabbau und Sparkurs",
+   "region": "Europa",
+   "lage": "DW meldet, Volkswagen wolle bis Ende des Jahrzehnts 100.000 Stellen abbauen. Die Tagesschau berichtet über weniger Homeoffice bei Mercedes und anderen ab 2027 sowie über Abfindungen bei Mercedes. Volkswagen und Mercedes-Benz stiegen auf Wochensicht um 7,5 % bzw. 8,7 %, liegen aber seit Jahresbeginn bei −32,9 % bzw. −33,8 %.",
+   "trend": "stabil",
+   "einschaetzung": "Der Umbau könnte Kosten senken, birgt aber soziale und politische Spannungen; Risiko: Streiks (siehe Prognose zu VW-Streiks).",
+   "markt": {
+    "betroffen": [
+     "Autohersteller",
+     "Zulieferer"
+    ],
+    "richtung": "gemischt",
+    "erklaerung": "Kostensenkung könnte Margen stützen, Stellenabbau signalisiert zugleich schwache Nachfrage."
+   },
+   "werte": [
+    "VOW3",
+    "MBG"
+   ],
+   "quellen": [
+    {
+     "name": "DW",
+     "titel": "Volkswagen to cut 100,000 jobs by end of decade",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Weniger Homeoffice ab 2027 bei Mercedes und Co.",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakM0b196Q2lVdDhPZjJoTkVjRkgyOWQxYzlGVjhKN3ZWTGo0b0U5M0pBeGo1bVppdlJ5SVMtbDAyTWgyVWY2TDFYNG1UQ0FQV3BvVXAtMzBPU0lHT2xPeE5yWVpsV2xDcEF3cWkxazM1UzhqS1NkcjZmYnpjYVNGcXJVN3NWbWNzQ2w4dGYyZzgyb21xdHZQYXVBNjFQVEVweHJtTzlicTFzZ2s1ckFUeTdGUWx2M2ZNWVJr?oc=5"
+    }
+   ]
+  }
+ ],
+ "werte": [
+  {
+   "id": "NVDA",
+   "notiz": "MarketWatch beschreibt, wie Nvidia den Titel des wertvollsten Unternehmens verlor; Reuters berichtet über anstehende Entscheidungen zu KI-Chip-Exportbeschränkungen. Der Kurs liegt bei 141,83 USD (Woche +3,0 %, seit Jahresbeginn −24,0 %).",
+   "quellen": [
+    {
+     "name": "Reuters",
+     "titel": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXZOM2tWTGNCQjE4NUtxQUNzd1dXSnhZTXI2RGRDVkNXUklwbTZQQ0tKUTFGUURtU1FISVltTW5ELWU1aGZYZ1lnUkhfZDNuM0VsbkNXY0RLOExEdWR6TmloRlJJbTJIcDVueE5SRkVTclBJMW9jN1NIVGpGajYxb2sxbDg5dmVFYVZPNV9CZ1YyTEdzME5IQ0VtelRzVG9PdG5NVXpadnp2ZDlpbmROLW1KcGlmU2JhYjRDWEE0YlY?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "MU",
+   "notiz": "Micron fiel auf Wochensicht um 11,6 %, liegt seit Jahresbeginn aber bei +166 %. MarketWatch nennt Micron neben Nvidia als Treiber des S&P-500-Gewinnwachstums.",
+   "quellen": [
+    {
+     "name": "MarketWatch",
+     "titel": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "AVGO",
+   "notiz": "CNBC meldet, Michael Burry habe Broadcom gekauft und sehe es als „natürlichen Gewinner“, wenn Nvidias Dominanz nachlasse. Der Kurs steht seit einem Monat bei +32,3 %.",
+   "quellen": [
+    {
+     "name": "CNBC",
+     "titel": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5"
+    },
+    {
+     "name": "MarketWatch",
+     "titel": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "META",
+   "notiz": "Ein niederländisches Gericht hat den Verkauf von Metas Smart-Brillen in den Niederlanden aus Datenschutzgründen untersagt (AP, BBC, DW, CNBC). Die Aktie liegt auf Monatssicht bei +24,9 %.",
+   "quellen": [
+    {
+     "name": "AP",
+     "titel": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5"
+    },
+    {
+     "name": "BBC",
+     "titel": "Sale of Meta smart glasses banned in Netherlands",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "VOW3",
+   "notiz": "DW meldet den geplanten Abbau von 100.000 Stellen bis Ende des Jahrzehnts. Die Aktie stieg auf Wochensicht um 7,5 %, liegt seit Jahresbeginn aber bei −32,9 %.",
+   "quellen": [
+    {
+     "name": "DW",
+     "titel": "Volkswagen to cut 100,000 jobs by end of decade",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5"
+    },
+    {
+     "name": "Tagesschau",
+     "titel": "Weniger Homeoffice ab 2027 bei Mercedes und Co.",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakM0b196Q2lVdDhPZjJoTkVjRkgyOWQxYzlGVjhKN3ZWTGo0b0U5M0pBeGo1bVppdlJ5SVMtbDAyTWgyVWY2TDFYNG1UQ0FQV3BvVXAtMzBPU0lHT2xPeE5yWVpsV2xDcEF3cWkxazM1UzhqS1NkcjZmYnpjYVNGcXJVN3NWbWNzQ2w4dGYyZzgyb21xdHZQYXVBNjFQVEVweHJtTzlicTFzZ2s1ckFUeTdGUWx2M2ZNWVJr?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "RHM",
+   "notiz": "Rheinmetall stieg am Tag um 3,6 %. Die FAZ ordnet den Kursrückgang von rund 50 % trotz Rüstungsboom ein; seit Jahresbeginn liegt der Wert bei −47,2 %.",
+   "quellen": [
+    {
+     "name": "FAZ",
+     "titel": "Rheinmetall: Warum die Aktie trotz Rüstungsboom 50 Prozent verlor",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkVWTkI4Y0o2SmUzLUwzakhjNzZjSjg2RlVhQmdxSHc3N2R0RTVzVk9WSGtObHZFenhfeFRhdFU1dExJOWZMY1U5WmdmUWNCSTJsMlVzRko2Y1VIUWxLbnNVTE10bDhFUzdEaHg1dlNUTHgwZW9ybElHeHdrUVA0NGJxLUg2UHJEdzF6d2dFQlpuLWpiLVd2MTNoSVhvUXU4bWhZRjFrd1lISlAzTXVSX3lCM0w0ZDNxY01uVDZNOA?oc=5"
+    },
+    {
+     "name": "AP",
+     "titel": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+    }
+   ]
+  }
+ ],
+ "europa_chancen": [
+  {
+   "titel": "Anhaltender Krieg und Luftraumverletzungen stützen Verteidigungsthemen",
+   "warum": "Neue russische Angriffe und die Verletzung des finnischen Luftraums könnten die Nachfrage nach europäischer Verteidigung stützen. Rheinmetall stieg am Tag um 3,6 %, liegt aber seit Jahresbeginn bei −47,2 %.",
+   "werte": [
+    "RHM",
+    "AIR"
+   ],
+   "risiko": "Ein Waffenstillstand oder Haushaltsengpässe könnten die Erwartungen dämpfen; der Kurs fiel trotz Rüstungsboom deutlich (FAZ).",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "titel": "Finnland meldet Luftraumverletzung durch Russland",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    },
+    {
+     "name": "BBC",
+     "titel": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "FAZ",
+     "titel": "Rheinmetall: Warum die Aktie trotz Rüstungsboom 50 Prozent verlor",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkVWTkI4Y0o2SmUzLUwzakhjNzZjSjg2RlVhQmdxSHc3N2R0RTVzVk9WSGtObHZFenhfeFRhdFU1dExJOWZMY1U5WmdmUWNCSTJsMlVzRko2Y1VIUWxLbnNVTE10bDhFUzdEaHg1dlNUTHgwZW9ybElHeHdrUVA0NGJxLUg2UHJEdzF6d2dFQlpuLWpiLVd2MTNoSVhvUXU4bWhZRjFrd1lISlAzTXVSX3lCM0w0ZDNxY01uVDZNOA?oc=5"
+    }
+   ]
+  },
+  {
+   "titel": "KI-Abhängigkeit von USA und China als Argument für europäische Technik",
+   "warum": "Digitalminister Wildberger warnt vor Abhängigkeit von USA und China bei KI; Speicherchips und Halbleiter-Ausrüster wie ASML oder Infineon könnten von hohem Investitionsbedarf profitieren. Infineon liegt auf Wochensicht bei +8,9 %.",
+   "werte": [
+    "ASML",
+    "IFX"
+   ],
+   "risiko": "Exportkontrollen und schwache chinesische Nachfrage könnten Umsätze belasten; ASML liegt auf Wochensicht bei −2,1 %.",
+   "quellen": [
+    {
+     "name": "Tagesschau",
+     "titel": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html"
+    },
+    {
+     "name": "Reuters",
+     "titel": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "titel": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5"
+    }
+   ]
+  }
+ ],
+ "termine": [
+  {
+   "datum": "2027-01-27",
+   "was": "Zinsentscheid der US-Notenbank (FOMC)",
+   "warum_wichtig": "Polymarket sieht für Januar mit 89,5 % eine Zinserhöhung um 25 Basispunkte; die Entscheidung dürfte Anleiherenditen und Technologiewerte beeinflussen."
+  },
+  {
+   "datum": "2027-03-17",
+   "was": "Zinsentscheid der US-Notenbank (FOMC) mit Projektionen",
+   "warum_wichtig": "Neue Zins- und Konjunkturprojektionen der Fed."
+  }
+ ]
+}
