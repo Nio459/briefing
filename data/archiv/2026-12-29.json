@@ -1,0 +1,405 @@
+{
+  "datum": "2026-12-29",
+  "kurzfassung": [
+    "Die USA haben militärische Ziele in Kuba angegriffen; Havanna weist die US-Begründung zurück, Russland und China verurteilen den Angriff.",
+    "Trump will das Gesetz zu strengeren Exportkontrollen für KI-Chips nicht unterzeichnen, aber auch nicht per Veto stoppen – es wird ohne seine Unterschrift Gesetz. Asiens Chipwerte gaben nach.",
+    "Israel hat nach der Tötung eines Hisbollah-Kommandeurs auch die Bekaa-Ebene im Libanon angegriffen; Russland setzt nach dem Ende der Weihnachtswaffenruhe seine Angriffe auf Kiew fort.",
+    "Die Märkte zeigen sich robust: Zum Handelsschluss lagen S&P 500 (+0,7 %) und DAX (+0,2 %) im Plus, die 10-jährige US-Rendite steht bei 5,02 %, Bitcoin verlor 3,4 %."
+  ],
+  "themen": [
+    {
+      "titel": "USA greifen militärische Ziele in Kuba an",
+      "region": "Lateinamerika",
+      "lage": "Nach Angaben von Präsident Trump haben US-Streitkräfte militärische Ziele in Kuba getroffen und Waffen zerstört; laut Tagesschau wurden Anlagen im Hafen von Havanna getroffen. Außenminister Rubio nennt als Ziel ein Drohnenprogramm. Kubas Präsident Díaz-Canel weist die US-Begründung zurück, erklärt das Militär für bereit zur Antwort und will laut Tagesschau zugleich eine Eskalation vermeiden. Russland, China und Südafrika verurteilen den Angriff.",
+      "trend": "verschaerft",
+      "einschaetzung": "Die Lage könnte sich weiter zuspitzen, falls Kuba oder verbündete Staaten reagieren; bisher gibt es dafür in den Meldungen keine Belege. Polymarket sieht eine US-Invasion Kubas 2026 bei nur 6,5 %.",
+      "markt": {
+        "betroffen": [
+          "Dollar",
+          "Kryptowährungen",
+          "Ölpreis",
+          "Börsen insgesamt"
+        ],
+        "richtung": "gemischt",
+        "erklaerung": "Geopolitische Unsicherheit stützte laut Reuters den Dollar; die Tagesschau berichtet von Druck auf Kryptowährungen, während der DAX robust blieb. Bitcoin verlor laut Kursdaten am Tag 3,4 %."
+      },
+      "werte": [
+        "BTC",
+        "EURUSD"
+      ],
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Trump says US struck military targets in Cuba, destroyed weapons",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUlYV21tZ0x2RDN1emFjVVpmVWsxMFFEdkVrcDFVSTBPMF9VOUpYRERFTlhnaGdKcTVMRlBzbkFHOW5rNmdOMzNpZ1NEbDFSUTBkM3NNMzQxTDJ5bnNWUXpYV19tTVIzN0JPQXpVbjR2QWlZLVJHNnh6anFsbWVnQi16cEFPb1ZtWGJjTDcxM1g1eTc1SklkajV4S0hjTW1PaDBlZmJ6WFo?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Why has the US struck Cuba and what do we know so far?",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
+          "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Russia denounces US strike on Cuba as 'unprovoked act of aggression'",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "KI-Chip-Exportgesetz wird ohne Trumps Unterschrift Gesetz",
+      "region": "USA",
+      "lage": "Der US-Kongress hat ein Gesetz zu strengeren Kontrollen für KI-Chip-Exporte nach China verabschiedet. Trump erklärt laut BBC und AP, er werde es nicht unterzeichnen, aber auch nicht per Veto stoppen; er begründet das mit einer Belastung der Beziehungen zu China. Laut Handelsblatt gehörten Halbleiterwerte in Tokio zu den größten Verlierern, Reuters berichtet von Belastung für Asiens Börsen.",
+      "trend": "verschaerft",
+      "einschaetzung": "Das Gesetz könnte die Umsätze von Chipherstellern mit China begrenzen und die Spannungen mit Peking erhöhen; Risiko: Gegenmaßnahmen Chinas, die Lieferketten treffen.",
+      "markt": {
+        "betroffen": [
+          "Halbleiter",
+          "KI-Infrastruktur",
+          "asiatische Technologiewerte"
+        ],
+        "richtung": "negativ",
+        "erklaerung": "Strengere Ausfuhrregeln schränken potenzielle Absatzmärkte ein, daher gerieten Chipwerte in Asien unter Druck. Auf Wochensicht verloren Micron 11,6 % und AMD 5,1 %."
+      },
+      "werte": [
+        "NVDA",
+        "MU",
+        "AMD",
+        "TSM"
+      ],
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "titel": "Trump says he won’t sign chips export control bill but it will become law without him",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
+          "link": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Nikkei, Topix, CSI 300: Asiens Börsen schwächeln – US-Chip-Gesetz belastet Technologiewerte",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-schwaecheln-us-chip-gesetz-belastet-technologiewerte/100280527.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Russland setzt nach Ende der Waffenruhe Angriffe auf die Ukraine fort",
+      "region": "Osteuropa",
+      "lage": "Nach dem Ende der Weihnachtswaffenruhe hat Russland laut AP Kiew mit Raketen angegriffen; weitere Angriffe töteten laut AP und Tagesschau mehrere Menschen, in Kiew gibt es neue Stromausfälle. Außenminister Lawrow sagt laut Reuters, Russland stimme keiner dauerhaften Waffenruhe zu. Die Ukraine meldet einen Angriff auf Russland ausschließlich mit eigenen Raketen (BBC). Italien will laut Reuters ein Ukraine-Hilfsdekret verabschieden, möglicherweise ohne Militärlieferungen.",
+      "trend": "verschaerft",
+      "einschaetzung": "Die Aussagen Lawrows sprechen dagegen, dass kurzfristig eine dauerhafte Feuerpause zustande kommt. Polymarket sieht eine Waffenruhe bis Ende 2027 bei 34 %.",
+      "markt": {
+        "betroffen": [
+          "Rüstung",
+          "europäische Energiepreise"
+        ],
+        "richtung": "gemischt",
+        "erklaerung": "Anhaltende Kämpfe stützen die Nachfrage nach Rüstungsgütern; Rheinmetall legte am Tag um 2,8 % zu. Zugleich bleibt Unsicherheit für europäische Energie und Konjunktur."
+      },
+      "werte": [
+        "RHM"
+      ],
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Erneut Tote bei russischen Angriffen in der Ukraine",
+          "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Italy set to approve Ukraine aid decree, may hold off military supplies",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa1N4WWNuMjg1QmJ2UGtfMGUwYWpYcTd5aGtzWjFDSnZQRml0OVhXMGVlbDV5czlEb1l1Ykw5ZUYyRDYtT3puS1JHc21jbjRtd2J1d3FWcm4wOHFSclE0TUxjNlItVWFFLUxXM01ENUduU1I3UEp4RUZtd2Z3WFg0YWNVdzdGNmVwUk1IMXdSVjFwU05PTVZvTWQ0M3FrWXEwMGNjdGlwUTZkaFhmQ1E?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Israel greift im Libanon an – innenpolitische Spannungen in Israel",
+      "region": "Nahost",
+      "lage": "Israel hat laut AP erstmals seit Monaten ein Ziel nahe Beirut angegriffen und einen hochrangigen Hisbollah-Vertreter getötet; danach folgten laut DW Angriffe in der Bekaa-Ebene. Laut BBC ist es der bedeutendste Angriff auf die Hisbollah seit dem Amtsantritt von Premier Eisenkot. In Tel Aviv kam es zu gewaltsamen Zusammenstößen zwischen Anhängern Netanjahus und der Polizei (BBC, DW). Iran erklärt laut Reuters, es werde keine Gespräche mit den USA geben, solange Sanktionen und die Seeblockade nicht aufgehoben seien. In Riad starben laut BBC zwei Frauen durch Trümmer einer abgefangenen Huthi-Rakete.",
+      "trend": "verschaerft",
+      "einschaetzung": "Eine weitere Eskalation im Libanon ist möglich; Polymarket sieht für den 30.12. eine israelische Militäraktion im Libanon bei 79,5 %. Eine Einigung mit Iran erscheint kurzfristig unwahrscheinlich.",
+      "markt": {
+        "betroffen": [
+          "Ölpreis",
+          "Gold",
+          "Rüstung"
+        ],
+        "richtung": "unklar",
+        "erklaerung": "Konflikte in der Region können Ölpreise beeinflussen; Brent notiert bei 90,6 US-Dollar (Tag -0,2 %), Gold gab am Tag um 1,1 % nach – eine klare Marktreaktion ist bisher nicht erkennbar."
+      },
+      "werte": [
+        "BRENT",
+        "GOLD"
+      ],
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5"
+        },
+        {
+          "name": "DW",
+          "titel": "Israel hits east Lebanon after strike kills Hezbollah leader",
+          "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "name": "BBC",
+          "titel": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "DW",
+          "titel": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+          "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Zinsangst und Dollarstärke prägen die Märkte zum Jahresende",
+      "region": "Global",
+      "lage": "Laut Reuters belasten ein fester Dollar und Wetten auf eine Zinserhöhung der Fed den Goldpreis. Die 10-jährige US-Rendite liegt bei 5,02 %, die zweijährige bei 4,85 %. Polymarket sieht für die Fed-Sitzung im Januar eine Anhebung um 25 Basispunkte bei 88,5 %. Der DAX nähert sich laut Tagesschau dem Rekordhoch; das Handelsblatt schreibt, im neuen Jahr müsse der KI-Boom Gewinne und Cashflows liefern.",
+      "trend": "stabil",
+      "einschaetzung": "Weitere Zinserhöhungen könnten Anleihen und hoch bewertete Technologiewerte belasten; Risiko: schwächere Konjunkturdaten würden die Zinserwartungen verändern.",
+      "markt": {
+        "betroffen": [
+          "US-Staatsanleihen",
+          "Gold",
+          "Technologieaktien",
+          "Dollar"
+        ],
+        "richtung": "gemischt",
+        "erklaerung": "Höhere Zinsen erhöhen die Renditen sicherer Anleihen und machen Gold ohne Zins weniger attraktiv. Gold fiel auf Wochensicht um 3,5 %, der Dollar legte zu (EUR/USD 1,0679)."
+      },
+      "werte": [
+        "US10Y",
+        "GOLD",
+        "DAX",
+        "EURUSD"
+      ],
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Firm dollar and Fed rate hike bets pressure gold",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Marktbericht: DAX tastet sich in Richtung Rekordhoch",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Dax aktuell: Sechster Gewinntag in Folge? Dax gibt Tagesplus wieder her",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-gibt-tagesplus-wieder-her/100280554.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/us-boersen-welche-chancen-und-risiken-erwarten-anleger-2027/100274495.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Serbien: Kandidat der Studentenbewegung gewinnt Präsidentenwahl",
+      "region": "Europa",
+      "lage": "Der Kandidat der Studentenliste, Radomir Saičić, hat laut vorläufigen Zahlen die Präsidentenwahl in Serbien gewonnen; BBC nennt unter Berufung auf das Meinungsforschungsinstitut CRTA 83,7 % der Stimmen. Reuters spricht von einem deutlichen Sieg der Studentenbewegung, auch AP bestätigt das vorläufige Ergebnis.",
+      "trend": "stabil",
+      "einschaetzung": "Der Sieg könnte die serbische Innenpolitik und das Verhältnis zur EU verändern; direkte Marktwirkungen sind aus den Meldungen nicht erkennbar.",
+      "markt": {
+        "betroffen": [
+          "serbische Anleihen",
+          "Westbalkan-Investitionen"
+        ],
+        "richtung": "unklar",
+        "erklaerung": "Politische Weichenstellungen in Serbien könnten Investorenstimmung und EU-Annäherung beeinflussen; Belege für Marktreaktionen liegen nicht vor."
+      },
+      "werte": [],
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Serbia's student-led movement declares victory in presidential election",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVVxMnpYczNGTThZbkttSGo2a21LSEVJUTZwMFVzaW16QVRTTjlHUWdCQ0lXX3F3ODhHRVhScWlNRENCdFFrc19mVFlsMkx2Qk5NSDFZOHUtM1d2S3FOWEM1X3UzM1FLYzIwYVpVOUR1S1F3MHlhaldjcDA5NmRkcklSdlpQeW1fTW9UTjNnMHhrVHdRMThxZWpBVjZ5a1IwN0tVVmVjNGtGQm5fZHB6TThmMkUzWEY5M2MtT2dn?oc=5"
+        },
+        {
+          "name": "AP",
+          "titel": "Early official tally confirms student candidate Saicic won Serbia presidency",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0pkT2E2UENpRzBnelVqUTgxYVFtLXRQMWs4WDFTVXZIekc4RTNiNWwxT1NQTVJ6WlFuX1dEbTBZam9ELVhGdWRadDlaS1dYbXZuZkZMcHdCOVNzQjJtTGVyNmFrdzdFdTJsRkJPQnF2VGloRXZWOXRBQVRuZXdMMm9Dc1o2UzdCN1lDLWhjM1AxSjFSWVJyeEllYVpzLUlKLUE?oc=5"
+        }
+      ]
+    }
+  ],
+  "werte": [
+    {
+      "id": "NVDA",
+      "notiz": "Singapur hat die Firma Megaspeed wegen mutmaßlich illegaler Transfers von Nvidia-KI-Chips angeklagt (Reuters, AP, BBC, CNBC); Nvidia ist darin ein früherer Kunde. Die Aktie stieg am Tag um 0,7 %, liegt aber im Monat 8,7 % und seit Jahresbeginn 24,0 % im Minus.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxY3ZyNURDQkdTbE9ZYU1aRWVvdXZRYkg1UjJ6ejJkSGxDYklzX3JYTmxib0FnV3JCc1VvakpOY2ROWnZ1dTZZMk9iZktTNFBSaGtpY19Sbk02OGM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "MU",
+      "notiz": "Micron verlor auf Wochensicht 11,6 %, im Umfeld des Chip-Exportgesetzes. MarketWatch schreibt, das Gewinnwachstum des S&P 500 hänge derzeit stark an Nvidia und Micron.",
+      "quellen": [
+        {
+          "name": "MarketWatch",
+          "titel": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "AMD",
+      "notiz": "AMD gab am Tag um 1,3 % und auf Wochensicht um 5,1 % nach, im Umfeld der Sorgen über Chip-Exportbeschränkungen; seit Jahresbeginn bleibt ein Plus von 124,7 %.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "AMD.CCP",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xSHNLellOY0Izcmgxa05SRDlvOHV0U29LZXE3dUJ6ZUUxRnlodHFKZTk2UUhIQWFLYjJ2aDRVT2dQRzhEQzRZZVp2RG1RMUlmUi1VRXNmYUdVei1oRk5nQWF3b1E3eW1yVFo5Yi1WTUNlV0x0eGJQdA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "RHM",
+      "notiz": "Rheinmetall stieg am Tag um 2,8 %, in einer Woche um 7,2 %. Die FAZ analysiert, warum die Aktie trotz Rüstungsboom rund 50 % verloren hat; seit Jahresbeginn beträgt das Minus laut Kursdaten 45,7 %.",
+      "quellen": [
+        {
+          "name": "FAZ",
+          "titel": "Rheinmetall: Warum die Aktie trotz Rüstungsboom 50 Prozent verlor",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkVWTkI4Y0o2SmUzLUwzakhjNzZjSjg2RlVhQmdxSHc3N2R0RTVzVk9WSGtObHZFenhfeFRhdFU1dExJOWZMY1U5WmdmUWNCSTJsMlVzRko2Y1VIUWxLbnNVTE10bDhFUzdEaHg1dlNUTHgwZW9ybElHeHdrUVA0NGJxLUg2UHJEdzF6d2dFQlpuLWpiLVd2MTNoSVhvUXU4bWhZRjFrd1lISlAzTXVSX3lCM0w0ZDNxY01uVDZNOA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "GOOGL",
+      "notiz": "MarketWatch beschreibt ein überraschendes KI-Comeback von Google; die Aktie stieg am Tag um 1,2 % und auf Wochensicht um 4,6 %. Reuters meldet neue Gemini-Sicherheitsvorkehrungen gegen Kryptografie-Risiken.",
+      "quellen": [
+        {
+          "name": "MarketWatch",
+          "titel": "Google just pulled off a surprising AI comeback. Here’s how.",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHphR25FaVN4Yjd4ZXJWdHFzcFdxRm94TmgxaTgtaXI2bXRiUWdOM2FrLTFnMWVTZ3NwdHl1RmRoS3ZrZ3o0aUxEVEJITllkTnBtZFVSakJlNjdIOW05TGg3c3EyUWNOZjFPZ1czaTcyVWkwQ1ZTcjZVYjNvOHFKQTNtQnAwUWRyakJHQXYwdnF2dVZ0T1ZPZkNTZDMxVXg3Rmc?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Google rolls out Gemini safeguards to curb cryptography risks",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5"
+        }
+      ]
+    }
+  ],
+  "europa_chancen": [
+    {
+      "titel": "Rekordgenehmigungen für Rüstungsexporte aus Deutschland",
+      "warum": "Die Bundesregierung hat 2026 Rüstungsexporte über 20,71 Mrd. Euro genehmigt, so viel wie nie; größter Empfänger ist die Ukraine. Das könnte deutschen Rüstungsunternehmen wie Rheinmetall Aufträge sichern.",
+      "werte": [
+        "RHM"
+      ],
+      "risiko": "Die Ausfuhren, etwa nach Israel, sind politisch umstritten, und ein Waffenstillstand könnte die Nachfrage dämpfen. Rheinmetall liegt seit Jahresbeginn 45,7 % im Minus, Genehmigungen sind keine Umsätze.",
+      "quellen": [
+        {
+          "name": "Tagesschau",
+          "titel": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+          "link": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html"
+        },
+        {
+          "name": "FAZ",
+          "titel": "Rheinmetall: Warum die Aktie trotz Rüstungsboom 50 Prozent verlor",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkVWTkI4Y0o2SmUzLUwzakhjNzZjSjg2RlVhQmdxSHc3N2R0RTVzVk9WSGtObHZFenhfeFRhdFU1dExJOWZMY1U5WmdmUWNCSTJsMlVzRko2Y1VIUWxLbnNVTE10bDhFUzdEaHg1dlNUTHgwZW9ybElHeHdrUVA0NGJxLUg2UHJEdzF6d2dFQlpuLWpiLVd2MTNoSVhvUXU4bWhZRjFrd1lISlAzTXVSX3lCM0w0ZDNxY01uVDZNOA?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche Industrie: mehr Produktion, aber weniger Jobs",
+      "warum": "Laut IW-Umfrage erwarten Verbände 2027 mehr Produktion bei weniger Investitionen und Stellen; der DAX nähert sich einem Rekordhoch. Das könnte Effizienz- und Automatisierungsanbieter wie Siemens begünstigen.",
+      "werte": [
+        "SIE",
+        "DAX"
+      ],
+      "risiko": "Hohe Energiekosten, Bürokratie und Investitionen im Ausland belasten laut Tagesschau; jeder vierte Industriebetrieb streicht Stellen.",
+      "quellen": [
+        {
+          "name": "Tagesschau",
+          "titel": "IW-Verbandsumfrage: Mehr Produktion erwartet - mit weniger Jobs",
+          "link": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+          "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-27",
+      "was": "Zinsentscheid der US-Notenbank (FOMC)",
+      "warum_wichtig": "Polymarket sieht für Januar eine Zinserhöhung um 25 Basispunkte bei 88,5 %; die Entscheidung dürfte Anleiherenditen und Technologiewerte beeinflussen."
+    },
+    {
+      "datum": "2027-03-17",
+      "was": "Zinsentscheid der US-Notenbank (FOMC) mit Projektionen",
+      "warum_wichtig": "Neue Zins- und Konjunkturprojektionen der Fed; Polymarket sieht für März eine Erhöhung bei 62,5 %."
+    }
+  ]
+}
