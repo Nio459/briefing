@@ -1,0 +1,489 @@
+{
+  "datum": "2026-12-30",
+  "kurzfassung": [
+    "Nach dem US-Angriff auf Kuba hat Havanna laut Reuters nicht vergolten; Kubas Präsident schließt laut Tagesschau Gespräche unter Zwang aus, während Frankreich, die Bundesregierung, Australien und die Türkei den Angriff kritisieren.",
+    "Trump lässt das Gesetz zu strengeren Exportkontrollen für KI-Chips ohne Unterschrift in Kraft treten; Singapur hat zudem als erstes Land Megaspeed im Nvidia-Chip-Skandal angeklagt.",
+    "Russland und die Ukraine wollen weitere 700 Kriegsgefangene austauschen (insgesamt 1.400 bis Neujahr); Putin räumt ein, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist.",
+    "An den Börsen zeigen sich die Märkte robust: Der DAX steigt den siebten Handelstag in Folge, S&P 500 und Dow liegen am Tag leicht im Minus. Die 10-jährige US-Rendite steht bei 5,09 %, Polymarket sieht für die Fed-Sitzung im Januar eine Zinserhöhung bei 86,5 %."
+  ],
+  "themen": [
+    {
+      "titel": "USA greifen Ziele in Kuba an – Havanna vergilt nicht, lehnt Gespräche unter Zwang ab",
+      "region": "Lateinamerika",
+      "lage": "Die USA haben Ziele in Kuba angegriffen, darunter laut BBC eine Marineeinrichtung in Havanna und laut Reuters eine Militäranlage. Trump nennt den Angriff laut Tagesschau einen „vollen Erfolg“ und kündigt Gespräche mit Havanna an; Kubas Präsident Díaz-Canel erteilt Gesprächen unter Zwang laut Tagesschau eine Absage. Nach Reuters blieb die von den USA erwartete kubanische Vergeltung aus; in Havanna demonstrierten Tausende gegen den Angriff.",
+      "trend": "stabil",
+      "einschaetzung": "Das Ausbleiben einer Vergeltung dürfte die kurzfristige Eskalationsgefahr senken, ungelöst bleibt der Streit über Verhandlungen. Risiko: Kommt es zu weiteren Angriffen, könnten Reise- und Handelsströme in der Region erneut gestört werden (AP berichtet bereits von Flugstörungen).",
+      "markt": {
+        "betroffen": [
+          "US-Aktien",
+          "US-Dollar",
+          "Luftverkehr Amerika"
+        ],
+        "richtung": "gemischt",
+        "erklaerung": "Reuters meldet, dass die Märkte den Angriff gelassen aufnehmen: Europäische Aktien stiegen, der Dollar legte laut Reuters nach seinem Anstieg zunächst eine Pause ein. Die Unsicherheit bleibt, solange die Gesprächsfrage offen ist."
+      },
+      "werte": [
+        "SPX",
+        "DAX"
+      ],
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Why has the US struck Cuba and what do we know so far?",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "titel": "US prepared for Cuba retaliation that never came",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+          "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+          "link": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Stocks rise as markets shrug off US attack on Cuba",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Internationale Kritik und Streit über die Rechtmäßigkeit des Kuba-Angriffs",
+      "region": "Global",
+      "lage": "Frankreichs Präsident Macron nennt den Angriff laut Reuters einen Verstoß gegen das Völkerrecht; die Bundesregierung bezweifelt laut Tagesschau die Einhaltung des Völkerrechts und verweist auf das Gewaltverbot der UN-Charta. Australiens Premier Albanese unterstützt den Angriff laut Reuters nicht, die Türkei stellt sich dagegen. Die US-Regierung nennt laut AP verschiedene Gründe, von Drohnen bis zur Monroe-Doktrin; Experten bezweifeln laut BBC und AP die Fähigkeit Kubas, die USA zu bedrohen. In den USA wollen Demokraten laut BBC eine Resolution zur Begrenzung der Kriegsbefugnisse durchsetzen.",
+      "trend": "verschaerft",
+      "einschaetzung": "Die Debatte könnte das Verhältnis der USA zu europäischen Partnern belasten und im US-Kongress ab Januar zu Auseinandersetzungen über Militärausgaben führen. Wie belastbar die US-Begründung ist, lässt sich aus den vorliegenden Meldungen nicht abschließend beurteilen.",
+      "markt": {
+        "betroffen": [
+          "Transatlantische Beziehungen",
+          "US-Staatsanleihen"
+        ],
+        "richtung": "unklar",
+        "erklaerung": "Direkte Marktwirkungen sind in den Meldungen nicht belegt; politische Unsicherheit in Washington könnte Risikoaufschläge erhöhen, falls sie Haushaltsfragen berührt."
+      },
+      "werte": [],
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Macron calls US strikes on Cuba a violation of international law",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+          "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Australia does not support US strikes on Cuba, PM Albanese says",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnFRUUVCMjI1RHJVV3hIMnZOOXg0UUhSWUVocjdDVzd0cGNQVy1HTVI5MGRKWFhaVnp3dWIzam1tVHREdVZRVjloV0lCT2llRkZINnpnUWNXU3p0VC1Nbmctd21oOUVtMkpGOHVoem44eFFzZ0JDQXo5dENXRE1yeDlIWGRJa2RvdWpkMFV6TmlHQVJyczR4b1dVWUZxRzAwRnZjMl92MWhPUmNUMENF?oc=5"
+        },
+        {
+          "name": "AP",
+          "titel": "Trump, officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkdNYUV3SUViWEt2SjgzLTNfY29ScW00VGhlbUF5M2xKc1lCeUs5eDJJNDRKMHI2c091YU9LblpiQ1drZEh4UG1UUktUakI0V2dxcWxDa1NRbUxlRnZCT3ZTQm9ncFhCcEJXX055aTlWd0FwTkw5N2thMlFhOWxPVEFkM0hRODQxN0IyRWhFTjE1TFdPbEhZdlVEaw?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+          "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "titel": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "titel": "US-Gesetz zu KI-Chip-Exporten tritt ohne Trumps Unterschrift in Kraft; Nvidia-Schmuggelskandal",
+      "region": "Asien",
+      "lage": "Trump will das Gesetz mit strengen Grenzen für KI-Chip-Exporte laut BBC nicht unterzeichnen, aber durchgehen lassen; er verweist auf Schaden für die Beziehungen zu China. In Tokio gehörten Halbleiterwerte laut Handelsblatt zu den größten Verlierern. Singapur hat laut Tagesschau und BBC als erstes Land Anklage gegen Megaspeed wegen Beihilfe zum Schmuggel von Nvidia-Chips nach China erhoben. Der chinesische Chipentwickler Alkaidsemi legte laut Reuters bei seinem Börsendebüt in Hongkong um 94 % zu, Kunlun fiel um 16 %.",
+      "trend": "verschaerft",
+      "einschaetzung": "Das Gesetz könnte den Absatz von Spitzenchips nach China weiter begrenzen und chinesische Gegenmaßnahmen auslösen; das Debüt von Alkaidsemi deutet darauf hin, dass Anleger auf heimische chinesische Chipwerte setzen. Risiko: Unklar ist, wie das Gesetz im Detail umgesetzt wird.",
+      "markt": {
+        "betroffen": [
+          "Halbleiter",
+          "KI-Infrastruktur",
+          "chinesische Technologiewerte"
+        ],
+        "richtung": "negativ",
+        "erklaerung": "Strengere Exportgrenzen können Umsatzchancen von US-Chipherstellern in China schmälern, chinesische Anbieter könnten relativ profitieren."
+      },
+      "werte": [
+        "NVDA",
+        "MU",
+        "TSM",
+        "AMD"
+      ],
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Nikkei, Topix, CSI 300: Asiens Börsen schwächeln – US-Chip-Gesetz belastet Technologiewerte",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-schwaecheln-us-chip-gesetz-belastet-technologiewerte/100280527.html"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+          "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html"
+        },
+        {
+          "name": "BBC",
+          "titel": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Chinese chip designer Alkaidsemi ends up 94% in Hong Kong debut; Kunlun falls 16%",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVnhPVWtJNE1KVGFNODJsWEVxcF92VGhWQk80TFc1X0xDY1hIUmZJUmkwV1d2c3hZYVltaFh5d2dWYVJ5d2V3UEVUMm9BbGtlTWVZRDUxNG0xdGMwVlY5Rk1XWXh3UzFoZ296bHVLV18yb2lDdUZXRktPVDh3VGJyMVVseWV4Q3AtSDQzcWlaR3A4cFZVdkJ5Q0dkbFBJR1BwNTRJSk9RaWN1NWdHUnY4aUdXOFVfNEpScDdKZDQ5R3p3ZkROdWc?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Hohe US-Renditen und Zinserhöhungserwartung für die Fed im Januar",
+      "region": "USA",
+      "lage": "Die Rendite 10-jähriger US-Anleihen liegt laut KURSE bei 5,09 % (Woche +5,7 Basispunkte, seit Jahresbeginn +94 Basispunkte), die 2-jährige bei 4,89 %. Polymarket sieht für die Fed-Sitzung im Januar eine Zinserhöhung um 25 Basispunkte mit 86,5 %. MarketWatch berichtet, Trump nenne die Fed den größten Feind der USA, könne die Zinserhöhungen aber nicht stoppen; Reuters meldet, der Goldmarkt achte auf das Fed-Protokoll.",
+      "trend": "verschaerft",
+      "einschaetzung": "Hohe Renditen dürften Bewertungen wachstumsstarker Technologiewerte und kreditfinanzierter Branchen wie dem Immobiliensektor belasten. Risiko: Politischer Druck auf die Fed könnte die Unsicherheit über den Zinspfad erhöhen.",
+      "markt": {
+        "betroffen": [
+          "US-Staatsanleihen",
+          "Technologieaktien",
+          "Immobilien",
+          "Gold"
+        ],
+        "richtung": "negativ",
+        "erklaerung": "Höhere Zinsen erhöhen die Diskontierung zukünftiger Gewinne und die Finanzierungskosten; Handelsblatt berichtet zudem, dass in vielen Ländern 2027 weitere Zinserhöhungen erwartet werden."
+      },
+      "werte": [
+        "US10Y",
+        "US2Y",
+        "GOLD"
+      ],
+      "quellen": [
+        {
+          "name": "MarketWatch",
+          "titel": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+          "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Börsen: Wo dürften die Zinsen 2027 weiter steigen – und wo nicht?",
+          "link": "https://www.handelsblatt.com/finanzen/geldpolitik/boersen-wo-duerften-die-zinsen-2027-weiter-steigen-und-wo-nicht-01/100274415.html"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Gold ticks higher with market focus on Fed minutes",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5"
+        }
+      ]
+    },
+    {
+      "titel": "Russland und Ukraine tauschen Gefangene aus – Marschflugkörper in Finnland",
+      "region": "Osteuropa",
+      "lage": "Russland und die Ukraine wollen laut AP 700 Kriegsgefangene austauschen; laut Tagesschau sollen insgesamt 1.400 Soldaten bis Neujahr nach Hause kommen, vermittelt von den USA. Nach AP töteten russische Angriffe zuletzt vier Menschen und führten zu neuen Stromausfällen, Kiew rechnet mit einem schweren Raketenangriff. Putin räumt laut BBC ein, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist, und spricht von einem technischen Fehler. Der slowakische Regierungschef Fico traf laut Tagesschau Putin in Moskau.",
+      "trend": "stabil",
+      "einschaetzung": "Der Austausch könnte die Gesprächskanäle offenhalten, an einer dauerhaften Feuerpause ändert er für sich genommen nichts. Der Vorfall in Finnland könnte die Sicherheitsdebatte in Nordeuropa verschärfen.",
+      "markt": {
+        "betroffen": [
+          "Rüstung",
+          "Energie",
+          "europäische Aktien"
+        ],
+        "richtung": "gemischt",
+        "erklaerung": "Fortgesetzte Angriffe stützen die Nachfrage nach Rüstung, Fortschritte bei Gesprächen könnten sie dämpfen."
+      },
+      "werte": [
+        "RHM"
+      ],
+      "quellen": [
+        {
+          "name": "AP",
+          "titel": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+          "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
+        },
+        {
+          "name": "BBC",
+          "titel": "Putin admits Russian cruise missile entered Finnish airspace",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "titel": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
+          "link": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html"
+        }
+      ]
+    },
+    {
+      "titel": "Hormus-Drohnenangriff und Luftangriffe im Jemen belasten Nahost-Lage",
+      "region": "Nahost",
+      "lage": "Bei einem Drohnenangriff in der Straße von Hormus wurde laut Reuters ein indischer Seemann getötet; Südkoreas Parlament billigte laut Reuters einen erweiterten Marineeinsatz nahe Hormus. Die Huthi melden laut Reuters, ein saudischer Luftangriff habe in Mocha 28 Menschen getötet. AP berichtet über den Tod eines zehnjährigen Mädchens im Gazastreifen. In Israel sollen laut Tagesschau Krawalle bei Regierungsprotesten von einer Kommission untersucht werden. Brent liegt laut KURSE bei 90,19 US-Dollar (seit Jahresbeginn +48 %).",
+      "trend": "verschaerft",
+      "einschaetzung": "Anhaltende Angriffe nahe Hormus könnten das Ölpreisniveau hoch halten; Reuters verweist darauf, dass hohe Ölpreise die Stimmung an indischen Börsen drücken. Risiko: Importabhängige Volkswirtschaften leiden zuerst.",
+      "markt": {
+        "betroffen": [
+          "Öl",
+          "Schifffahrt",
+          "importabhängige Schwellenländer"
+        ],
+        "richtung": "negativ",
+        "erklaerung": "Gefährdete Seewege erhöhen Transport- und Versicherungskosten und stützen den Ölpreis."
+      },
+      "werte": [
+        "BRENT"
+      ],
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Drone attack kills Indian seafarer in Strait of Hormuz",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "South Korean parliament approves expanded naval mission near Hormuz",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "titel": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5"
+        },
+        {
+          "name": "AP",
+          "titel": "10-year-old Palestinian girl killed by gunfire in Gaza, and other Mideast news",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFdISjdMVXBLdUROLXctMW9XMHVPLXViWS1UZVpvV2tpcFBPT0RoRm5haUFFdnBNZ01xckd6U2t5TTV5ODczTmpBekU4VldsVVhreVJ6ZnF2cGJkWlZ4MXRrcC1JRUQ0QXFGX1l5V3M2bjVwWmM1ZDF2QVI4RUNHOWNXY0JrWTR3Sk9FV1dXaWtNa2NnM3pWVktjRjcxc1o2VXZaQw?oc=5"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Kommission soll sich mit Krawallen in Israel befassen",
+          "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html"
+        }
+      ]
+    },
+    {
+      "titel": "DAX in Jahresendrally – Europa hinkt beim KI-Boom hinterher",
+      "region": "Europa",
+      "lage": "Der DAX stieg laut Tagesschau auf den höchsten Wert seit Mitte November; laut Handelsblatt ist es der siebte Gewinntag in Folge und die beste Serie seit Juni. Der DAX liegt laut KURSE bei 26.463 Punkten (Woche +5,1 %). Laut Tagesschau stammen neun der zehn wertvollsten Unternehmen der Welt aus den USA, europäische Konzerne verlieren an Wert. Handelsblatt berichtet, dass kaum Absicherungen gegen fallende Kurse bestehen, und dass Anleger 2027 vom KI-Boom Belege für Gewinne erwarten.",
+      "trend": "stabil",
+      "einschaetzung": "Die Rally dünner Jahresendhandelstage könnte bei Enttäuschungen schnell drehen, weil laut Handelsblatt kaum abgesichert wird. Chancen: Zyklische und defensive Werte profitierten laut Reuters zuletzt.",
+      "markt": {
+        "betroffen": [
+          "DAX",
+          "Euro Stoxx 50",
+          "KI-Werte"
+        ],
+        "richtung": "positiv",
+        "erklaerung": "Gewinnmitnahmen am Jahresanfang sind möglich; kurzfristig stützen Jahresendkäufe die Kurse."
+      },
+      "werte": [
+        "DAX",
+        "SX5E",
+        "ASML"
+      ],
+      "quellen": [
+        {
+          "name": "Tagesschau",
+          "titel": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Dax aktuell: Dax verteidigt Gewinne der Weihnachtsrally – beste Serie seit Juni",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-zeigt-sich-stabil-beste-serie-seit-juni/100280791.html"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Dax-Sentiment: Die Weihnachtsrally hat die Marktstimmung komplett gedreht",
+          "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-die-weihnachtsrally-hat-die-marktstimmung-komplett-gedreht/100278383.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien-welche-chancen-und-risiken-erwarten-anleger-2027-an-den-us-boersen/100274495.html"
+        }
+      ]
+    }
+  ],
+  "werte": [
+    {
+      "id": "NVDA",
+      "notiz": "Singapur hat Megaspeed wegen mutmaßlicher Beihilfe zum Schmuggel von Nvidia-Chips angeklagt (Reuters, AP, BBC, CNBC); Megaspeed war ein früherer Nvidia-Kunde. Die Aktie ist am Tag unverändert (+0,01 %), liegt aber im Monat 5,0 % und seit Jahresbeginn 23,9 % im Minus.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
+        },
+        {
+          "name": "BBC",
+          "titel": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxY3ZyNURDQkdTbE9ZYU1aRWVvdXZRYkg1UjJ6ejJkSGxDYklzX3JYTmxib0FnV3JCc1VvakpOY2ROWnZ1dTZZMk9iZktTNFBSaGtpY19Sbk02OGM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "MU",
+      "notiz": "Laut MarketWatch hängt das Gewinnwachstum des S&P 500 derzeit stark an Nvidia und Micron; CNBC zitiert einen Analysten, Micron sei ein Gleichnis für die Halbleiterbranche. Die Aktie fiel am Tag um 1,8 % und in der Woche um 7,5 %, liegt aber seit Jahresbeginn 161,5 % im Plus.",
+      "quellen": [
+        {
+          "name": "MarketWatch",
+          "titel": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "titel": "Wedbush's Matt Bryson: Micron is a great parable for the broader story in semis right now",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVZFT1ZBSlBPN244TWR2RFhsWlFvQU5lQVJXMEduMVE4SXM1cGRvZW9NQWZUdjlfSHAxX2NJMG9CcW40eTFrZlJVNUtqMFM2dHU1SG9UVEJwWC12clpWN1FQRk5ZeGYtc0pjLVJmX2ZaX0JxN2lLaE5LTlVQMkNhZU9HaFBGQ2wzUnByMjdONG8xWHpDaS1CWnE3V3ZXOEpVNUJEME9lWVlnS1R4VWU1bTVyZFVqQkcxUUVDdlpoLV8yWHZMdGNtUG13?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "GOOGL",
+      "notiz": "MarketWatch berichtet über ein überraschendes KI-Comeback von Google und nennt Alphabet unter den Verlierern eines Dow-Rückgangs. Die Aktie fiel am Tag um 0,9 % und liegt seit Jahresbeginn 7,3 % im Minus.",
+      "quellen": [
+        {
+          "name": "MarketWatch",
+          "titel": "Google just pulled off a surprising AI comeback. Here’s how.",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHphR25FaVN4Yjd4ZXJWdHFzcFdxRm94TmgxaTgtaXI2bXRiUWdOM2FrLTFnMWVTZ3NwdHl1RmRoS3ZrZ3o0aUxEVEJITllkTnBtZFVSakJlNjdIOW05TGg3c3EyUWNOZjFPZ1czaTcyVWkwQ1ZTcjZVYjNvOHFKQTNtQnAwUWRyakJHQXYwdnF2dVZ0T1ZPZkNTZDMxVXg3Rmc?oc=5"
+        },
+        {
+          "name": "MarketWatch",
+          "titel": "Dow's nearly 200-point fall led by losses in shares of NVIDIA Corp., Alphabet Inc. Cl A",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOTkwUk92ZGV2OXQzZkxTcnd0em9ZdjRORnlXcDRVSEF6ZGdTbVdxM0FxMTVvT1VLT29LaHJxVjhXeWpvQWthVzNOdy1lZ1kzVTdKc1pIRGhHUUpyeVZSSUVuYm5IMXdEY2lhZGJTcEdvb0VTYlczaHFPTVlicWFSTFhfd3RNSGhsb0NERFU2UjJXWU55V0xpUU1FUWRsRDk3VDRHSjJlNGdhTThQYXlmeUt0RGxfM3I1azBLb2EwVnMwa0dtQXIzY25NT0I4emxvOGhvQ0MtbkV2UUVM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "TSLA",
+      "notiz": "Die US-Behörde weitet laut Reuters ihre Untersuchung zu Türgriffen auf 3,7 Millionen Fahrzeuge aus. Die Aktie fiel am Tag um 2,0 % und seit Jahresbeginn um 14,2 %.",
+      "quellen": [
+        {
+          "name": "Reuters",
+          "titel": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzNHaTA0Z3l5bzByN0hiUFdJQThVQU56c1BCeS01MFZHQWhFY2lJYUlJVjBnX3o4SWptYkNwc3JCMm5Zc3ZaVjA3WUpoOHpFekp1RGxpQUlFWHUzaUZqTEc3NzdpV1FUSV8yNnZ2ako0NGhMYV9naU1VTVpzMjZ5X0J3bklmcFJVa3dQTmJObFFaNk9hRmQ3cGF5OHVIUjRiYW5oTFFlNTNlNnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "RHM",
+      "notiz": "Die FAZ berichtet, die Aktie habe trotz Rüstungsboom rund 50 % verloren; laut KURSE liegt sie seit Jahresbeginn 44,6 % im Minus, stieg aber in der Woche um 9,8 % und am Tag um 1,6 %. Handelsblatt meldet eine Rüstungsaktie an der Spitze des DAX.",
+      "quellen": [
+        {
+          "name": "FAZ",
+          "titel": "Rheinmetall: Warum die Aktie trotz Rüstungsboom 50 Prozent verlor",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkVWTkI4Y0o2SmUzLUwzakhjNzZjSjg2RlVhQmdxSHc3N2R0RTVzVk9WSGtObHZFenhfeFRhdFU1dExJOWZMY1U5WmdmUWNCSTJsMlVzRko2Y1VIUWxLbnNVTE10bDhFUzdEaHg1dlNUTHgwZW9ybElHeHdrUVA0NGJxLUg2UHJEdzF6d2dFQlpuLWpiLVd2MTNoSVhvUXU4bWhZRjFrd1lISlAzTXVSX3lCM0w0ZDNxY01uVDZNOA?oc=5"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Dax aktuell: Sechster Dax-Gewinntag in Folge – Rüstungsaktie an der Spitze des Leitindex",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html"
+        }
+      ]
+    },
+    {
+      "id": "MBG",
+      "notiz": "Die Aktie stieg in der Woche um 8,8 %, am Tag um 0,4 %; sie liegt seit Jahresbeginn 34,1 % im Minus. Spezifische Meldungen zum Unternehmen liegen nicht vor; die Bewegung fällt in die breite DAX-Jahresendrally.",
+      "quellen": [
+        {
+          "name": "Handelsblatt",
+          "titel": "Dax aktuell: Dax verteidigt Gewinne der Weihnachtsrally – beste Serie seit Juni",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-zeigt-sich-stabil-beste-serie-seit-juni/100280791.html"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+          "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html"
+        }
+      ]
+    }
+  ],
+  "europa_chancen": [
+    {
+      "titel": "Sicherheitslage in Nordeuropa und Rüstung",
+      "warum": "Putin räumt ein, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist (BBC, Tagesschau); anhaltende Angriffe auf die Ukraine könnten die Rüstungsnachfrage in Europa stützen.",
+      "werte": [
+        "RHM"
+      ],
+      "risiko": "Eine Waffenruhe oder Verhandlungen könnten die Nachfrage dämpfen; Rheinmetall liegt seit Jahresbeginn trotz Rüstungsboom 44,6 % im Minus.",
+      "quellen": [
+        {
+          "name": "BBC",
+          "titel": "Putin admits Russian cruise missile entered Finnish airspace",
+          "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Tagesschau",
+          "titel": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+          "link": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Dax aktuell: Sechster Dax-Gewinntag in Folge – Rüstungsaktie an der Spitze des Leitindex",
+          "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html"
+        }
+      ]
+    },
+    {
+      "titel": "Staatliche Aktienförderung ab 2027",
+      "warum": "Ab Januar fördert der Staat laut Tagesschau Wertpapiersparpläne in der Altersvorsorge; dies könnte langfristig mehr Sparer an die Börse bringen.",
+      "werte": [],
+      "risiko": "Konkrete Wirkung auf Kurse ist offen; Handelsblatt rechnet den Steuervorteil des Altersvorsorgedepots nach, der je nach Fall unterschiedlich ausfällt.",
+      "quellen": [
+        {
+          "name": "Tagesschau",
+          "titel": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
+          "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
+        },
+        {
+          "name": "Handelsblatt",
+          "titel": "Geldanlage: Nachgerechnet: So hoch ist der Steuervorteil beim Altersvorsorgedepot wirklich",
+          "link": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern/rente-wann-sich-das-altersvorsorgedepot-steuerlich-besonders-lohnt/100268247.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "datum": "2027-01-01",
+      "was": "Ende der Frist für den Austausch von 1.400 Kriegsgefangenen zwischen Russland und der Ukraine („bis Neujahr“)",
+      "warum_wichtig": "Gradmesser für den Gesprächskanal; laut Tagesschau vermitteln die USA."
+    },
+    {
+      "datum": "2027-01-27",
+      "was": "Zinsentscheid der US-Notenbank (FOMC)",
+      "warum_wichtig": "Polymarket sieht für Januar eine Zinserhöhung um 25 Basispunkte bei 86,5 %; die Entscheidung dürfte Anleiherenditen und Technologiewerte beeinflussen."
+    },
+    {
+      "datum": "2027-03-17",
+      "was": "Zinsentscheid der US-Notenbank (FOMC) mit Projektionen",
+      "warum_wichtig": "Neue Zins- und Konjunkturprojektionen der Fed; Polymarket sieht für März eine Erhöhung bei 62,5 %."
+    }
+  ]
+}

@@ -36,6 +36,11 @@
           "datum": "2026-12-26",
           "wahrscheinlichkeit": 0.76,
           "grund": "Polymarket sieht eine 25-bp-Anhebung bei 88,5 %; Reuters meldet, der Dollar steuere wegen der Fed-Zinserwartungen auf sein bestes Jahr seit 2022. Ich bleibe unter dem Markt, da der Termin noch einen Monat entfernt ist."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.8,
+          "grund": "Polymarket sieht laut Prognosemarkt 86,5 % für eine Erhöhung um 25 Basispunkte im Januar; 10-jährige US-Rendite bei 5,09 %."
         }
       ]
     },
@@ -78,6 +83,11 @@
           "datum": "2026-12-24",
           "wahrscheinlichkeit": 0.72,
           "grund": "Der DAX schloss laut Kursdaten bei 26.294,26 (Tag +1,4 %), gut 5 % über der Schwelle."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.82,
+          "grund": "DAX liegt laut KURSE bei 26.463 Punkten, rund 5,9 % über der Schwelle."
         }
       ]
     },
@@ -163,6 +173,11 @@
           "datum": "2026-12-20",
           "wahrscheinlichkeit": 0.8,
           "grund": "Brent liegt laut Kursdaten bei 90,02 USD (Woche +6,2 %), rund 11 % über der Schwelle; Störungen an Seewegen stützen den Preis (DW, AP)."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.88,
+          "grund": "Brent liegt laut KURSE bei 90,19 US-Dollar."
         }
       ]
     },
@@ -211,6 +226,11 @@
           "datum": "2026-12-24",
           "wahrscheinlichkeit": 0.8,
           "grund": "Der VIX liegt laut Kursdaten bei 17,27, deutlich unter der Schwelle von 25."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.85,
+          "grund": "VIX liegt laut KURSE bei 15,97."
         }
       ]
     },
@@ -229,6 +249,11 @@
           "datum": "2026-12-24",
           "wahrscheinlichkeit": 0.72,
           "grund": "Der S&P 500 schloss laut Kursdaten bei 7.318,07, etwa 4,5 % über der Schwelle; Risiko: Tag -0,4 %, Chipwerte unter Druck."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.8,
+          "grund": "S&P 500 liegt laut KURSE bei 7.419 Punkten, rund 6 % über der Schwelle."
         }
       ]
     },
@@ -265,6 +290,11 @@
           "datum": "2026-12-24",
           "wahrscheinlichkeit": 0.8,
           "grund": "Die 10-jährige Bundesanleihe rentiert laut Kursdaten bei 3,25 %, 25 Basispunkte über der Schwelle."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.85,
+          "grund": "Rendite der Bundesanleihe liegt laut KURSE bei 3,30 %."
         }
       ]
     },
@@ -284,6 +314,11 @@
           "datum": "2026-12-24",
           "wahrscheinlichkeit": 0.72,
           "grund": "Der Euro Stoxx 50 liegt laut Kursdaten bei 6.237,55, knapp 4 % über der Schwelle."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.82,
+          "grund": "Euro Stoxx 50 liegt laut KURSE bei 6.292 Punkten."
         }
       ]
     },
@@ -303,6 +338,11 @@
           "datum": "2026-12-24",
           "wahrscheinlichkeit": 0.8,
           "grund": "Bitcoin liegt laut Kursdaten bei 47.206 US-Dollar, rund 18 % über der Schwelle; hohe Volatilität bleibt (Monat -22 %)."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.85,
+          "grund": "Bitcoin liegt laut KURSE bei 48.294 US-Dollar."
         }
       ]
     },
@@ -322,6 +362,11 @@
           "datum": "2026-12-24",
           "wahrscheinlichkeit": 0.58,
           "grund": "Nvidia schloss bei 134,93 US-Dollar (Tag -4,6 %), rund 12 % über der Schwelle; S&P-Herabstufung (Reuters) und Exportkontrollen erhöhen die Unsicherheit."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.78,
+          "grund": "Nvidia liegt laut KURSE bei 141,85 US-Dollar, rund 18 % über der Schwelle."
         }
       ]
     },
@@ -341,6 +386,11 @@
           "datum": "2026-12-24",
           "wahrscheinlichkeit": 0.68,
           "grund": "Die 10-jährige US-Rendite liegt laut Kursdaten bei 5,02 %, 22 Basispunkte über der Schwelle."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.8,
+          "grund": "US-Rendite 10 Jahre liegt laut KURSE bei 5,09 %, über der Schwelle von 4,80 %."
         }
       ]
     },
@@ -355,7 +405,13 @@
       "begruendung": "Rheinmetall steht bei 801,4 EUR (Woche +0,2 %, Monat +3,7 %), die Schwelle liegt praktisch auf dem Kurs. Russland kündigt Feuerpausen an, die EU beschließt zugleich ein 22. Sanktionspaket; die Richtung ist offen.",
       "markt": null,
       "status": "offen",
-      "verlauf": []
+      "verlauf": [
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.65,
+          "grund": "Rheinmetall liegt laut KURSE bei 864,2 Euro, rund 8 % über der Schwelle, aber volatil."
+        }
+      ]
     },
     {
       "id": "p-20261215-3",
@@ -425,6 +481,11 @@
           "datum": "2026-12-24",
           "wahrscheinlichkeit": 0.66,
           "grund": "ASML schloss laut Kursdaten bei 1.258,6 €, knapp 5 % über der Schwelle; US-Exportkontrollen sind ein Risiko (Tagesschau)."
+        },
+        {
+          "datum": "2026-12-30",
+          "wahrscheinlichkeit": 0.72,
+          "grund": "ASML liegt laut KURSE bei 1.302,2 Euro, rund 8,5 % über der Schwelle."
         }
       ]
     },
